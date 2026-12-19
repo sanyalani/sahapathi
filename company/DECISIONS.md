@@ -1,0 +1,13 @@
+# Decision log
+
+- **2026-12-18 — Name: Sahapathi.** সহপাঠী, co-reader. The agent is a fellow student, not a teacher.
+- **2026-12-18 — Bring-your-own-book.** No hosted library, ever. Copyright solved by architecture.
+- **2026-12-18 — The chapter package is the product.** Player and agents are replaceable; the format and quality bar are the asset.
+- **2026-12-18 — No hosted app/accounts/streaks.** Learner state lives in learner files.
+- **2026-12-18 — Launch gate:** no public launch before the stranger-agent test and one generality proof pass.
+- **2026-12-18 — Licenses:** code MIT; concept/playbook/docs CC BY 4.0.
+- **2026-12-18 — Founder approved the name Sahapathi and end-to-end CEO mandate.** CEO runs repo, product, marketing, expansion; founder retains launch/spending/external-commitment approval.
+- **2026-12-18 — Gloss-density guardrail is level-dependent.** Founding chapter glosses ~18% of tokens (prefix-matched) for a heritage reader and works; the ~5% guardrail applies to beginners. Lint warns, humans judge.
+- **2026-12-18 — Example audio not committed to git.** Packages declare `audio_included: false`; narration ships via releases or regeneration.
+- **2026-12-18 — Founder cadence:** daily decisions brief + weekly CEO report.
+- **2026-12-18 — Strategy Office established** for recursive self-improvement within the charter; mission changes remain founder decisions.

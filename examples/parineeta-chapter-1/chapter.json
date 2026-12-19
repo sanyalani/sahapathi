@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "title": "পরিণীতা (Parineeta)",
+  "author": "শরৎচন্দ্র চট্টোপাধ্যায় (Sarat Chandra Chattopadhyay)",
+  "chapter": "প্রথম পরিচ্ছেদ (Chapter 1)",
+  "target_language": "bn",
+  "known_language": "en",
+  "learner_level": "heritage reader",
+  "source": "Bengali digital text (banglasahitya.net), cross-checked with Bengali Wikisource",
+  "rights_basis": "Public domain: author died 1938; work published 1914.",
+  "audio_file": "parineeta-chapter-01-bangla-64k.mp3",
+  "audio_included": false,
+  "audio_note": "Narration (9:55, AI-generated Bangla, 90% pace) is not committed to git; regenerate per playbook or fetch from the release assets. Timings in this package align to that narration.",
+  "generated_by": "Muse, 2026-12-18 (founding build)"
+}

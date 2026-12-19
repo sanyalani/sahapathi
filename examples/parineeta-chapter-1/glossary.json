@@ -1,0 +1,640 @@
+{
+  "note": "Curated difficult/literary words from Parineeta Chapter 1. Key = word as it appears (punctuation stripped). pronunciation = hyphenated roman respelling of how the word is said. modern = present-day spoken Bangla equivalent where helpful. meaning = English sense in this chapter's context.",
+  "words": {
+    "অকালবৃদ্ধ": {
+      "modern": "বয়সের আগেই বুড়ো",
+      "pronunciation": "o-kal-brit-dho",
+      "meaning": "prematurely aged"
+    },
+    "অন্তঃপুর": {
+      "modern": "বাড়ির ভিতরের অংশ",
+      "pronunciation": "on-toh-pur",
+      "meaning": "the inner quarters of the house, where the women lived"
+    },
+    "অন্নপূর্ণা": {
+      "modern": "অন্নপূর্ণা",
+      "pronunciation": "on-no-pur-na",
+      "meaning": "goddess of food and nourishment; here, a girl who feeds everyone like a goddess"
+    },
+    "অপঘাত": {
+      "modern": "দুর্ঘটনায় মৃত্যু",
+      "pronunciation": "o-po-ghat",
+      "meaning": "accidental death"
+    },
+    "অশ্রুপূর্ণ": {
+      "modern": "চোখে জল ভরা",
+      "pronunciation": "osh-ru-pur-no",
+      "meaning": "filled with tears"
+    },
+    "আত্মীয়তা": {
+      "modern": "আত্মীয়ের মতো সম্পর্ক",
+      "pronunciation": "at-ti-yo-ta",
+      "meaning": "closeness, kin-like intimacy"
+    },
+    "আনত": {
+      "modern": "নোয়ানো",
+      "pronunciation": "a-no-to",
+      "meaning": "bowed, bent down"
+    },
+    "আশীর্বাদ": {
+      "modern": "আশীর্বাদ",
+      "pronunciation": "a-sheer-bad",
+      "meaning": "a blessing"
+    },
+    "আশ্রয়ে": {
+      "modern": "আশ্রয়ে",
+      "pronunciation": "as-ro-ye",
+      "meaning": "under the shelter/protection of"
+    },
+    "আসিয়া": {
+      "modern": "এসে",
+      "pronunciation": "a-shi-ya",
+      "meaning": "having come (old literary form)"
+    },
+    "ঈষৎ": {
+      "modern": "একটু",
+      "pronunciation": "ee-shot",
+      "meaning": "slightly, a little"
+    },
+    "উঠিয়া": {
+      "modern": "উঠে",
+      "pronunciation": "u-thi-ya",
+      "meaning": "having risen/got up (old literary form)"
+    },
+    "উপক্রম": {
+      "modern": "উদ্যোগ",
+      "pronunciation": "u-po-krom",
+      "meaning": "preparation, being about to do something (উঠিবার উপক্রম = about to rise)"
+    },
+    "একফোঁটা": {
+      "modern": "একটুখানি",
+      "pronunciation": "ek-phon-ta",
+      "meaning": "a tiny drop of a thing; here, such a little girl"
+    },
+    "এটর্নি": {
+      "modern": "অ্যাটর্নি",
+      "pronunciation": "e-tor-ni",
+      "meaning": "an attorney (solicitor)"
+    },
+    "এলাইয়া": {
+      "modern": "এলিয়ে",
+      "pronunciation": "e-lai-ya",
+      "meaning": "slumping, collapsing back"
+    },
+    "ওষ্ঠাধর": {
+      "modern": "ঠোঁট",
+      "pronunciation": "osh-tha-dhor",
+      "meaning": "the lips"
+    },
+    "করিয়া": {
+      "modern": "করে",
+      "pronunciation": "ko-ri-ya",
+      "meaning": "having done / by doing (old literary form of করে)"
+    },
+    "করিয়াছেন": {
+      "modern": "করেছেন",
+      "pronunciation": "ko-ri-ya-chhen",
+      "meaning": "has done (respectful, old literary form)"
+    },
+    "কল্লুম": {
+      "modern": "করলুম / করলাম",
+      "pronunciation": "kol-lum",
+      "meaning": "I did (spoken form of the time)"
+    },
+    "কাণ্ড": {
+      "modern": "কাণ্ড / ঘটনা",
+      "pronunciation": "kan-do",
+      "meaning": "an affair, a doing; here, 'the news/event'"
+    },
+    "কেরানী": {
+      "modern": "কেরানি",
+      "pronunciation": "ke-ra-nee",
+      "meaning": "a clerk"
+    },
+    "কেরানী।": {
+      "modern": "কেরানি",
+      "pronunciation": "ke-ra-nee",
+      "meaning": "a clerk"
+    },
+    "কোহিনুর": {
+      "modern": "কোহিনূর হীরে",
+      "pronunciation": "ko-hi-nur",
+      "meaning": "the Koh-i-Noor diamond, symbol of priceless worth"
+    },
+    "খাটতে": {
+      "modern": "খাটতে",
+      "pronunciation": "khat-te",
+      "meaning": "to toil, work hard"
+    },
+    "খুড়ীমা": {
+      "modern": "খুড়িমা / কাকিমা",
+      "pronunciation": "khu-ree-ma",
+      "meaning": "aunt (father's younger brother's wife); Shekhar uses it for Gurucharan's wife"
+    },
+    "গতি": {
+      "modern": "ব্যবস্থা / গতি",
+      "pronunciation": "go-ti",
+      "meaning": "a way out, a settlement; here, arranging Lalita's marriage"
+    },
+    "গলি": {
+      "modern": "গলি",
+      "pronunciation": "go-li",
+      "meaning": "a narrow lane/alley"
+    },
+    "গিয়াছিল": {
+      "modern": "গিয়েছিল",
+      "pronunciation": "gi-ya-chhi-lo",
+      "meaning": "had gone (old literary form)"
+    },
+    "গুরুভারগ্রস্ত": {
+      "modern": "ভারী বোঝায় চাপা",
+      "pronunciation": "gu-ru-bhar-gros-to",
+      "meaning": "crushed under a heavy burden"
+    },
+    "গৃহিণী": {
+      "modern": "স্ত্রী / গিন্নি",
+      "pronunciation": "gri-hi-nee",
+      "meaning": "the mistress of the house; here, Gurucharan's wife"
+    },
+    "গেলাস": {
+      "modern": "গ্লাস",
+      "pronunciation": "ge-lash",
+      "meaning": "a glass (of water)"
+    },
+    "চাহিয়া": {
+      "modern": "চেয়ে / তাকিয়ে",
+      "pronunciation": "cha-hi-ya",
+      "meaning": "looking at (old literary form)"
+    },
+    "ছাদ": {
+      "modern": "ছাদ",
+      "pronunciation": "chhad",
+      "meaning": "the roof/terrace"
+    },
+    "জীর্ণ": {
+      "modern": "পুরনো, ছেঁড়া",
+      "pronunciation": "jeer-no",
+      "meaning": "worn out, dilapidated"
+    },
+    "জ্বালা": {
+      "modern": "যন্ত্রণা",
+      "pronunciation": "jwa-la",
+      "meaning": "burning pain, anguish"
+    },
+    "ঝাঁপাইয়া": {
+      "modern": "ঝাঁপিয়ে",
+      "pronunciation": "jhan-pai-ya",
+      "meaning": "leaping, rushing in"
+    },
+    "টাকাকড়ি": {
+      "modern": "টাকাপয়সা",
+      "pronunciation": "ta-ka-ko-ri",
+      "meaning": "money"
+    },
+    "ঠিকাগাড়ি": {
+      "modern": "ভাড়ার গাড়ি",
+      "pronunciation": "thi-ka-ga-ri",
+      "meaning": "a hired carriage"
+    },
+    "তত্ত্ব": {
+      "modern": "তত্ত্ব (উপহার)",
+      "pronunciation": "tot-to",
+      "meaning": "ceremonial gifts sent to a married daughter's home, here for Durga Puja"
+    },
+    "তাঁহার": {
+      "modern": "তাঁর",
+      "pronunciation": "tan-har",
+      "meaning": "his/her (respectful, old literary form)"
+    },
+    "তাকিয়া": {
+      "modern": "বড় বালিশ",
+      "pronunciation": "ta-ki-ya",
+      "meaning": "a large bolster cushion"
+    },
+    "তাহাদেরি": {
+      "modern": "তাদেরই",
+      "pronunciation": "ta-ha-de-ri",
+      "meaning": "of theirs indeed (old literary form)"
+    },
+    "তাহার": {
+      "modern": "তার",
+      "pronunciation": "ta-har",
+      "meaning": "his/her (old literary form)"
+    },
+    "তৃতীয়া": {
+      "modern": "তৃতীয়",
+      "pronunciation": "tri-ti-ya",
+      "meaning": "third (feminine)"
+    },
+    "তেজারতি": {
+      "modern": "টাকা ধার দেওয়ার কারবার",
+      "pronunciation": "te-ja-ro-ti",
+      "meaning": "moneylending as a business"
+    },
+    "তেতলা": {
+      "modern": "তিনতলা",
+      "pronunciation": "te-to-la",
+      "meaning": "three-storeyed"
+    },
+    "দয়ামায়া": {
+      "modern": "দয়া-মায়া",
+      "pronunciation": "do-ya-ma-ya",
+      "meaning": "kindness and tenderness"
+    },
+    "দলিত": {
+      "modern": "পিষে যাওয়া",
+      "pronunciation": "do-li-to",
+      "meaning": "trampled, crushed"
+    },
+    "দশমবর্ষীয়া": {
+      "modern": "দশ বছরের",
+      "pronunciation": "do-shom-bor-shi-ya",
+      "meaning": "ten years old (feminine)"
+    },
+    "দিবারাত্রি": {
+      "modern": "দিনরাত",
+      "pronunciation": "di-ba-ra-tri",
+      "meaning": "day and night"
+    },
+    "দিয়া": {
+      "modern": "দিয়ে",
+      "pronunciation": "di-ya",
+      "meaning": "with, by means of (old literary form of দিয়ে)"
+    },
+    "দীর্ঘনিশ্বাস": {
+      "modern": "লম্বা শ্বাস",
+      "pronunciation": "deer-gho-nish-shash",
+      "meaning": "a deep sigh"
+    },
+    "দীর্ঘায়তন": {
+      "modern": "লম্বা-চওড়া",
+      "pronunciation": "deer-gha-yo-ton",
+      "meaning": "tall and well-built"
+    },
+    "দুর্ভাবনা": {
+      "modern": "দুশ্চিন্তা",
+      "pronunciation": "dur-bhab-na",
+      "meaning": "anxiety, worry"
+    },
+    "দুশ্চিন্তারাশি": {
+      "modern": "একরাশ দুশ্চিন্তা",
+      "pronunciation": "dush-chin-ta-ra-shi",
+      "meaning": "a heap/mass of worries"
+    },
+    "দৈবাৎ": {
+      "modern": "হঠাৎ যদি",
+      "pronunciation": "doi-bat",
+      "meaning": "if by chance, perchance"
+    },
+    "দ্বিতল": {
+      "modern": "দোতলা",
+      "pronunciation": "di-tol",
+      "meaning": "two-storeyed"
+    },
+    "দ্বিতীয়া": {
+      "modern": "দ্বিতীয়",
+      "pronunciation": "di-ti-ya",
+      "meaning": "second (feminine)"
+    },
+    "নিঃশব্দে": {
+      "modern": "চুপচাপ",
+      "pronunciation": "nih-shob-de",
+      "meaning": "silently, without a word"
+    },
+    "নিবিয়া": {
+      "modern": "নিভে",
+      "pronunciation": "ni-bi-ya",
+      "meaning": "going out, being extinguished (of pain/fire)"
+    },
+    "নিরুদ্দেশ": {
+      "modern": "খোঁজ নেই",
+      "pronunciation": "ni-rud-desh",
+      "meaning": "vanished, untraceable"
+    },
+    "নির্বিকার": {
+      "modern": "ভাবলেশহীন",
+      "pronunciation": "nir-bi-kar",
+      "meaning": "expressionless, unmoved"
+    },
+    "নির্বিঘ্নে": {
+      "modern": "বিপদ ছাড়া",
+      "pronunciation": "nir-bigh-ne",
+      "meaning": "safely, without mishap"
+    },
+    "নির্লিপ্ত": {
+      "modern": "আলগা / উদাসীন",
+      "pronunciation": "nir-lip-to",
+      "meaning": "detached, indifferent"
+    },
+    "নিষ্কাম": {
+      "modern": "কামনাহীন",
+      "pronunciation": "nish-kam",
+      "meaning": "without desire; detached"
+    },
+    "পড়িয়াছে": {
+      "modern": "পড়েছে",
+      "pronunciation": "po-ri-ya-chhe",
+      "meaning": "has fallen / has been placed (old literary form)"
+    },
+    "পড়েচে": {
+      "modern": "পড়েছে",
+      "pronunciation": "po-re-che",
+      "meaning": "has fallen (spoken form of the time)"
+    },
+    "পারতুম": {
+      "modern": "পারতাম",
+      "pronunciation": "par-tum",
+      "meaning": "I could have (spoken form of the time)"
+    },
+    "পিষ্ট": {
+      "modern": "পিষে যাওয়া",
+      "pronunciation": "pish-to",
+      "meaning": "crushed, ground down"
+    },
+    "পুতুল": {
+      "modern": "পুতুল",
+      "pronunciation": "pu-tul",
+      "meaning": "a doll"
+    },
+    "পুনরায়": {
+      "modern": "আবার",
+      "pronunciation": "pu-no-ray",
+      "meaning": "again, once more"
+    },
+    "পৈতৃক": {
+      "modern": "বাবার আমলের",
+      "pronunciation": "poi-trik",
+      "meaning": "ancestral, inherited from one's father"
+    },
+    "পোঁটলা-পুঁটলি": {
+      "modern": "বোঁচকা-বুঁচকি",
+      "pronunciation": "pont-la-punt-li",
+      "meaning": "bundles and parcels of belongings"
+    },
+    "প্রকাণ্ড": {
+      "modern": "বিশাল",
+      "pronunciation": "pro-kan-do",
+      "meaning": "huge, enormous"
+    },
+    "প্রচ্ছন্ন": {
+      "modern": "লুকানো",
+      "pronunciation": "proch-chhon-no",
+      "meaning": "hidden, concealed"
+    },
+    "প্রত্যূষে": {
+      "modern": "ভোরে",
+      "pronunciation": "prot-too-she",
+      "meaning": "at dawn, early in the morning"
+    },
+    "প্রসারিত": {
+      "modern": "ছড়িয়ে যাওয়া",
+      "pronunciation": "pro-sha-ri-to",
+      "meaning": "spread, widened (here, the hint of a smile)"
+    },
+    "বড়সাহেব": {
+      "modern": "বড় সাহেব",
+      "pronunciation": "bo-ro-sha-heb",
+      "meaning": "the big boss, the senior officer"
+    },
+    "বন্ধুবান্ধব": {
+      "modern": "বন্ধুবান্ধব",
+      "pronunciation": "bon-dhu-ban-dhob",
+      "meaning": "friends and acquaintances"
+    },
+    "বলচি": {
+      "modern": "বলছি",
+      "pronunciation": "bol-chi",
+      "meaning": "I am saying (spoken form of the time)"
+    },
+    "বলিল": {
+      "modern": "বলল",
+      "pronunciation": "bo-li-lo",
+      "meaning": "he/she said (old literary form)"
+    },
+    "বলিলেন": {
+      "modern": "বললেন",
+      "pronunciation": "bo-li-len",
+      "meaning": "he/she said (respectful, old literary form)"
+    },
+    "বলিষ্ঠ": {
+      "modern": "শক্তসমর্থ",
+      "pronunciation": "bo-lish-tho",
+      "meaning": "strong, sturdy"
+    },
+    "বসিয়া": {
+      "modern": "বসে",
+      "pronunciation": "bo-shi-ya",
+      "meaning": "having sat (old literary form)"
+    },
+    "বাঁধা": {
+      "modern": "বন্ধক",
+      "pronunciation": "ban-dha",
+      "meaning": "mortgaged, pawned (বাঁধা পড়া = to be mortgaged)"
+    },
+    "বাটি": {
+      "modern": "বাটি",
+      "pronunciation": "ba-ti",
+      "meaning": "a small bowl"
+    },
+    "বিলাতে": {
+      "modern": "বিলেতে / ইংল্যান্ডে",
+      "pronunciation": "bi-la-te",
+      "meaning": "to England (the head office)"
+    },
+    "বিস্ময়": {
+      "modern": "অবাক হওয়া",
+      "pronunciation": "bish-shoy",
+      "meaning": "astonishment, surprise"
+    },
+    "ভদ্রাসন": {
+      "modern": "বসতবাড়ি",
+      "pronunciation": "bhod-ra-shon",
+      "meaning": "the family dwelling-house"
+    },
+    "ভায়ের": {
+      "modern": "ভাইয়ের",
+      "pronunciation": "bha-yer",
+      "meaning": "of a brother (ছোট ভায়ের মত = like a younger brother)"
+    },
+    "মগজ": {
+      "modern": "মাথা / মস্তিষ্ক",
+      "pronunciation": "mo-goj",
+      "meaning": "the brain, the head"
+    },
+    "মাতুল": {
+      "modern": "মামা",
+      "pronunciation": "ma-tul",
+      "meaning": "maternal uncle"
+    },
+    "মানায়": {
+      "modern": "মানায়",
+      "pronunciation": "ma-nay",
+      "meaning": "suits, befits"
+    },
+    "মা’টিকে": {
+      "modern": "মেয়েটিকে (আদরে মা)",
+      "pronunciation": "ma-ti-ke",
+      "meaning": "this girl, affectionately called 'mother' — Bengali elders often call a beloved girl মা"
+    },
+    "যাচ্চ": {
+      "modern": "যাচ্ছ",
+      "pronunciation": "jach-cho",
+      "meaning": "you are going (spoken form of the time)"
+    },
+    "যুবা": {
+      "modern": "যুবক",
+      "pronunciation": "ju-ba",
+      "meaning": "a young man"
+    },
+    "রকমারি": {
+      "modern": "নানা রকমের",
+      "pronunciation": "ro-ko-ma-ri",
+      "meaning": "of various kinds"
+    },
+    "রজক": {
+      "modern": "ধোপা",
+      "pronunciation": "ro-jok",
+      "meaning": "a washerman"
+    },
+    "রত্ন": {
+      "modern": "রত্ন",
+      "pronunciation": "rot-no",
+      "meaning": "a jewel, a gem"
+    },
+    "রহিল": {
+      "modern": "রইল",
+      "pronunciation": "ro-hi-lo",
+      "meaning": "remained, stayed (old literary form)"
+    },
+    "রাঁধব": {
+      "modern": "রান্না করব",
+      "pronunciation": "ran-dhbo",
+      "meaning": "I will cook"
+    },
+    "রাঁধাবাড়া": {
+      "modern": "রান্নাবান্না",
+      "pronunciation": "ran-dha-ba-ra",
+      "meaning": "cooking and serving food"
+    },
+    "রাশীকৃত": {
+      "modern": "রাশি রাশি",
+      "pronunciation": "ra-shee-kri-to",
+      "meaning": "heaped up in piles"
+    },
+    "লইয়া": {
+      "modern": "নিয়ে",
+      "pronunciation": "loi-ya",
+      "meaning": "taking, with (old literary form of নিয়ে)"
+    },
+    "লক্ষপতি": {
+      "modern": "লাখপতি",
+      "pronunciation": "lok-kho-po-ti",
+      "meaning": "a millionaire (literally, owner of lakhs)"
+    },
+    "শক্তিশেল": {
+      "modern": "শক্তিশেল",
+      "pronunciation": "shok-ti-shel",
+      "meaning": "the divine spear/weapon that struck Lakshmana in the Ramayana; here, a crushing blow"
+    },
+    "শিক্ষানবিশি": {
+      "modern": "শিক্ষানবিশি",
+      "pronunciation": "shik-kha-no-bi-shi",
+      "meaning": "apprenticeship, training period"
+    },
+    "শিষ্ট": {
+      "modern": "ভদ্র, শান্ত",
+      "pronunciation": "shish-to",
+      "meaning": "well-mannered, gentle"
+    },
+    "শীর্ণ": {
+      "modern": "রোগা",
+      "pronunciation": "sheer-no",
+      "meaning": "thin, emaciated"
+    },
+    "শুনিয়া": {
+      "modern": "শুনে",
+      "pronunciation": "shu-ni-ya",
+      "meaning": "having heard (old literary form)"
+    },
+    "শুনেচ": {
+      "modern": "শুনেছ",
+      "pronunciation": "shu-nech",
+      "meaning": "you have heard (spoken form of the time)"
+    },
+    "শুষ্ক": {
+      "modern": "শুকনো",
+      "pronunciation": "shush-ko",
+      "meaning": "dry, withered"
+    },
+    "শেল": {
+      "modern": "শেল / বর্শা",
+      "pronunciation": "shel",
+      "meaning": "a spear; here, a stab of pain in the chest"
+    },
+    "শ্যামবর্ণ": {
+      "modern": "শ্যামলা",
+      "pronunciation": "shyam-bor-no",
+      "meaning": "dusky, dark-complexioned"
+    },
+    "সম্বন্ধ": {
+      "modern": "বিয়ের সম্বন্ধ",
+      "pronunciation": "shom-bon-dho",
+      "meaning": "a marriage proposal/alliance"
+    },
+    "সলজ্জহাস্যে": {
+      "modern": "লজ্জা-মেশানো হাসিতে",
+      "pronunciation": "sho-loj-jo-hash-she",
+      "meaning": "with a shy, embarrassed smile"
+    },
+    "সহসা": {
+      "modern": "হঠাৎ",
+      "pronunciation": "sho-ho-sha",
+      "meaning": "suddenly"
+    },
+    "সুগভীর": {
+      "modern": "খুব গভীর",
+      "pronunciation": "shu-go-bheer",
+      "meaning": "very deep, profound"
+    },
+    "সুবিচার": {
+      "modern": "ন্যায্য বিচার",
+      "pronunciation": "shu-bi-char",
+      "meaning": "fair justice"
+    },
+    "সূতিকাগৃহ": {
+      "modern": "আঁতুড়ঘর",
+      "pronunciation": "shoo-tee-kah-gri-ho",
+      "meaning": "the room where a child is born and the mother rests after delivery"
+    },
+    "সোনার": {
+      "modern": "সোনার",
+      "pronunciation": "sho-nar",
+      "meaning": "golden (সোনার পুতুল = a golden doll, a precious girl)"
+    },
+    "স্মরণ": {
+      "modern": "মনে করানো",
+      "pronunciation": "sho-ron",
+      "meaning": "reminding (স্মরণ করাইয়া = reminding him)"
+    },
+    "হইতে": {
+      "modern": "থেকে",
+      "pronunciation": "hoi-te",
+      "meaning": "from (old literary form of থেকে)"
+    },
+    "হইয়া": {
+      "modern": "হয়ে",
+      "pronunciation": "hoi-ya",
+      "meaning": "having become (old literary form of হয়ে)"
+    },
+    "হুঁকা": {
+      "modern": "হুঁকো",
+      "pronunciation": "hun-ka",
+      "meaning": "a hookah (tobacco pipe)"
+    },
+    "হেঁট": {
+      "modern": "নিচু",
+      "pronunciation": "hent",
+      "meaning": "bowed, lowered (মাথা হেঁট = head bowed)"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Company charter
+
+Sahapathi is run as an agentic company, in the open, inside this repo.
+
+- **Founder / board:** Anirudh Sanyal. Sets mission, owns rights and reputation decisions, approves public launches and any spending or external commitments.
+- **CEO:** Muse (the founder's agent). Owns strategy, roadmap, the repo, releases, and reporting to the founder. Accountable for outcomes, not activity.
+- **Officers:** CMO (positioning, launch, community growth), CTO (spec, tools, player, evals), Chief Learning Officer (pedagogy, language packs, community quality). Officers are agent roles with written mandates in `company/roles/`; each produces memos and artifacts, not chat.
+- **Operating system:** git is the shared memory and the audit trail. Decisions in `company/DECISIONS.md`. Roadmap in `company/ROADMAP.md`. Every claim of done links to evidence (a commit, a passing eval, a shipped chapter).
+- **Cadence:** weekly CEO report to founder (what shipped, metrics, decisions needed); officers report into it. No meeting without a written artifact.
+- **Guardrails:** no public posting, spending, or external commitment without founder approval. No copyrighted text in the repo. No learner data leaves the learner.
+
+## Strategy Office
+A standing function whose job is recursive self-improvement: observe → measure → hypothesize → experiment → evaluate → codify. It improves the product, the playbook, the language packs, the marketing, and the company itself — including how the officers and CEO work. Every failure becomes an eval or a playbook rule; every success becomes a template. Guardrail: the Strategy Office proposes; the CEO approves within mandate; mission/charter changes go to the founder. Self-improvement must never drift from founder intent — the decision log is the constitution it improves within.
+
+## Founder cadence
+Daily decisions brief (mornings ET): only real founder decisions with CEO recommendations, shipped, today, blockers. Weekly CEO report (Fridays): metrics, evidence, next moves. HQ Space always current.
+
+## Cost discipline
+Intelligence/compute cost is tracked per office and per outcome in company/costs.jsonl (see company/COSTS.md). Strategy Office audits cost-effectiveness monthly.
+
+## Nightly consolidation
+The company dreams nightly (company/dreams/): consolidate the day, propose improvements, commit proposals. Dreams propose; decisions follow the normal rights. Git history is the proof of self-improvement.

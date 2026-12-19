@@ -11,3 +11,4 @@
 - **2026-12-18 — Example audio not committed to git.** Packages declare `audio_included: false`; narration ships via releases or regeneration.
 - **2026-12-18 — Founder cadence:** daily decisions brief + weekly CEO report.
 - **2026-12-18 — Strategy Office established** for recursive self-improvement within the charter; mission changes remain founder decisions.
+- **2026-12-18 — Everything on GitHub, public, CEO-managed.** Founder created sanyalani/sahapathi; founding snapshot pushed (7dc0a41, 37 files, listing the 7 local commits). Founder directed public visibility and end-to-end CEO operation, superseding private-until-gate. Launch *announcement* still waits for stranger-agent proof; the repo itself is public and managed in the open.

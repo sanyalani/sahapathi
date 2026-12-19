@@ -56,9 +56,14 @@ eq("en quoted terminator",
    sents('She said "go home." Then she left.', "en"),
    ['She said "go home."', "Then she left."])
 
-# Hindi danda; '.' does not split.
+# Hindi: danda and '.' both end sentences (modern editions use '.';
+# Idgah build 2026-12-19). Abbreviations must not split.
 eq("hi danda", sents("वह घर गया। फिर सो गया।", "hi"),
    ["वह घर गया।", "फिर सो गया।"])
+eq("hi full stop", sents("ईद आयी है। गाँव में हलचल है।", "hi"),
+   ["ईद आयी है।", "गाँव में हलचल है।"])
+eq("hi abbrev", sents("डॉ. प्रेमचंद आये। फिर गये।", "hi"),
+   ["डॉ. प्रेमचंद आये।", "फिर गये।"])
 
 # Paragraphs, line wraps, no trailing terminator.
 eq("paragraphs + wrap",

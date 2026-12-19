@@ -4,3 +4,4 @@
 {"date":"2026-12-18","metric":"second_chapter_rate","value":null,"target":0.4}
 {"date":"2026-12-19","metric":"lint_seeded_defect_catch_rate","value":1.0,"target":1.0,"n":45}
 {"date":"2026-12-19","metric":"gloss_precision","value":0.968,"target":0.95,"n":126,"pack":"bengali","auditor":"agent-census","note":"pre-fix 122/126; 125/125 after fixes; human/native audit still owed (evals/gloss-audit-2026-12-19.md)"}
+{"date":"2026-12-19","metric":"packs_drafted","value":1,"target":5,"note":"hindi pack draft v0.1 inside examples/idgah-opening; packs_merged still 1 (bengali) until native review"}

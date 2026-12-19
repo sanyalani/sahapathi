@@ -1,0 +1,250 @@
+{
+  "note": "Heritage-reader glosses for the Idgah opening excerpt. Key = word as it appears (punctuation stripped). pronunciation = hyphenated roman respelling as spoken in standard Hindi (schwa deletion applied, see hindi-pack-draft.md). meaning = English sense in this passage. Agent-drafted 2026-12-19; native-speaker audit still owed before any pack merge.",
+  "words": {
+    "रोज़ों": {
+      "pronunciation": "ro-zon",
+      "meaning": "fasts — here the thirty days of Ramadan fasting now ended",
+      "difficulty": "advanced"
+    },
+    "मनोहर": {
+      "pronunciation": "ma-no-har",
+      "meaning": "lovely, heart-stealing (of the morning)",
+      "difficulty": "literary"
+    },
+    "सुहावना": {
+      "pronunciation": "su-haav-naa",
+      "meaning": "pleasant, delightful",
+      "difficulty": "advanced"
+    },
+    "प्रभात": {
+      "pronunciation": "pra-bhaat",
+      "meaning": "dawn, early morning",
+      "difficulty": "literary"
+    },
+    "वृक्षों": {
+      "pronunciation": "vrik-shon",
+      "meaning": "trees",
+      "difficulty": "literary"
+    },
+    "हरियाली": {
+      "pronunciation": "ha-ri-yaa-lee",
+      "meaning": "greenness, fresh green growth",
+      "difficulty": "advanced"
+    },
+    "रौनक": {
+      "pronunciation": "rau-nak",
+      "meaning": "brightness, festive liveliness (in the fields)",
+      "difficulty": "advanced"
+    },
+    "लालिमा": {
+      "pronunciation": "laa-li-maa",
+      "meaning": "redness, rosy glow (in the sky)",
+      "difficulty": "literary"
+    },
+    "शीतल": {
+      "pronunciation": "shee-tal",
+      "meaning": "cool, gentle (of the sun today)",
+      "difficulty": "literary"
+    },
+    "हलचल": {
+      "pronunciation": "hal-chal",
+      "meaning": "stir, bustle (in the village)",
+      "difficulty": "advanced"
+    },
+    "तैयारियाँ": {
+      "pronunciation": "tai-yaa-ri-yaan",
+      "meaning": "preparations",
+      "difficulty": "advanced"
+    },
+    "कुरते": {
+      "pronunciation": "kur-te",
+      "meaning": "kurta, long shirt (his kurta has no button)",
+      "difficulty": "advanced"
+    },
+    "सुई-तागा": {
+      "pronunciation": "su-ee-taa-gaa",
+      "meaning": "needle and thread",
+      "difficulty": "advanced"
+    },
+    "तेली": {
+      "pronunciation": "te-lee",
+      "meaning": "oil-presser; the man whose house you run to for oil for stiff shoes",
+      "difficulty": "advanced"
+    },
+    "सानी-पानी": {
+      "pronunciation": "saa-nee-paa-nee",
+      "meaning": "fodder-mash and water (for the bullocks, before leaving)",
+      "difficulty": "advanced"
+    },
+    "कोस": {
+      "pronunciation": "kos",
+      "meaning": "a kos — old distance measure, roughly 3 km; three kos on foot to the Eidgah",
+      "difficulty": "archaic"
+    },
+    "असंभव": {
+      "pronunciation": "a-sam-bhav",
+      "meaning": "impossible",
+      "difficulty": "advanced"
+    },
+    "प्रसन्न": {
+      "pronunciation": "pra-sann",
+      "meaning": "happy, delighted — the word Premchand repeats for the boys, and for Hamid",
+      "difficulty": "literary"
+    },
+    "गृहस्थी": {
+      "pronunciation": "gri-has-thee",
+      "meaning": "household, housekeeping (its worries are not the children's)",
+      "difficulty": "advanced"
+    },
+    "प्रयोजन": {
+      "pronunciation": "pra-yo-jan",
+      "meaning": "concern, business — 'what have they to do with…?'",
+      "difficulty": "literary"
+    },
+    "सेवैयों": {
+      "pronunciation": "se-vai-yon",
+      "meaning": "seviyan — sweet vermicelli cooked in milk for Eid",
+      "difficulty": "advanced"
+    },
+    "बला": {
+      "pronunciation": "ba-laa",
+      "meaning": "in 'इनकी बला से': what do they care! (lit. 'from their calamity')",
+      "difficulty": "advanced"
+    },
+    "बदहवास": {
+      "pronunciation": "bad-ha-vaas",
+      "meaning": "distraught, beside oneself (fathers running to the chaudhary)",
+      "difficulty": "advanced"
+    },
+    "चौधरी": {
+      "pronunciation": "chau-dha-ree",
+      "meaning": "village headman / wealthy notable — here the moneylender figure fathers fear",
+      "difficulty": "advanced"
+    },
+    "मुहर्रम": {
+      "pronunciation": "mu-har-ram",
+      "meaning": "Muharram, the month of mourning — Eid turned to mourning if the chaudhary frowns",
+      "difficulty": "advanced"
+    },
+    "कुबेर": {
+      "pronunciation": "ku-ber",
+      "meaning": "Kuber, god of wealth — 'Kuber's treasure' in a child's pocket of coins",
+      "difficulty": "name"
+    },
+    "खजाना": {
+      "pronunciation": "kha-zaa-naa",
+      "meaning": "treasure (the boys' counted coins)",
+      "difficulty": "advanced"
+    },
+    "अनगिनती": {
+      "pronunciation": "an-gin-tee",
+      "meaning": "countless, uncountable (of a few paise, in a child's eyes)",
+      "difficulty": "advanced"
+    },
+    "बिगुल": {
+      "pronunciation": "bi-gul",
+      "meaning": "bugle, toy trumpet",
+      "difficulty": "advanced"
+    },
+    "गरीब-सूरत": {
+      "pronunciation": "ga-reeb-soo-rat",
+      "meaning": "poor-looking, shabby in appearance",
+      "difficulty": "literary"
+    },
+    "दुबला-पतला": {
+      "pronunciation": "dub-laa-pat-laa",
+      "meaning": "thin and frail",
+      "difficulty": "advanced"
+    },
+    "गत": {
+      "pronunciation": "gat",
+      "meaning": "past, last (गत वर्ष = last year)",
+      "difficulty": "literary"
+    },
+    "हैजे": {
+      "pronunciation": "hai-je",
+      "meaning": "cholera (हैजे को भेंट हो गया = fell victim to cholera)",
+      "difficulty": "advanced"
+    },
+    "थैलियाँ": {
+      "pronunciation": "thai-li-yaan",
+      "meaning": "bags, sacks (of money Hamid believes his father will bring)",
+      "difficulty": "advanced"
+    },
+    "नियामतें": {
+      "pronunciation": "ni-yaa-ma-ten",
+      "meaning": "blessings, delightful things (his mother will bring from Allah's house)",
+      "difficulty": "advanced"
+    },
+    "अरमान": {
+      "pronunciation": "ar-maan",
+      "meaning": "heart's desire, longing (दिल के अरमान निकाल लेगा = he will fulfil his heart's wishes)",
+      "difficulty": "advanced"
+    },
+    "अभागिन": {
+      "pronunciation": "a-bhaa-gin",
+      "meaning": "unfortunate woman (of Amina)",
+      "difficulty": "literary"
+    },
+    "कोठरी": {
+      "pronunciation": "ko-tha-ree",
+      "meaning": "small room, hut-room",
+      "difficulty": "advanced"
+    },
+    "दाना": {
+      "pronunciation": "daa-naa",
+      "meaning": "a grain (of food) — 'not a grain in the house'",
+      "difficulty": "advanced"
+    },
+    "अन्धकार": {
+      "pronunciation": "an-dha-kaar",
+      "meaning": "darkness (here, despair)",
+      "difficulty": "literary"
+    },
+    "निराशा": {
+      "pronunciation": "ni-raa-shaa",
+      "meaning": "hopelessness, despair",
+      "difficulty": "literary"
+    },
+    "निगोड़ी": {
+      "pronunciation": "ni-go-dee",
+      "meaning": "wretched, accursed (of this Eid that came to a house with nothing)",
+      "difficulty": "advanced"
+    },
+    "विपत्ति": {
+      "pronunciation": "vi-pat-ti",
+      "meaning": "calamity, adversity",
+      "difficulty": "literary"
+    },
+    "दल-बल": {
+      "pronunciation": "dal-bal",
+      "meaning": "whole army/host (calamity arriving with all its forces)",
+      "difficulty": "literary"
+    },
+    "चितवन": {
+      "pronunciation": "chit-van",
+      "meaning": "glance, look (Hamid's joy-filled glance)",
+      "difficulty": "literary"
+    },
+    "विध्वंस": {
+      "pronunciation": "vidh-vans",
+      "meaning": "destruction, ruin (that glance will destroy calamity)",
+      "difficulty": "literary"
+    },
+    "गोटा": {
+      "pronunciation": "go-taa",
+      "meaning": "braid/trim edging on a cap (turned black with age)",
+      "difficulty": "advanced"
+    },
+    "पुरानी-धुरानी": {
+      "pronunciation": "pu-raa-nee-dhu-raa-nee",
+      "meaning": "old and worn-out (of Hamid's cap)",
+      "difficulty": "advanced"
+    },
+    "राई": {
+      "pronunciation": "raa-ee",
+      "meaning": "mustard seed — राई का पर्वत, 'a mountain from a mustard seed': imagination magnifying hope",
+      "difficulty": "advanced"
+    }
+  }
+}

@@ -21,10 +21,16 @@ hit in the pack draft (language-packs/README.md).
 import argparse, json, pathlib, re, sys
 
 PRESETS = {
-    # Devanagari/Bengali-script literatures: danda ends sentences; '.' is
-    # mostly abbreviations/foreign matter, not a terminator.
+    # Bengali: danda ends sentences; '.' is mostly abbreviations/foreign
+    # matter, not a terminator.
     "bn": {"terminators": "।?!", "abbreviations": set()},
-    "hi": {"terminators": "।?!", "abbreviations": set()},
+    # Hindi (Idgah build, 2026-12-19): modern editions end sentences with
+    # '.' as often as danda — both cross-checked sources of Premchand's
+    # ईदगाह use '.'. A danda-only preset made whole paragraphs one sentence.
+    "hi": {"terminators": "।?!.…",
+           "abbreviations": {"डॉ", "प्रो", "पं", "कु", "श्री"}},
+    # Marathi unverified against a real text; danda-only until a build
+    # proves otherwise (do not copy the Hindi fix on assumption).
     "mr": {"terminators": "।?!", "abbreviations": set()},
     "es": {"terminators": ".?!…",
            "abbreviations": {"sr", "sra", "srta", "dr", "dra", "etc", "pág",

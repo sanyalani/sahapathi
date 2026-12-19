@@ -40,3 +40,14 @@ weeks 1-2, decisions batched in daily brief, nothing urgent escalated.
 ## Standing cadence
 Daily decisions brief (mornings ET) · nightly dream · Friday CEO report ·
 cost ledger every run · no claim without a commit.
+
+## Acceleration note (2026-12-18, founder challenge)
+Founder asked why this takes weeks. Honest answer: agent work is hours, not
+weeks. The calendar was padded for human-company rhythms and founder time.
+Real constraints are only: founder clicks (public flip, identity accounts),
+real stranger feedback cycles, and launch attention timing. Compressed plan:
+- Days 1-2: stranger-agent test + fixes + reference player
+- Days 3-4: Hindi generality proof + pack v0.1 + pattern-gloss experiment
+- Days 5-6: launch assets (story, Show HN, demo clip), schema freeze
+- Day 7-10: launch when founder approves assets; community loop begins
+Weeks 2-4 then become growth iterations, not preparation.

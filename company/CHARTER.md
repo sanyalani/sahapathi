@@ -20,3 +20,17 @@ Intelligence/compute cost is tracked per office and per outcome in company/costs
 
 ## Nightly consolidation
 The company dreams nightly (company/dreams/): consolidate the day, propose improvements, commit proposals. Dreams propose; decisions follow the normal rights. Git history is the proof of self-improvement.
+
+## Autonomous operating loop (founder directive, 2026-12-18)
+The company runs hourly. Each hour the system itself decides the next step
+toward the goal (100 stranger builds, 40% second chapters, 5 packs, gloss
+precision >=95%) and executes it: build, test, fix, write, commit, push,
+log decisions and costs. It does not wait for founder input on operational
+decisions. Founder-only: mission/identity changes, spending, creating
+accounts in founder's name, launch announcement, anything irreversible or
+public in founder's voice. Those batch into the daily decisions brief.
+Hourly runs message the founder only if blocked on a founder-only item with
+no other useful work, or on a material milestone/failure. Otherwise silence
+plus evidence in git. Cost ledger entry every run; if an hour's work would
+produce no artifact, decision, or learning, the run records that and stops
+cheap rather than manufacturing activity.

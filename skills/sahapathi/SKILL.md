@@ -9,20 +9,28 @@ license: CC-BY-4.0
 ## Inputs to establish first (ask only what you cannot infer)
 
 - Book and chapter; target language; language the learner reads confidently
-- Learner level: beginner / heritage reader (understands speech, reads with effort) / intermediate / advanced
+- Learner level (calibrates gloss pitch — see step 6):
+  - **beginner** — reads simple modern text slowly; most literary words block
+  - **heritage reader** — understands speech, reads with effort; archaic and
+    literary-register forms are the blockers, everyday words are not
+  - **intermediate** — reads a modern novel unaided with occasional lookups;
+    pre-modern text still blocks regularly
+  - **advanced** — reads literary text; only archaisms, allusions, and rare
+    words block
+- Dialect/variant if the language has major ones (decides respellings + voice)
 - Voice and pace preference; let the learner audition a short sample before generating a full chapter
 
 ## Procedure
 
 1. **Rights check.** Public domain, or a copy the learner owns. Record source + rights basis in `chapter.json`. If neither, stop and say why.
-2. **Source and clean the text.** Prefer a clean digital text; cross-check against a second source if available. Fix OCR/transcription errors in the narration script, but keep the reading text faithful to the edition.
-3. **Segment.** Paragraph → sentence → word, stable IDs, via `tools/` scripts where available. Segmentation is deterministic; do not improvise it in prose.
-4. **Narrate.** Generate audio at a reading-along pace (slightly slower than natural). Decide how dialogue, numbers, and names are read before generating.
-5. **Align.** Produce sentence and word timings anchored to detected speech/silence. Label estimated word timings honestly; sentence boundaries must be accurate.
-6. **Gloss.** Choose difficult words *for this learner*: archaic/register-shifted forms, words above their band, false friends. Each gloss: pronunciation respelling (per language pack conventions), modern equivalent, meaning in this context, difficulty. Density guardrail: if >~5% of tokens need glossing, tell the learner the book may be too hard and suggest an on-ramp.
+2. **Source and clean the text.** Prefer a clean digital text; cross-check against a second source if available. Edition policy: prefer modernised spelling for beginner/intermediate (keep the author's words and syntax; gloss archaisms), original spelling only if the learner asks or is advanced. Note variants in the companion. Fix OCR/transcription errors in the narration script; keep the reading text faithful to the chosen edition. If the chapter is much longer than one sitting (~800–1,200 words ≈ 10 min), excerpt at a coherent break or split into sittings and label it — never silently truncate.
+3. **Segment.** Paragraph → sentence → word, stable IDs (`p1-s0-w3`). Use `tools/` scripts where available; until `segment.py` ships, write a small deterministic splitter for this language and keep it with the package — do not segment by eye in prose. Watch abbreviations, inverted punctuation, and dialogue dashes. `tools/align.py` sentence terminators default to Bengali `।?!`; pass `--terminators` for your language.
+4. **Narrate.** Use whatever TTS you actually have access to (your platform's voice generation, a local engine, or a service the learner already uses); the language pack lists voices known to work. Generate at a reading-along pace (slightly slower than natural); decide how dialogue, numbers, and names are read before generating. **If no TTS is available to you, do not fake it:** ship a declared text-only package (see `schemas/chapter-package.md`) with the narration step named as owed. A glossed text + companion is a real deliverable; invented timings are not.
+5. **Align.** Produce sentence and word timings anchored to detected speech/silence (`tools/align.py`). Label estimated word timings honestly; sentence boundaries must be accurate.
+6. **Gloss.** Choose difficult words *for this learner*: archaic/register-shifted forms, words above their band, false friends. Each gloss: pronunciation respelling (per language pack conventions; if no pack, state your invented convention in the companion), modern equivalent where helpful, meaning in this context. Density guardrail is level-dependent — beginner ~5% of tokens, intermediate/advanced ~10%, heritage reader ~20%. Above your level's guardrail, tell the learner the book may be too hard and suggest an on-ramp, but if they chose the book knowingly, gloss it anyway and say so.
 7. **Companion.** Who's who, what to notice, difficult-word list, exactly one good discussion question.
-8. **Verify.** Run every gate in `evals/`: package lint, sync check, gloss spot-check (fresh context re-derives a sample), pronunciation conformance, rights recorded. Fix failures; never silently ship them.
-9. **Present.** Hand over the player + package, explain tap-a-word, and ask for feedback on voice, sync, and gloss pitch before building the next chapter.
+8. **Verify.** Run every gate in `evals/` you can: package lint (always), sync check (if audio), gloss spot-check and pronunciation conformance (fresh context if you can spawn one; if you are a lone agent, re-derive a 20-gloss sample in a separate pass and say that is what you did — never claim a check you did not run), rights recorded. Fix failures; never silently ship them.
+9. **Present.** Hand over the package (and the player, once `player/` ships — until then say plainly that reading is text + companion + audio file), explain tap-a-word, and ask for feedback on voice, sync, and gloss pitch before building the next chapter.
 
 ## Judgment defaults
 

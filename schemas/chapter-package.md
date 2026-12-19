@@ -4,14 +4,45 @@ One directory per chapter. Plain files. `schema_version: 1` in `chapter.json`; n
 
 ```
 <book>/<chapter>/
-  chapter.json    metadata: title, author, chapter, languages, learner level,
-                  source, rights basis, schema_version, generator (agent + date)
-  text.json       paragraphs[] -> sentences[] -> words[]  (stable IDs, surface text)
-  audio.mp3       narration
-  timings.json    duration; per sentence and word: id, start, end (seconds)
-  glossary.json   entries keyed by surface form (see glossary-entry)
+  chapter.json    metadata: title, author, chapter, target/known language,
+                  learner_level, source, rights_basis, schema_version,
+                  generated_by (agent + date), audio_file, audio_included
+  text.txt        the reading text, faithful to the edition (canonical)
+  text.json       OPTIONAL derived segmentation: paragraphs -> sentences ->
+                  words with stable IDs (p1-s0-w3 style). If present it must
+                  match text.txt word for word.
+  audio.mp3       narration (name declared in chapter.json audio_file)
+  timings.json    duration; per sentence and word: start, end (seconds)
+  glossary.json   {"words": {surface: entry}} (see glossary-entry)
   companion.md    who's who, what to notice, one discussion question
-  learner.json    position, speed, theme, saved words, known words
+  learner.json    OPTIONAL learner state, owned by the learner (shape below)
 ```
 
-Rules: every word in `text.json` has timings; timings monotonic and within audio duration; every glossary key occurs in the text; rights basis recorded or the package is invalid.
+## Package states (decision 2026-12-18, from EXP-000 pilot)
+
+- **Full read-along:** audio + timings present (audio may be declared
+  `audio_included: false` when it ships via release/regeneration, as in the
+  golden example, but timings must still align to a real narration).
+- **Text-only:** no narration yet. Declare `"audio_included": false`, ship
+  **no** timings.json, and state in `audio_note` what is owed (voice choice →
+  narrate → align → re-lint). Lint passes with a warning. **Never fake
+  timings** to look complete; an honest text-only package beats a lying
+  full one.
+- **Excerpt:** if a chapter is much longer than one sitting (~800–1,200
+  words ≈ 10 min), excerpt at a coherent break or split into sittings, and
+  label it in `chapter.json` chapter field and the companion. Never silently
+  truncate.
+
+Rules: every word timed (full packages); timings monotonic and within audio
+duration; every glossary key occurs in the text; rights basis recorded or
+the package is invalid.
+
+## learner.json shape (optional, learner-owned)
+
+```json
+{"position": {"paragraph": 0, "sentence": 0}, "speed": 1.0, "theme": "light",
+ "saved_words": [], "known_words": []}
+```
+
+Agents may create it empty; only the learner's reading updates it. It never
+leaves the learner's files.

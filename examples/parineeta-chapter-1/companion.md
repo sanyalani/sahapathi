@@ -2,7 +2,7 @@
 
 ## How to use this
 1. Listen once without reading, just for the rhythm of Sarat Chandra's sadhu-bhasha narration and spoken Bangla dialogue.
-2. Listen again while following `chapter-01-bangla.txt`.
+2. Listen again while following `text.txt`.
 3. Mark only words that block meaning. Do not stop for every unfamiliar word.
 
 ## Chapter 1 — who is who

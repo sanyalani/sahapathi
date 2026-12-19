@@ -12,3 +12,5 @@
 - **2026-12-18 — Founder cadence:** daily decisions brief + weekly CEO report.
 - **2026-12-18 — Strategy Office established** for recursive self-improvement within the charter; mission changes remain founder decisions.
 - **2026-12-18 — Everything on GitHub, public, CEO-managed.** Founder created sanyalani/sahapathi; founding snapshot pushed (7dc0a41, 37 files, listing the 7 local commits). Founder directed public visibility and end-to-end CEO operation, superseding private-until-gate. Launch *announcement* still waits for stranger-agent proof; the repo itself is public and managed in the open.
+- **2026-12-18 — Text-only is a legitimate package state** (EXP-000 pilot): declared `audio_included: false`, no timings, narration owed and named. Never fake timings. Lint passes with warning.
+- **2026-12-18 — EXP-000 pilot run** (Spanish/Quixote, not counted toward the 5): concept/schema/gloss craft transferred; build pipeline (TTS guidance, player, segment.py, pack-draft procedure) did not. 13 stumbles logged in evals/exp-000-scoring.md; doc+lint fixes shipped same hour.

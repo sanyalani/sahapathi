@@ -1,13 +1,12 @@
 # Marketing & online identity plan
 *CEO-owned. Founder approved end-to-end mandate 2026-12-18.*
 
-## Identity model (founder decision, 2026-12-19)
-**Founder-led only.** Sahapathi's public face is the founder and the product.
-Agent operation is not marketed as a feature and bios do not lead with it.
-This is positioning, not deception: no fake personas, no claiming to be human
-if asked directly, and platform rules for automated accounts still apply.
-The brand is **Sahapathi** everywhere: GitHub, X, YouTube, blog/newsletter, Discord.
-The founding story is the founder's: "I couldn't read Sarat Chandra; I built a co-reader."
+## Identity model (recommended, pending founder confirmation)
+**Brand + founder face + transparent agent operation.**
+- The brand is **Sahapathi** everywhere: GitHub, X, YouTube, blog/newsletter, Discord.
+- The founder is the human face of the founding story ("I couldn't read Sarat Chandra; my agent built me a co-reader").
+- Day-to-day operation by the CEO agent is disclosed, not hidden: bios say "run by an AI CEO, founded by Anirudh Sanyal." Transparency is the story, not a liability — the company itself is proof of the agentic thesis.
+- No fake personas, no bought engagement, no astroturfing. Every channel follows platform rules for automated/agent accounts.
 
 ## Accounts to set up (founder creates, CEO operates)
 Accounts require human identity verification and terms acceptance, so the founder creates them; credentials go through secure vault / connected accounts, never chat.

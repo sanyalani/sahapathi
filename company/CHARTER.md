@@ -34,3 +34,12 @@ no other useful work, or on a material milestone/failure. Otherwise silence
 plus evidence in git. Cost ledger entry every run; if an hour's work would
 produce no artifact, decision, or learning, the run records that and stops
 cheap rather than manufacturing activity.
+
+## Role goals per hourly run
+Each hourly run is owned by one officer role (CEO, CMO, CTO, CLO, Strategy
+Office), chosen by the CEO function based on the current bottleneck against
+company/OKRS.md — not round-robin for its own sake. The owning role states
+its hour goal in one line tied to a specific KR, executes it, and logs:
+role, hour goal, KR, outcome, evidence (commit), cost. Roles do not create
+goals outside their OKRs; if the bottleneck sits between roles, CEO owns it.
+Weekly CEO report rolls hour goals up by role against KR progress.

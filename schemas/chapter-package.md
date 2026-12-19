@@ -33,9 +33,14 @@ One directory per chapter. Plain files. `schema_version: 1` in `chapter.json`; n
   label it in `chapter.json` chapter field and the companion. Never silently
   truncate.
 
-Rules: every word timed (full packages); timings monotonic and within audio
-duration; every glossary key occurs in the text; rights basis recorded or
-the package is invalid.
+Rules (all lint-enforced, see `tools/test_lint_package.py` for the seeded
+defects): every word timed (full packages — no sentence-sync-only state in
+v1); timings monotonic, within audio duration, and word-for-word the same
+text as `text.txt`; timings name the narration they align to (`audio_file`);
+every glossary key occurs in the text (case-insensitive); `source` and
+`rights_basis` recorded or the package is invalid; `schema_version` must be
+1. A text-only package should carry an `audio_note` stating what narration
+is owed.
 
 ## learner.json shape (optional, learner-owned)
 

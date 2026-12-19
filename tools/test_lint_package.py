@@ -164,6 +164,10 @@ mutated("orphan glossary entry warns",
         lambda p: edit_json(p, "glossary.json", lambda g: g["words"].update(
             {"adios": {"pronunciation": "ah-DYOHS", "meaning": "goodbye"}})),
         0, "orphan")
+mutated("punctuated duplicate glossary key fails",
+        lambda p: edit_json(p, "glossary.json", lambda g: g["words"].update(
+            {"hola.": {"pronunciation": "OH-lah", "meaning": "hello"}})),
+        1, "duplicates")
 mutated("empty glossary warns",
         lambda p: p.update({"glossary.json": json.dumps({"words": {}})}),
         0, "glossary has no entries")

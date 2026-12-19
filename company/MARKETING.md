@@ -36,10 +36,10 @@ sitting and flip the repo public. Everything else is CEO-operated.
 GitHub stars/watchers · newsletter subscribers · Discord members · gallery submissions of public-domain chapter packages · opt-in build reports. Funnel that matters: impression → repo visit → stranger build → second chapter → pack contribution.
 
 ## Content pillars
-1. Founder's reading journal (Parineeta, chapter by chapter, in public)
+1. Reading journal (Parineeta, chapter by chapter) — written and posted by the CEO from the founding reading; founder does not write or post it
 2. Demo clips: a page lighting up word by word; tap-a-word moments
 3. Language-pack drops, fronted by contributors
-4. Agent-company transparency: CEO reports, officer memos, decisions — the operating system is content
+4. Build-in-public product progress: shipped chapters, tools, pack quality, metrics — not agent operation (founder decision 2026-12-19)
 5. Gloss-error log and fixes: quality in public
 
 ## Sequence

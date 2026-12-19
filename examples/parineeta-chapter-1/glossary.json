@@ -111,11 +111,6 @@
       "pronunciation": "ke-ra-nee",
       "meaning": "a clerk"
     },
-    "কেরানী।": {
-      "modern": "কেরানি",
-      "pronunciation": "ke-ra-nee",
-      "meaning": "a clerk"
-    },
     "কোহিনুর": {
       "modern": "কোহিনূর হীরে",
       "pronunciation": "ko-hi-nur",
@@ -259,7 +254,7 @@
     "দিয়া": {
       "modern": "দিয়ে",
       "pronunciation": "di-ya",
-      "meaning": "with, by means of (old literary form of দিয়ে)"
+      "meaning": "with, by means of; here in ঠেস দিয়া, leaning against (old literary form of দিয়ে)"
     },
     "দীর্ঘনিশ্বাস": {
       "modern": "লম্বা শ্বাস",
@@ -334,12 +329,12 @@
     "পড়িয়াছে": {
       "modern": "পড়েছে",
       "pronunciation": "po-ri-ya-chhe",
-      "meaning": "has fallen / has been placed (old literary form)"
+      "meaning": "has fallen; here in বাঁধা পড়িয়াছে, has been mortgaged (old literary form)"
     },
     "পড়েচে": {
       "modern": "পড়েছে",
       "pronunciation": "po-re-che",
-      "meaning": "has fallen (spoken form of the time)"
+      "meaning": "has fallen; here in বাঁধা পড়েচে, has been mortgaged (spoken form of the time)"
     },
     "পারতুম": {
       "modern": "পারতাম",
@@ -529,7 +524,7 @@
     "লক্ষপতি": {
       "modern": "লাখপতি",
       "pronunciation": "lok-kho-po-ti",
-      "meaning": "a millionaire (literally, owner of lakhs)"
+      "meaning": "a lakhpati: a rich man, owner of lakhs of rupees"
     },
     "শক্তিশেল": {
       "modern": "শক্তিশেল",

@@ -244,11 +244,25 @@ def main():
     if not entries:
         warnings.append("glossary has no entries: help on tap is the product")
     word_set = {norm(w) for w in words}
+    seen_stems = {}
     for key, entry in entries.items():
         stem = norm(key)
         if not stem:
             errors.append(f"glossary entry {key!r}: empty key")
             continue
+        # Keys are punctuation-stripped surfaces (glossary note, schema);
+        # a punctuated or case-variant duplicate (কেরানী। beside কেরানী,
+        # found in the 2026-12-19 gloss audit) is unreachable dead weight
+        # that inflates entry counts and gloss-density math.
+        if key != key.strip(PUNCT):
+            errors.append(f"glossary entry {key!r}: key carries punctuation; "
+                          f"use the stripped surface {key.strip(PUNCT)!r}")
+        if stem in seen_stems:
+            errors.append(f"glossary entry {key!r}: duplicates "
+                          f"{seen_stems[stem]!r} after punctuation/case "
+                          "normalization; keep one entry")
+        else:
+            seen_stems[stem] = key
         # Keys may be lemmas; inflected surfaces (সূতিকাগৃহের for সূতিকাগৃহ)
         # count as occurrences.
         if stem not in word_set and not any(w.startswith(stem) for w in word_set):

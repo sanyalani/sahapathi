@@ -75,6 +75,15 @@ def main():
     text_words = words_from_text(root)
     if text_words is None:
         errors.append("missing text.txt (or text.json)")
+    # Schema rule, checked mechanically: derived text.json must match the
+    # canonical text.txt word for word (tools/segment.py --check).
+    if (root / "text.txt").exists() and (root / "text.json").exists():
+        sys.path.insert(0, str(pathlib.Path(__file__).parent))
+        import segment as segment_tool
+        for e in segment_tool.check(
+                (root / "text.txt").read_text(),
+                json.loads((root / "text.json").read_text())):
+            errors.append(e)
 
     words = []
     if timings is None:

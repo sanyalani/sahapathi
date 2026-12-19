@@ -15,6 +15,8 @@ Usage:
 Requires ffmpeg/ffprobe on PATH.
 """
 import argparse, json, math, pathlib, re, subprocess, sys
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import segment as segment_tool
 
 
 def probe_duration(audio: pathlib.Path) -> float:
@@ -101,17 +103,23 @@ def main():
     ap.add_argument("--text", required=True)
     ap.add_argument("--audio", required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--terminators", default="।?!",
-                    help="sentence-ending characters")
+    ap.add_argument("--lang", help="language preset for segmentation "
+                                   "(see segment.py); default bn-style ।?!")
+    ap.add_argument("--terminators",
+                    help="override sentence-ending characters")
     ap.add_argument("--noise", type=float, default=-35)
     ap.add_argument("--min-silence", type=float, default=0.25)
     args = ap.parse_args()
 
     text = pathlib.Path(args.text).read_text()
+    # Same splitter as segment.py, so timings sentences always match
+    # text.json sentences for the same text/language.
+    preset = segment_tool.PRESETS.get((args.lang or "bn").lower(),
+                                      segment_tool.DEFAULT)
+    sents = segment_tool.split_paragraphs(
+        text, args.terminators or preset["terminators"],
+        preset["abbreviations"])
     paras = [p.strip() for p in text.split("\n\n") if p.strip()]
-    split_re = re.compile(r"(?<=[%s])\s+" % re.escape(args.terminators))
-    sents = [(pi, s.strip()) for pi, para in enumerate(paras)
-             for s in split_re.split(para) if s.strip()]
 
     audio = pathlib.Path(args.audio)
     duration = probe_duration(audio)

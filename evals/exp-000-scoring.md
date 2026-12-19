@@ -34,8 +34,10 @@ hour: text-only package state + lint support (text-derived orphan/density
 checks, level-dependent density, Spanish punctuation), schema/example
 reconciliation (text.txt canonical, learner.json optional+shape, glossary
 required fields), SKILL.md level definitions/TTS fallback/edition+excerpt
-policy, language-pack draft procedure. Remaining stumbles: no segment.py, no tested TTS voices in any pack.
-(No player — closed 2026-12-19: `player/index.html`, tested vs golden example.)
+policy, language-pack draft procedure. Remaining stumble: no tested TTS voices in any pack.
+(No player — closed 2026-12-19: `player/index.html`, tested vs golden example.
+No segment.py — closed 2026-12-19: `tools/segment.py`, golden chapter
+reproduces timings.json's 96 sentences exactly; align.py + lint wired to it.)
 Pilot package: 1,013 words, 65 glosses, excerpt labelled, rights recorded.
 Not counted toward the 5 (shared model family/context). Gloss precision
 still unmeasured — audit before official builds.

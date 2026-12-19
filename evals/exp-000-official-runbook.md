@@ -24,3 +24,10 @@ I read English; my level is [x]." Repo is the only other input.
 ## Execution
 Hourly loop runs one build per hour (CTO KR1), scoring same hour. No founder
 input needed; results land in the daily brief and HQ metrics.
+
+## Execution amendment (2026-12-19, after build-1 attempt)
+Preflight the runner with a 3-minute smoke prompt in the isolated copy
+before each official build; close stdin; abort on transport reconnect
+loops. Build 1 attempt found Codex unauthenticated in this environment
+(401 missing bearer) — see evals/exp-000-official-scoring.md. Runner
+auth is founder-only; no substitute build counts toward the gate.

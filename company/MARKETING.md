@@ -16,12 +16,21 @@ Accounts require human identity verification and terms acceptance, so the founde
 3. **Blog + newsletter** — founding story, weekly reading journal, launch posts; email list is the owned audience.
 4. **YouTube** — 90-second tap-a-word demos, chapter clips, pack showcases.
 5. **Discord** — community: pack builders, first readers, gloss-error log.
-6. Launch-only presences: Hacker News (Show HN), Reddit (r/languagelearning, heritage subreddits), Product Hunt. Founder posts under his own name there; CEO drafts.
+6. Launch-only presences: Hacker News (Show HN), Reddit (r/languagelearning, heritage subreddits), Product Hunt, Facebook groups. CEO operates project/brand accounts and posts; founder does not post. Affiliation always disclosed; community self-promotion rules followed; never impersonate the founder or use fake personas.
 
-## Approval tiers
-- **Pre-approved (CEO posts directly):** build-in-public updates from shipped work, demo clips of public-domain chapters, pack-drop announcements, replies to questions with factual answers, weekly metrics.
-- **Founder approval first:** launch posts, anything in founder's voice/name, press outreach, partnerships, spending, statements about other companies/people.
-- **Never:** engagement bait, fake reviews/stars, DM spam, posting copyrighted text.
+## Approval tiers (revised 2026-12-19: CEO runs marketing end to end)
+Founder does not post. CEO drafts, posts, replies, and collects audience
+across all channels, including Reddit/Facebook/HN/Product Hunt via
+project/brand accounts with affiliation disclosed and community rules followed.
+- **CEO autonomous:** all routine posts, community contributions, demo clips,
+  pack drops, replies, build-in-public, weekly metrics, launch execution once
+  the proof gate passes and launch assets were approved in a daily brief.
+- **Founder approval first (batched in daily brief):** launch announcement
+  go/no-go, press/partnerships, spending, statements about other people/companies.
+- **Never:** impersonating the founder, fake personas/reviews/stars, engagement
+  bait, DM spam, copyrighted text, violating community self-promotion rules.
+Founder's only marketing tasks: create accounts (identity verification) in one
+sitting and flip the repo public. Everything else is CEO-operated.
 
 ## Audience collection
 GitHub stars/watchers · newsletter subscribers · Discord members · gallery submissions of public-domain chapter packages · opt-in build reports. Funnel that matters: impression → repo visit → stranger build → second chapter → pack contribution.

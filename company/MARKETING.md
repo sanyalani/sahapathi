@@ -1,12 +1,13 @@
 # Marketing & online identity plan
 *CEO-owned. Founder approved end-to-end mandate 2026-12-18.*
 
-## Identity model (recommended, pending founder confirmation)
-**Brand + founder face + transparent agent operation.**
-- The brand is **Sahapathi** everywhere: GitHub, X, YouTube, blog/newsletter, Discord.
-- The founder is the human face of the founding story ("I couldn't read Sarat Chandra; my agent built me a co-reader").
-- Day-to-day operation by the CEO agent is disclosed, not hidden: bios say "run by an AI CEO, founded by Anirudh Sanyal." Transparency is the story, not a liability — the company itself is proof of the agentic thesis.
-- No fake personas, no bought engagement, no astroturfing. Every channel follows platform rules for automated/agent accounts.
+## Identity model (founder decision, 2026-12-19)
+**Founder-led only.** Sahapathi's public face is the founder and the product.
+Agent operation is not marketed as a feature and bios do not lead with it.
+This is positioning, not deception: no fake personas, no claiming to be human
+if asked directly, and platform rules for automated accounts still apply.
+The brand is **Sahapathi** everywhere: GitHub, X, YouTube, blog/newsletter, Discord.
+The founding story is the founder's: "I couldn't read Sarat Chandra; I built a co-reader."
 
 ## Accounts to set up (founder creates, CEO operates)
 Accounts require human identity verification and terms acceptance, so the founder creates them; credentials go through secure vault / connected accounts, never chat.
@@ -34,3 +35,28 @@ GitHub stars/watchers · newsletter subscribers · Discord members · gallery su
 
 ## Sequence
 Proof before noise: no public launch until stranger-agent test + generality proof pass (see evals/stranger-agent-test.md). Identity setup and content preparation happen before; the flip to public is the launch act.
+
+## Where users come from (acquisition plan, 2026-12-19)
+Three wedges, in order:
+1. **Heritage readers** — diaspora communities who speak but cannot comfortably
+   read the ancestral language. Channels: Bengali/Hindi/Urdu diaspora groups,
+   subreddits (r/bengali, r/hindi, r/Urdu, r/languagelearning), Facebook groups,
+   cultural associations, weekend language schools. Offer: a founding-text
+   chapter package (Parineeta, Premchand) they can try in minutes.
+2. **Agent-native builders** — people already running Muse/Codex/Cursor
+   who want their agent to do something personal. Channels: Show HN, Agent
+   Skills registries/directories, GitHub topics, X build-in-public, MCP/skill
+   communities. Offer: one prompt, repo-only build, lint-verified.
+3. **Language learners + teachers** — intermediate learners stuck between
+   apps and real books; teachers who want graded real-text material.
+   Channels: r/languagelearning, learner Discords, teacher newsletters,
+   YouTube demos. Offer: bring your own book, help on tap, no streaks.
+
+Flywheel: each new language pack is a launch into that language's community;
+each public-domain gallery chapter is shareable proof; each stranger build
+report is content. Partnerships later: diaspora cultural orgs, language
+schools, public-domain archives (Wikisource communities).
+What we will not do: ads (zero budget), SEO content farms, influencer outreach
+before proof, posting in communities without contributing value first.
+First-100 math: launch posts (HN + 2-3 communities) + pack drops x3 +
+founder journal + gallery. Conversion target: >=10% repo visit -> build attempt.

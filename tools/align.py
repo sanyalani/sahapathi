@@ -66,10 +66,18 @@ def assign_sentences(sents, segs):
         for j in range(m):
             if dp[i][j] >= INF:
                 continue
-            for t in range(j + 1, min(m, j + 8) + 1):
+            # No fixed segment cap: a long sentence narrated with many
+            # breath pauses legitimately spans 10+ segments, and a hard
+            # cap silently hands the overflow to the next sentence
+            # (3.4s drift in tools/test_align.py, 2026-12-19). Prune by
+            # duration instead: stop extending once this sentence's
+            # speech is far beyond any plausible pace for its length.
+            for t in range(j + 1, m + 1):
                 if m - t < n - i - 1:
-                    continue
+                    break
                 speech = pref[t] - pref[j]
+                if t > j + 1 and speech > 5 * exp + 3.0:
+                    break
                 cost = (math.log((speech + 0.2) / (exp + 0.2)) ** 2) * max(1.0, exp)
                 pause = segs[t - 1][2]
                 cost -= (2.2 if para_end else 1.2) * min(pause, 0.9)

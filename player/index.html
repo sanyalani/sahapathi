@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahapathi — co-reader</title>
+<!--
+  Sahapathi reference player. One static page, no dependencies, no network.
+  Open this file in a browser, then open a chapter-package folder
+  (see schemas/chapter-package.md). Everything stays on the learner's
+  machine: no accounts, no uploads, no tracking. Saved words live in
+  localStorage and can be exported as learner.json.
+-->
+<style>
+  :root { color-scheme: light dark; --bg:#faf9f6; --fg:#1c1a17; --muted:#6b665e;
+          --accent:#2563eb; --hl:#fde68a; --card:#fff; --line:#e5e0d5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16150f; --fg:#ece7db; --muted:#a39a89; --hl:#7c5c00;
+            --card:#211f18; --line:#38342a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:17px/1.65 Georgia, "Noto Serif", serif; }
+  header, main { max-width: 44rem; margin: 0 auto; padding: 0 1.1rem; }
+  header { padding-top: 1.4rem; }
+  h1 { font-size: 1.5rem; margin: .2rem 0; }
+  .sub { color: var(--muted); font-size: .92rem; }
+  #drop { border: 1.5px dashed var(--line); border-radius: .7rem;
+          padding: 1.6rem; text-align: center; margin: 1.2rem 0; }
+  #drop.over { border-color: var(--accent); }
+  button, select, label.btn { font: inherit; font-size: .92rem; cursor: pointer;
+    background: var(--card); color: var(--fg); border: 1px solid var(--line);
+    border-radius: .5rem; padding: .35rem .8rem; }
+  #controls { display:none; gap:.5rem; align-items:center; flex-wrap:wrap;
+              position: sticky; top:0; background:var(--bg); padding:.6rem 0;
+              border-bottom:1px solid var(--line); z-index:5; }
+  #banner { display:none; background:var(--card); border:1px solid var(--line);
+            border-radius:.6rem; padding:.7rem 1rem; font-size:.92rem; margin:1rem 0; }
+  #text p { margin: 0 0 1.1em; font-size: 1.22rem; line-height: 1.9; }
+  .w { cursor: pointer; border-radius: .25rem; padding: 0 .06em; }
+  .w.glossed { text-decoration: underline dotted var(--accent) 1.5px;
+               text-underline-offset: .28em; }
+  .w.saved { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+  .w.now { background: var(--hl); }
+  #gloss { display:none; position: fixed; left:50%; transform:translateX(-50%);
+           bottom:1rem; width:min(34rem, calc(100vw - 2rem)); background:var(--card);
+           border:1px solid var(--line); border-radius:.8rem; padding:1rem 1.2rem;
+           box-shadow:0 8px 30px rgba(0,0,0,.18); z-index:10; }
+  #gloss .head { font-size:1.35rem; }
+  #gloss .pron { color:var(--accent); font-style:italic; }
+  #gloss .row { margin:.25rem 0; }
+  #gloss .lbl { color:var(--muted); font-size:.8rem; text-transform:uppercase;
+                letter-spacing:.06em; }
+  #companion { border-top:1px solid var(--line); margin:2.5rem 0 4rem;
+               font-size:.98rem; }
+  #saved { font-size:.92rem; color:var(--muted); margin-bottom:4rem; }
+  .err { color:#b91c1c; }
+</style>
+</head>
+<body>
+<header>
+  <div class="sub">সহপাঠী · Sahapathi co-reader</div>
+  <h1 id="title">Open a chapter package</h1>
+  <div class="sub" id="meta">Your book, your files. Nothing leaves this machine.</div>
+  <div id="drop">
+    <p>Drop a chapter-package folder here, or</p>
+    <label class="btn">Open folder <input id="folder" type="file" webkitdirectory hidden></label>
+    <label class="btn">Open files <input id="files" type="file" multiple hidden></label>
+  </div>
+  <div id="controls">
+    <button id="play">▶ Play</button>
+    <span class="sub" id="clock">0:00 / 0:00</span>
+    <select id="speed" aria-label="Speed">
+      <option>0.6</option><option>0.75</option><option>0.9</option>
+      <option selected>1</option><option>1.15</option><option>1.3</option>
+    </select>
+    <button id="export">Export learner.json</button>
+  </div>
+  <div id="banner"></div>
+</header>
+<main>
+  <div id="text"></div>
+  <div id="companion"></div>
+  <div id="saved"></div>
+</main>
+<div id="gloss" role="dialog" aria-live="polite"></div>
+<audio id="audio" preload="metadata"></audio>
+
+<script>
+"use strict";
+/*CORE-BEGIN — pure package logic; extracted and tested by player/test_player.js*/
+const PUNCT = "।?!,;:—\"'().¿¡…«»“”‘’";
+function stripPunct(w) {
+  let a = 0, b = w.length;
+  while (a < b && PUNCT.includes(w[a])) a++;
+  while (b > a && PUNCT.includes(w[b - 1])) b--;
+  return w.slice(a, b);
+}
+/* Exact key first; else longest glossary key that is a prefix of the surface
+   (inflected form of a lemma key, matching lint_package.py's rule). */
+function lookupGloss(surface, words) {
+  const s = stripPunct(surface);
+  if (!s || !words) return null;
+  if (words[s]) return { key: s, entry: words[s] };
+  let best = null;
+  for (const k of Object.keys(words))
+    if (s.startsWith(k) && (!best || k.length > best.length)) best = k;
+  return best ? { key: best, entry: words[best] } : null;
+}
+/* timings.json -> flat word list in reading order, paragraph breaks kept. */
+function flattenTimings(timings) {
+  const out = [];
+  for (const p of timings.paragraphs || [])
+    for (const s of p.sentences || [])
+      for (const w of s.words || [])
+        out.push({ text: w.text, start: w.start, end: w.end,
+                   para: p.index ?? 0, sentence: s.index ?? 0 });
+  return out;
+}
+/* Index of the word being spoken at time t (last word with start <= t),
+   or -1 before the first. Binary search; words are start-sorted. */
+function wordAtTime(words, t) {
+  let lo = 0, hi = words.length - 1, ans = -1;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    if (words[mid].start <= t) { ans = mid; lo = mid + 1; } else hi = mid - 1;
+  }
+  return ans;
+}
+/* text.txt -> paragraphs of surface words (text-only packages). */
+function parseText(txt) {
+  return txt.trim().split(/\n\s*\n/).filter(Boolean)
+    .map(p => p.replace(/\s+/g, " ").trim().split(" ").filter(Boolean));
+}
+function fmtTime(s) {
+  if (!isFinite(s) || s < 0) s = 0;
+  const m = Math.floor(s / 60), r = Math.floor(s % 60);
+  return m + ":" + String(r).padStart(2, "0");
+}
+/*CORE-END*/
+
+const $ = id => document.getElementById(id);
+const state = { chapter: null, glossary: {}, words: [], timed: false,
+                saved: new Set(), nowIdx: -1, spans: [] };
+const audio = $("audio");
+
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g,
+  c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c])); }
+
+function savedKey() {
+  const c = state.chapter || {};
+  return "sahapathi:" + (c.title || "") + "|" + (c.chapter || "");
+}
+function persistSaved() {
+  try { localStorage.setItem(savedKey(), JSON.stringify([...state.saved])); }
+  catch (e) { /* private mode: saved words just don't persist */ }
+  renderSaved();
+}
+function renderSaved() {
+  $("saved").textContent = state.saved.size
+    ? "Saved words (" + state.saved.size + "): " + [...state.saved].join(" · ")
+    : "";
+  state.spans.forEach((sp, i) =>
+    sp.classList.toggle("saved", state.saved.has(stripPunct(state.words[i].text))));
+}
+
+async function openPackage(fileList) {
+  const files = {};
+  for (const f of fileList) files[f.name] = f;
+  const read = async n => files[n] ? await files[n].text() : null;
+  const banner = $("banner"); banner.style.display = "none";
+  try {
+    const chapterTxt = await read("chapter.json");
+    if (!chapterTxt) throw new Error("No chapter.json in that folder — " +
+      "pick the chapter-package folder itself (see schemas/chapter-package.md).");
+    state.chapter = JSON.parse(chapterTxt);
+    const glossTxt = await read("glossary.json");
+    state.glossary = glossTxt ? (JSON.parse(glossTxt).words || {}) : {};
+    const timingsTxt = await read("timings.json");
+    const textTxt = await read("text.txt");
+    const companion = await read("companion.md");
+    const learnerTxt = await read("learner.json");
+
+    const c = state.chapter;
+    $("title").textContent = [c.title, c.chapter].filter(Boolean).join(" — ");
+    $("meta").textContent = [c.author, c.learner_level,
+      c.rights_basis].filter(Boolean).join(" · ");
+    document.title = c.title || "Sahapathi";
+
+    /* Saved words: learner.json in the package wins, else localStorage. */
+    state.saved = new Set();
+    if (learnerTxt) {
+      const l = JSON.parse(learnerTxt);
+      (l.saved_words || []).forEach(w => state.saved.add(w));
+      if (l.speed) { audio.playbackRate = l.speed; $("speed").value = String(l.speed); }
+    } else {
+      try { (JSON.parse(localStorage.getItem(savedKey()) || "[]"))
+              .forEach(w => state.saved.add(w)); } catch (e) {}
+    }
+
+    /* Audio: the declared file if present, else any audio file dropped in. */
+    const audioFile = (c.audio_file && files[c.audio_file]) ||
+      Object.values(files).find(f => /\.(mp3|m4a|ogg|wav)$/i.test(f.name));
+    if (audioFile) audio.src = URL.createObjectURL(audioFile);
+    else audio.removeAttribute("src");
+
+    if (timingsTxt) {
+      state.timed = true;
+      state.words = flattenTimings(JSON.parse(timingsTxt));
+      if (!audioFile) showBanner("Timings are in this package but the narration " +
+        "audio is not. " + (c.audio_note || "Add the audio file to hear it read; " +
+        "tap any word for its meaning meanwhile."));
+    } else {
+      /* Honest text-only state (decision 2026-12-18): never fake timings. */
+      state.timed = false;
+      if (!textTxt) throw new Error("Package has neither timings.json nor text.txt.");
+      state.words = parseText(textTxt).flatMap((para, pi) =>
+        para.map(text => ({ text, para: pi })));
+      showBanner("Text-only package — narration not built yet. " +
+        (c.audio_note || "Tap any underlined word for its meaning."));
+    }
+    renderText();
+    $("controls").style.display = audioFile ? "flex" : "none";
+    $("companion").innerHTML = companion ? renderMd(companion) : "";
+    renderSaved();
+  } catch (e) {
+    showBanner('<span class="err">' + esc(e.message) + "</span>", true);
+  }
+}
+function showBanner(html, isHtml) {
+  const b = $("banner");
+  b.innerHTML = isHtml ? html : esc(html);
+  b.style.display = "block";
+}
+
+function renderText() {
+  const root = $("text"); root.innerHTML = ""; state.spans = [];
+  let para = null, curPara = -1;
+  state.words.forEach((w, i) => {
+    if (w.para !== curPara) { para = document.createElement("p");
+                              root.appendChild(para); curPara = w.para; }
+    const sp = document.createElement("span");
+    sp.className = "w" + (lookupGloss(w.text, state.glossary) ? " glossed" : "");
+    sp.textContent = w.text;
+    sp.onclick = () => tapWord(i);
+    para.appendChild(sp); para.appendChild(document.createTextNode(" "));
+    state.spans.push(sp);
+  });
+}
+
+function tapWord(i) {
+  const w = state.words[i];
+  if (state.timed && audio.src && isFinite(w.start)) {
+    audio.currentTime = w.start; audio.play();
+  }
+  const hit = lookupGloss(w.text, state.glossary);
+  const box = $("gloss");
+  const surface = stripPunct(w.text);
+  if (!hit) { box.style.display = "none"; return; }
+  const e = hit.entry, isSaved = state.saved.has(hit.key);
+  box.innerHTML =
+    '<div class="head">' + esc(hit.key) +
+      (e.pronunciation ? ' <span class="pron">' + esc(e.pronunciation) + "</span>" : "") +
+      "</div>" +
+    (hit.key !== surface ? '<div class="row sub">as it appears: ' + esc(surface) + "</div>" : "") +
+    '<div class="row">' + esc(e.meaning || "") + "</div>" +
+    (e.modern ? '<div class="row"><span class="lbl">today</span> ' + esc(e.modern) + "</div>" : "") +
+    (e.lemma && e.lemma !== hit.key ? '<div class="row"><span class="lbl">lemma</span> ' + esc(e.lemma) + "</div>" : "") +
+    (e.note ? '<div class="row sub">' + esc(e.note) + "</div>" : "") +
+    '<div class="row"><button id="saveBtn">' +
+      (isSaved ? "★ Saved — tap to remove" : "☆ Save this word") +
+      '</button> <button id="closeBtn">Close</button></div>';
+  box.style.display = "block";
+  $("closeBtn").onclick = () => box.style.display = "none";
+  $("saveBtn").onclick = () => {
+    isSaved ? state.saved.delete(hit.key) : state.saved.add(hit.key);
+    persistSaved(); tapWordRefresh(i);
+  };
+}
+function tapWordRefresh(i) { /* re-render popup without seeking again */
+  const t = audio.currentTime; tapWord(i);
+  if (audio.src) audio.currentTime = t;
+}
+
+/* Minimal, escape-first markdown for companion.md: headings, bold, lists. */
+function renderMd(md) {
+  return md.split(/\n/).map(line => {
+    const t = esc(line)
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*([^*]+)\*/g, "<em>$1</em>");
+    if (/^#{1,3}\s/.test(line)) return "<h3>" + t.replace(/^#{1,3}\s/, "") + "</h3>";
+    if (/^\s*[-*]\s/.test(line)) return "<li>" + t.replace(/^\s*[-*]\s/, "") + "</li>";
+    return t.trim() ? "<p>" + t + "</p>" : "";
+  }).join("\n");
+}
+
+/* Playback + highlighting */
+$("play").onclick = () => audio.paused ? audio.play() : audio.pause();
+audio.onplay = () => $("play").textContent = "⏸ Pause";
+audio.onpause = () => $("play").textContent = "▶ Play";
+$("speed").onchange = e => audio.playbackRate = parseFloat(e.target.value);
+function tick() {
+  if (state.timed && state.words.length) {
+    const i = wordAtTime(state.words, audio.currentTime);
+    if (i !== state.nowIdx) {
+      if (state.spans[state.nowIdx]) state.spans[state.nowIdx].classList.remove("now");
+      state.nowIdx = i;
+      const sp = state.spans[i];
+      if (sp) { sp.classList.add("now");
+                sp.scrollIntoView({ block: "center", behavior: "smooth" }); }
+    }
+  }
+  $("clock").textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration);
+  if (!audio.paused) requestAnimationFrame(tick);
+}
+audio.addEventListener("play", () => requestAnimationFrame(tick));
+audio.addEventListener("seeked", tick);
+audio.addEventListener("loadedmetadata", tick);
+
+$("export").onclick = () => {
+  const learner = { position: { paragraph: 0, sentence: 0 },
+                    speed: audio.playbackRate, theme: "light",
+                    saved_words: [...state.saved], known_words: [] };
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(
+    [JSON.stringify(learner, null, 2)], { type: "application/json" }));
+  a.download = "learner.json"; a.click(); URL.revokeObjectURL(a.href);
+};
+
+$("folder").onchange = e => openPackage(e.target.files);
+$("files").onchange = e => openPackage(e.target.files);
+const drop = $("drop");
+["dragover", "dragenter"].forEach(ev => drop.addEventListener(ev, e => {
+  e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach(ev => drop.addEventListener(ev, e => {
+  e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", e => openPackage(e.dataTransfer.files));
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") $("gloss").style.display = "none";
+  if (e.key === " " && audio.src && e.target === document.body) {
+    e.preventDefault(); audio.paused ? audio.play() : audio.pause(); }
+});
+</script>
+</body>
+</html>

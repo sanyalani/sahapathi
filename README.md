@@ -25,6 +25,7 @@ Start at [`AGENTS.md`](AGENTS.md). The build procedure is the skill at [`skills/
 | `skills/sahapathi/` | The playbook, as an Agent Skill (open standard) |
 | `schemas/` | Chapter package, glossary entry, learner state |
 | `language-packs/` | Per-language knowledge: pronunciation, archaic→modern, sources, voices |
+| `player/` | Reference player: one static page that opens any package from disk |
 | `tools/` | Deterministic scripts: segmentation, alignment, validation |
 | `evals/` | Quality gates a chapter must pass |
 | `examples/` | Golden examples (public domain) |

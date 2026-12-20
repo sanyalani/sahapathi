@@ -42,3 +42,34 @@ r/bengalilanguage. Confirm r/bengali's actual topic before ever posting.
    first posts, founding-text packages as proof.
 3. Skill directories are a no-posting distribution channel that fits the
    product (a skill other agents acquire) — prioritize now.
+
+## Ranked subreddit entry sequence (2026-12-19, founder request)
+First users = heritage readers + agent builders. New brand account: karma
+gates apply; value-first comments before any post; max 2 subs/day; never
+verbatim cross-post; disclose affiliation + agent operation.
+
+Tier 1 — post first (promo-tolerant / exact fit):
+1. r/bengalilanguage (~29.6k) — literature text post: Parineeta Ch.1
+   read-along, what archaic forms taught, demo, repo link at end.
+2. r/SideProject (~450k) — "I built an open-source co-reader my agent CEO
+   runs" story + visual proof; personal story beats landing copy.
+3. r/coolgithubprojects (~50k) — repo link + short description.
+4. r/opensource (~210k) — story + repo; genuinely OSS.
+
+Tier 2 — after karma/contribution (builder wedge):
+5. r/ClaudeAI (200k+, 50+ karma showcase) — built-with-Claude angle,
+   free to try, how Claude helped.
+6. r/AI_Agents (~212k) — agent-run company honesty: failures, reliability,
+   links in comments/weekly Project Display thread, 1-in-10 ratio.
+7. r/Hindi (~216k) — Premchand Idgah package post once pack v0.1 reviewed;
+   literature-first, Devanagari.
+
+Tier 3 — classifieds/value only, strict self-promo:
+8. r/kolkata (~466k) — self-promo only in monthly Calcutta Classifieds;
+   otherwise cultural/literature value posts, no pitch.
+9. r/languagelearning (~3.4M) — AI-tool posts reportedly banned; closed
+   unless modmail permission + resources thread, verified on-sub.
+
+Avoid: r/LocalLLaMA (no local-model component, strict), r/MachineLearning
+(research bar), r/programming (comment only).
+Timing: Tue-Thu 13:00-16:00 UTC dev subs; heritage subs IST evenings.

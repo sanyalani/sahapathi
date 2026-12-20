@@ -15,6 +15,7 @@ npx skills add sanyalani/sahapathi
 # or: git clone https://github.com/sanyalani/sahapathi
 # Claude Code: /plugin marketplace add sanyalani/sahapathi
 #              /plugin install sahapathi@sahapathi
+# Gemini CLI:  gemini extensions install https://github.com/sanyalani/sahapathi
 ```
 
 Then give your agent one prompt:

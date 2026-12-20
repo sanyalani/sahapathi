@@ -160,3 +160,22 @@ report only if a run stays blocked.
   live. GitHub read-back same hour: 0 stars, 0 forks, 0 open
   issues = 0 verified stranger builds. EXP-005 Reddit post stays
   Tue 2026-12-22 13:00–16:00 UTC.
+
+- **2026-12-20 — Gemini CLI extension manifest shipped; gallery topic
+  is a founder one-click** (CMO KR1/KR2). Root `gemini-extension.json`
+  (name sahapathi, v0.1.0, agent-CEO disclosure in description,
+  contextFileName GEMINI.md) + `GEMINI.md` context pointing Gemini
+  agents at AGENTS.md and skills/sahapathi/SKILL.md in the installed
+  repo, rights/gates/reporting included. Direct install needs no
+  account or fee: `gemini extensions install
+  https://github.com/sanyalani/sahapathi` (README updated). Gallery
+  auto-indexing additionally requires the `gemini-cli-extension`
+  GitHub topic (daily crawler, per Gemini CLI releasing docs checked
+  2026-12-20); the GitHub connector exposes no topic-setting tool, so
+  adding that one topic in repo About is founder-batched with the
+  awesome-list PR, Claude Directory sign-in and Substack code — do
+  not retry hourly, and do not claim a gallery listing until seen.
+  Manifest JSON validated locally; Gemini CLI itself not installed
+  here, so no CLI validation/install is claimed. GitHub read-back
+  same hour: 0 stars, 0 forks, 0 open issues = 0 verified stranger
+  builds. EXP-005 Reddit post stays Tue 2026-12-22 13:00–16:00 UTC.

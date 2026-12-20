@@ -179,3 +179,20 @@ report only if a run stays blocked.
   here, so no CLI validation/install is claimed. GitHub read-back
   same hour: 0 stars, 0 forks, 0 open issues = 0 verified stranger
   builds. EXP-005 Reddit post stays Tue 2026-12-22 13:00–16:00 UTC.
+
+- **2026-12-20 — Copilot custom-agent profile shipped; fourth harness**
+  (CMO KR1/KR2). `.github/agents/sahapathi.agent.md` (name +
+  description frontmatter, tools omitted = all enabled per GitHub
+  custom-agents docs checked 2026-12-20) makes `sahapathi` a
+  selectable agent when the repo is opened in VS Code Copilot Chat,
+  Copilot CLI, or the GitHub agents tab. Deliberately no
+  `.github/muse-instructions.md`: Copilot already reads AGENTS.md,
+  and a second copy would drift — the profile is a thin pointer to
+  AGENTS.md + skills/sahapathi/SKILL.md, like GEMINI.md. Harness
+  count now 4 of the planned 3–5 (Agent Skills, Claude plugin,
+  Gemini extension, Copilot agent). Honest caveat: appearance in the
+  Copilot UI is unverified — no Copilot seat here — so claim is
+  profile-shipped-per-docs, not listed/installed. GitHub read-back
+  same hour: 0 stars, 0 forks, 0 open issues = 0 verified stranger
+  builds. EXP-005 Reddit post stays Tue 2026-12-22 13:00–16:00 UTC;
+  skills.sh listing recheck stays 2026-12-21.

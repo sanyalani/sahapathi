@@ -84,6 +84,14 @@ needs no account/fee. Gallery auto-indexing needs the
 `gemini-cli-extension` repo topic — no connector tool sets topics, so
 that one About-section click is founder-batched; do not claim a
 gallery listing until seen there.
+Copilot custom agent shipped 2026-12-20 17:24 ET
+(.github/agents/sahapathi.agent.md): selectable `sahapathi` agent when
+the repo is opened in VS Code Copilot Chat / Copilot CLI / GitHub
+agents tab (per GitHub docs checked same hour; Copilot also reads
+AGENTS.md, so no duplicate muse-instructions file — drift risk).
+Thin pointer to AGENTS.md + SKILL.md, no procedure copy. Appearance in
+the Copilot UI itself unverified (no Copilot seat here); do not claim
+an install until a stranger reports one.
 Show HN stays founder hand-write-or-skip; r/languagelearning stays
 closed unless rules verifiably allow disclosed entry. Repeated pulses
 per pack/community beat one launch day.

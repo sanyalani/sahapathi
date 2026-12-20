@@ -16,6 +16,8 @@ npx skills add sanyalani/sahapathi
 # Claude Code: /plugin marketplace add sanyalani/sahapathi
 #              /plugin install sahapathi@sahapathi
 # Gemini CLI:  gemini extensions install https://github.com/sanyalani/sahapathi
+# Copilot:     open this repo in VS Code / Copilot CLI and pick the
+#              `sahapathi` custom agent (.github/agents/)
 ```
 
 Then give your agent one prompt:

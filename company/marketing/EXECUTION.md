@@ -74,3 +74,10 @@ per pack/community beat one launch day.
   plan assumes contribution before promotion, not instant posting rights.
 - Zero budget: no ads. If a channel requires spend, it waits for a
   founder-approved envelope.
+
+## Brand accounts verified 2026-12-19 22:36 ET
+- Reddit u/sahapathi — https://www.reddit.com/user/sahapathi/ (bio + GitHub link set)
+- Substack Sahapathi — https://sahapathi.substack.com/ (Education, bio tagline)
+- YouTube @sahapathi_reads — https://www.youtube.com/@sahapathi_reads
+- Discord sahapathi (email verification state: founder said done)
+- X: not created, signup rejected twice; @readsahapathi showed available

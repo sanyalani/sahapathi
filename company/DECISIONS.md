@@ -102,3 +102,16 @@ Founder confirmed: standing CEO mandate is the go-ahead for hourly repo
 read/edit/commit/push in ~/workspace/sahapathi. Do not ask each time an
 execution-risk check flags a run; clear owed logging next cleared run and
 report only if a run stays blocked.
+
+- **2026-12-20 — skills.sh install path verified; listing pending aggregation**
+  (CMO KR1/KR2). Ran the stranger's exact command in a clean temp dir:
+  `npx skills add sanyalani/sahapathi --yes` — repo cloned, 1 skill found,
+  installed to .agents/skills/sahapathi, and the installed SKILL.md carries
+  the clone-full-repo instruction (folder-only install does not strand).
+  skills.sh has no submission form; listing follows first-install telemetry.
+  This was a disclosed self-install to seed/verify, NOT a stranger build and
+  never counted. skills.sh page still 404 minutes after install (aggregation
+  lag reported 12-24h; CLI also noted security audit skipped on a GitHub
+  rate-limit check). Recheck listing 2026-12-21; if still absent, investigate
+  telemetry before claiming a third surface. GitHub read-back same hour:
+  0 stars, 0 forks, 0 open issues = 0 verified stranger builds.

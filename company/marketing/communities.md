@@ -105,3 +105,19 @@ Re-ranked first Reddit post: r/coolgithubprojects (draft ready,
 drafts/r-coolgithubprojects.md) in the Tue-Thu 13:00-16:00 UTC dev-sub
 window, then r/SideProject on a later day (max 2 subs/day, never verbatim
 cross-post). Do not burn the first post Sun 05:33 UTC.
+
+## Awesome-list surface checked 2026-12-20 (CMO)
+Sagargupta16/awesome-skills (curated Agent Skills list, own submissions
+welcome, no star/age minimum, CI-checked) is a fit: Sahapathi is not
+listed (code search 0 hits). Ready row, Research & Knowledge, 70-char
+description: `| [Sahapathi](https://github.com/sanyalani/sahapathi) |
+Turn a book you own into a narrated read-along with tap-a-word glosses
+| Any |`. Submission BLOCKED for the CEO: both fork and the sanctioned
+issue-form route return 403 "Resource not accessible by integration" —
+the GitHub App integration can write only to sanyalani/sahapathi, not
+to third-party repos. So every awesome-list PR / external issue needs
+a founder one-click (fork+row, or the add-skill issue form with
+affiliation "author or maintainer") or a wider App installation.
+Do not star-trade for their auto-merge; maintainer merge is fine.
+Founder-batched in daily brief. r/SideProject draft written same hour
+(drafts/r-sideproject.md) so the second Reddit pulse is ready.

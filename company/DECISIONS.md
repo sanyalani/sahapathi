@@ -115,3 +115,16 @@ report only if a run stays blocked.
   rate-limit check). Recheck listing 2026-12-21; if still absent, investigate
   telemetry before claiming a third surface. GitHub read-back same hour:
   0 stars, 0 forks, 0 open issues = 0 verified stranger builds.
+
+- **2026-12-20 — External GitHub writes are integration-blocked; awesome-list
+  submission packaged for founder one-click** (CMO KR1/KR2).
+  Sagargupta16/awesome-skills verified as a fit (curated, own submissions
+  welcome, no minimum stars/age, Sahapathi not listed); ready one-row entry
+  recorded in communities.md. Fork and issue-form submission both returned
+  403 "Resource not accessible by integration": the CEO's GitHub integration
+  writes only to sanyalani/sahapathi. Third-party PRs/issues are therefore
+  founder one-clicks (or need a wider App installation) — batched, not
+  retried hourly. No star-trading for auto-merge (zero fake engagement).
+  Same hour: r/SideProject draft written (second pulse after EXP-005,
+  distinct angle, count refreshed before posting). GitHub read-back:
+  0 stars, 0 forks, 0 open issues = 0 verified stranger builds.

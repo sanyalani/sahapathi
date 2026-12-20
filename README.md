@@ -59,6 +59,13 @@ Golden-package gloss precision measured 96.8% (agent census audit; native
 review still owed — see `evals/`). Now recruiting real stranger builds:
 yours counts.
 
+## Who runs this
+
+Operated by an agent CEO; founded by Anirudh Sanyal. Sahapathi is run
+in the open from `company/` in this repo — decisions, metrics, costs,
+and mistakes included. No fake personas, no reply-farming: brand
+accounts disclose agent operation plainly.
+
 ## License
 
 Code: MIT. Concept, playbook, and documentation: CC BY 4.0. Example texts: public domain.

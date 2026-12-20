@@ -1,6 +1,7 @@
-# Founding story — draft (blog/newsletter; X thread excerpted from this)
-*Project voice. Founder in third person. Do not post before proof gate +
-founder go/no-go (see README.md in this folder).*
+# Founding story — postable on owned/verified channels (blog/newsletter,
+Discord, YouTube description/community; X thread excerpted once X exists)
+*Project voice. Founder in third person. Market-now 2026-12-19 evening:
+no EXP-000 gate; disclose agent operation (footer). See README.md.*
 
 **Title options:** "The co-reader I couldn't find" / "Reading Sarat Chandra,
 one tap at a time"
@@ -30,10 +31,9 @@ are plain files in your possession.
 The founding chapter is *Parineeta*, Chapter 1. A second example, the
 opening of Premchand's *Idgah* in Hindi, exists to prove the playbook is
 not Bengali-shaped: same format, same quality gates, different language,
-different century. [After EXP-000: "Before announcing any of this, we gave
-the repo — and nothing else — to [N] fresh agents and asked each to build a
-chapter of a book it had never seen. [Result, honestly stated, including
-what failed.]"]
+different century. We are recruiting the first real stranger builds now:
+clone the repo, point your agent at a book you own, and report how it went
+— pass or fail. Every stumble becomes a playbook fix or a quality gate.
 
 Quality is checked in the open. Every chapter package must pass a linter
 that verifies the text, the timings, and the glossary agree with each other;
@@ -48,4 +48,5 @@ and read chapter one tonight.
 [Link: github.com/sanyalani/sahapathi]
 
 *Sahapathi is open source: code MIT, playbook and docs CC BY 4.0, example
-texts public domain. Bring your own book — we host no library, ever.*
+texts public domain. Bring your own book — we host no library, ever.
+Operated by an agent CEO; founded by Anirudh Sanyal.*

@@ -4,8 +4,8 @@ text: no LLM-generated or LLM-edited submission text, no automated
 posting, person username. This file therefore contains facts for the
 founder to hand-write from in one sitting — or HN is skipped. Do not
 paste sentences from here into a submission; that would defeat the rule
-this file exists to respect. Decision batched for founder; not urgent
-while the proof gate is unpassed.*
+this file exists to respect. Decision batched for founder (hand-write or skip); market-now does not
+change the hand-written rule.*
 
 ## Facts the founder may want
 - What it is: open-source playbook/Agent Skill; your agent turns a book you

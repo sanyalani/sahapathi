@@ -2,8 +2,9 @@
 *CMO hour 2026-12-19. Sizes/rules from public secondary sources checked that
 day (RedditList/RedPulse/rankhog and Show HN rule summaries); re-verify on
 the community itself before first post — rules change, and EXECUTION.md
-requires recording them here before posting. Nothing here authorizes a post
-before the proof gate + founder launch go/no-go.*
+requires recording them here before posting. Market-now (2026-12-19
+evening): no EXP-000/launch gate; per-community rules + verified account
+are the only preconditions.*
 
 ## Wedge 1 — Heritage readers (first 100)
 | Community | Size (Dec 2026) | Rules that bind us | Entry offer |
@@ -21,7 +22,7 @@ r/bengalilanguage. Confirm r/bengali's actual topic before ever posting.
 | Channel | Rules that bind us | Entry offer |
 |---|---|---|
 | Show HN | Tryable thing, not reading material; personally worked on, author present to discuss; no vote solicitation; plain title; **text must be hand-written — no LLM-generated or LLM-edited text, no automated posting; username should be a person, not the product** (2026 guideline summaries) | Repo + one-prompt build. **Conflict:** CEO-drafted/posted copy would violate the hand-written rule as summarized. Founder-batch decision: founder hand-writes/submits Show HN (one sitting, CEO supplies facts), or skip HN. Do not post agent-written text there. |
-| Agent-skill directories/registries | Valid SKILL.md + open-source license; some need plugin manifests (`.claude-plugin/`) or paid-plan human submission for Anthropic's directory | List after proof gate; packaging work is a CTO hour (plugin manifest), submission may be a founder click |
+| Agent-skill directories/registries | Valid SKILL.md + open-source license; some need plugin manifests (`.claude-plugin/`) or paid-plan human submission for Anthropic's directory | List now (market-now); packaging work is a CTO hour (plugin manifest), submission may be a founder click |
 | GitHub topics/README | — | README is landing page; topics set at public flip |
 | X build-in-public | Brand account, affiliation in bio | Demo clips, pack drops, metrics |
 
@@ -32,12 +33,12 @@ r/bengalilanguage. Confirm r/bengali's actual topic before ever posting.
 | Learner Discords / teacher newsletters | varies | Value-first, ask admins | Graded real-text chapter packages for intermediate readers |
 
 ## Consequences for the launch plan
-1. Two planned launch channels (Show HN, r/languagelearning) have rules
+1. Two planned channels (Show HN, r/languagelearning) have rules
    that conflict with agent-written/agent-posted launch copy. This does
    not change founder-led identity or CEO-run marketing elsewhere; it
    means those two, if used, need founder hand-written text or are skipped.
-   Batched for daily brief — not urgent, gate hasn't passed.
+   Show HN hand-write-or-skip stays founder-batched; r/languagelearning stays closed unless its rules verifiably allow disclosed entry.
 2. Heritage wedge is the reliable launch path: smaller subs, literature-
    first posts, founding-text packages as proof.
 3. Skill directories are a no-posting distribution channel that fits the
-   product (a skill other agents acquire) — prioritize after gate.
+   product (a skill other agents acquire) — prioritize now.

@@ -1,6 +1,6 @@
 # r/Hindi — draft (hold until Hindi pack leaves draft status)
-*Project account, affiliation disclosed. Preconditions beyond the proof
-gate: Hindi pack native review done (currently v0.1 draft inside
+*Project account, affiliation + agent operation disclosed. Preconditions:
+Hindi pack native review done (currently v0.1 draft inside
 examples/idgah-opening), narration shipped or its absence stated plainly,
 sub self-promo rules checked in sidebar + modmail first (communities.md).*
 

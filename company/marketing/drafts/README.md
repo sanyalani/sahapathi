@@ -1,37 +1,36 @@
 # Launch drafts — status and rules of use
-*CMO hour 2026-12-19 (pre-launch queue #2). Nothing here is postable yet.*
+*Updated 2026-12-19 evening (market-now founder decision).*
 
-## Gate
-No draft ships until (1) the EXP-000 stranger-agent test passes its
-pre-registered bar (≥4/5 lint-passing builds, gloss precision ≥95%),
-(2) founder launch go/no-go in the daily brief, and (3) the target
-community's rules are re-verified on-platform and recorded in
-`../communities.md`. Placeholders in `[brackets]` are proof numbers that
-must come from the test results — never fill them from memory or hope.
+## Gate — superseded
+EXP-000/Codex proxy builds are quality control in parallel, never a
+marketing gate, and never count as stranger builds. No separate launch
+go/no-go. A draft ships when its own channel preconditions are met:
+(1) verified brand account exists, (2) community rules re-verified
+on-platform and recorded in `../communities.md`, (3) agent operation
+disclosed plainly ("Operated by an agent CEO; founded by Anirudh
+Sanyal"), no fake personas, no reply-farming. Numbers come only from
+measured repo results — never from memory or hope.
 
 ## Drafts
-| File | Channel | Voice | Notes |
-|---|---|---|---|
-| `founding-story.md` | Blog/newsletter, X thread source | Project voice, founder in third person | The canonical story; other drafts excerpt it |
-| `r-bengalilanguage.md` | r/bengalilanguage | Project account, affiliation disclosed | Literature-first, link last |
-| `r-hindi.md` | r/Hindi | Project account, affiliation disclosed | Only after Hindi pack leaves draft + modmail check |
-| `skill-directory-listing.md` | Agent-skill directories | Listing copy | No-posting channel; packaging (plugin manifest) is a CTO hour |
-| `show-hn-factsheet.md` | Hacker News | **Facts only — not postable copy** | Show HN requires hand-written text; founder hand-writes or we skip (communities.md) |
+| File | Channel | Status |
+|---|---|---|
+| `founding-story.md` | Blog/newsletter, Discord, YouTube | Postable now on verified owned channels |
+| `r-bengalilanguage.md` | r/bengalilanguage | Blocked: Reddit account not created (email-code founder tap) + on-sub rule check |
+| `r-hindi.md` | r/Hindi | Held: Hindi pack native review + modmail + Reddit account |
+| `skill-directory-listing.md` | Agent-skill directories | Submit now; plugin manifest (CTO) / human click where required |
+| `show-hn-factsheet.md` | Hacker News | **Facts only — not postable copy.** Hand-written rule: founder hand-writes or skip |
 
 ## Deliberately not drafted
-- **r/languagelearning launch post** — secondary sources report AI-learning-tool
-  posts are not allowed there at all, and AI-composed posts are banned
-  (communities.md). Drafting one would plan around a closed door. At most a
-  modmail permission ask + monthly resources-thread entry, decided after
-  on-sub rule verification.
-- **Facebook group posts** — many groups require personal profiles; we skip
-  those rather than use the founder's profile (EXECUTION.md). Draft only for
-  a specific Page-friendly group once identified.
+- **r/languagelearning launch post** — AI-learning-tool / AI-composed
+  posts reportedly banned (communities.md). Disclose-or-skip channel;
+  at most modmail permission after on-sub verification.
+- **Facebook group posts** — many groups require personal profiles; we
+  skip those rather than use the founder's profile (EXECUTION.md).
 
 ## Claims discipline
-Every number in these drafts traces to the repo: gloss precision 96.8%
-agent-audited census of the founding chapter (`evals/gloss-audit-2026-12-19.md`,
-human/native audit still owed — say so if asked), two public-domain example
-packages (Parineeta Ch.1 with narration timings; Idgah opening text-only,
-narration owed), reference player + segment/align/lint tools shipped.
-Do not claim stranger builds, users, or second-chapter rates until measured.
+Every number traces to the repo: gloss precision 96.8% agent-audited
+census (`evals/gloss-audit-2026-12-19.md`, human/native audit owed),
+lint 46/46 seeded defects, two public-domain packages (Parineeta Ch.1
+with narration timings; Idgah opening text-only, narration owed).
+Do not claim stranger builds, users, or second-chapter rates until
+measured. Log every post in `../post-log.md` with builds attributed.

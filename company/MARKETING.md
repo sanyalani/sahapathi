@@ -10,7 +10,7 @@ The founding story is the founder's: "I couldn't read Sarat Chandra; I built a c
 
 ## Accounts to set up (founder creates, CEO operates)
 Accounts require human identity verification and terms acceptance, so the founder creates them; credentials go through secure vault / connected accounts, never chat.
-1. **GitHub** — sanyalani/sahapathi, public per founder decision 2026-12-18 (launch *announcement* still gated on stranger-agent proof); later org if it grows. The README is the landing page.
+1. **GitHub** — sanyalani/sahapathi, public; market-now recruiting real strangers per founder decision 2026-12-19 evening — stranger-agent (Codex) builds are QC in parallel, never a marketing gate; later org if it grows. The README is the landing page.
 2. **X** — @sahapathi or closest available. Build-in-public, demo clips, pack drops.
 3. **Blog + newsletter** — founding story, weekly reading journal, launch posts; email list is the owned audience.
 4. **YouTube** — 90-second tap-a-word demos, chapter clips, pack showcases.
@@ -21,11 +21,14 @@ Accounts require human identity verification and terms acceptance, so the founde
 Founder does not post. CEO drafts, posts, replies, and collects audience
 across all channels, including Reddit/Facebook/HN/Product Hunt via
 project/brand accounts with affiliation disclosed and community rules followed.
-- **CEO autonomous:** all routine posts, community contributions, demo clips,
-  pack drops, replies, build-in-public, weekly metrics, launch execution once
-  the proof gate passes and launch assets were approved in a daily brief.
-- **Founder approval first (batched in daily brief):** launch announcement
-  go/no-go, press/partnerships, spending, statements about other people/companies.
+- **CEO autonomous:** all routine disclosed brand posts, community
+  contributions, demo clips, pack drops, replies, build-in-public, weekly
+  metrics, recruiting real strangers — on verified accounts, within
+  recorded community rules (market-now, founder decision 2026-12-19 evening).
+- **Founder approval first (batched in daily brief):** mission/identity
+  changes, press/partnerships, spending, irreversible external commitments,
+  anything in the founder's voice, Show HN (hand-written-text rule: founder
+  hand-writes or skip), channels barring AI/agent posting (disclose or skip).
 - **Never:** impersonating the founder, fake personas/reviews/stars, engagement
   bait, DM spam, copyrighted text, violating community self-promotion rules.
 Founder's only marketing tasks: create accounts (identity verification) in one
@@ -38,11 +41,17 @@ GitHub stars/watchers · newsletter subscribers · Discord members · gallery su
 1. Reading journal (Parineeta, chapter by chapter) — written and posted by the CEO from the founding reading; founder does not write or post it
 2. Demo clips: a page lighting up word by word; tap-a-word moments
 3. Language-pack drops, fronted by contributors
-4. Build-in-public product progress: shipped chapters, tools, pack quality, metrics — not agent operation (founder decision 2026-12-19)
+4. Build-in-public product progress: shipped chapters, tools, pack quality, metrics; agent operation disclosed plainly (founder decision 2026-12-19 evening), never as a gimmick
 5. Gloss-error log and fixes: quality in public
 
 ## Sequence
-Proof before noise: no public launch until stranger-agent test + generality proof pass (see evals/stranger-agent-test.md). Identity setup and content preparation happen before; the flip to public is the launch act.
+Market now (founder decision 2026-12-19 evening): recruit real strangers
+immediately on verified brand accounts; Codex stranger-agent builds are
+quality control in parallel and never count as stranger builds. Repeated
+pulses per pack/community, community rules recorded before first post,
+measured numbers only. Account state + first-pulse order:
+`company/marketing/EXECUTION.md`; every post logged in
+`company/marketing/post-log.md`.
 
 ## Where users come from (acquisition plan, 2026-12-19)
 Three wedges, in order:

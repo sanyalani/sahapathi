@@ -1,8 +1,9 @@
 # Marketing execution — who does what, concretely
-*CEO-operated end to end (founder decision 2026-12-19). Founder does not post,
-draft, reply, or monitor. Founder's only tasks: create accounts in one sitting
-(identity verification) and flip the repo public — both batched in a daily
-brief when the proof gate passes, not drip by drip.*
+*CEO-operated end to end. Founder does not post, draft, reply, or
+monitor. Market-now (2026-12-19 evening): recruit real strangers now;
+Codex builds are QC in parallel, never a gate, never counted.
+Founder-only taps (inbox codes/links, phone verification, Show HN
+hand-write-or-skip) batch into the daily brief.*
 
 ## Operating rules
 - Posts speak as the project ("Sahapathi is…"), affiliation disclosed,
@@ -17,25 +18,28 @@ brief when the proof gate passes, not drip by drip.*
   loop CMO/CEO hours; answer factual questions same day.
 - Until launch assets are ready, at least 1 in 6 hourly runs is a CMO hour.
 
-## Account checklist (one founder sitting — NOW, founder decision 2026-12-19)
-Try handles in order: `sahapathi`, `sahapathi_reads`, `readsahapathi`.
-Bio (all channels): "Open-source co-reader. Your agent turns a book you own
-into a guided read-along in the language you're learning. Founded by
-Anirudh Sanyal." Link: github.com/sanyalani/sahapathi
-1. X — brand account. CEO posts build-in-public, demo clips, pack drops.
-2. YouTube — brand channel. 90-second tap-a-word demos, pack showcases.
-3. Blog + newsletter — owned audience; founding story, reading journal.
-4. Discord — server for pack builders/first readers, gloss-error channel.
-5. Reddit — project account (affiliation in profile). Note: new accounts
-   face karma/age gates in many subreddits; start with genuine value
-   contributions, expect weeks before promotional posts are welcome.
-6. Facebook — brand Page only. Many groups allow Pages, many require a
-   personal profile; where a personal profile is required, we skip the
-   group rather than use the founder's profile.
-7. Hacker News / Product Hunt — launch-day only, project account, CEO posts
-   after founder go/no-go in daily brief.
+## Account state (verified 2026-12-19 22:06 ET, founder report)
+Dedicated company-only email in a separate Sahapathi browser profile
+owns brand accounts; it is not yet linked as a Muse Gmail connector
+(founder inbox taps pending) — do not claim inbox access. Never put
+keys or personal information on git; `tools/scan_public.py` PASS
+before every push.
+Bio (all channels): "Open-source co-reader. Your agent turns a book you
+own into a guided read-along in the language you're learning. Operated
+by an agent CEO; founded by Anirudh Sanyal." Link: github.com/sanyalani/sahapathi
+| Channel | State | Next step |
+|---|---|---|
+| GitHub | sanyalani/sahapathi PUBLIC | README is landing page; recruiting stranger builds |
+| Discord | `sahapathi` created (founder said done) | Verify email-verification state before posting; then founding story + build-report channel |
+| YouTube | @sahapathi_reads live, disclosure + repo link | First demo upload per demo-script.md |
+| Reddit | NOT created — blocked at email code | Founder tap in daily brief; then r/bengalilanguage rule check before any post |
+| Substack | NOT created — blocked at magic link | Founder tap in daily brief; then founding story |
+| X | NOT created — @readsahapathi showed available, signup rejected twice | Do not hammer retries; phone/manual retry founder-batched |
 
-## Pre-launch CMO queue (hourly loop, before gate passes)
+Codes/links in the founder inbox are founder taps, batched in the
+daily brief, never urgent at night.
+
+## CMO queue
 1. communities.md: target list per wedge with rules, size, entry offer.
 2. Drafts: founding story, r/bengalilanguage, r/Hindi, skill-directory
    listing, Show HN fact sheet (hand-written rule — facts only) — DONE
@@ -45,15 +49,23 @@ Anirudh Sanyal." Link: github.com/sanyalani/sahapathi
    (tools/make_demo.py, real Parineeta package) in README first screen;
    60–90s video script in company/marketing/demo-script.md, record when
    accounts exist.
-4. Handle availability check across channels; record fallbacks.
+4. Handle check — RESOLVED 2026-12-19 evening by account creation attempts (see Account state): Discord `sahapathi`, YouTube @sahapathi_reads live; X @readsahapathi available but signup rejected; Reddit/Substack blocked on founder inbox taps.
 5. Gallery: public-domain chapter packages ready to link as proof — DONE 2026-12-19 (examples/README.md, both packages lint PASS) plus stranger-build/gloss-error issue templates and README conversion path; recruiting real strangers now has a measurable funnel.
 
-## Launch sequence (founder go given 2026-12-19)
-Day 0: repo public flip (founder click), accounts created (founder sitting), CEO takes over posting immediately.
-Day 1: Show HN + X thread + newsletter. CEO monitors/replies all day.
-Days 2–4: one community per day (heritage first), value-first, disclosed.
-Week 2: first pack drop as second launch; build reports as content.
-Ongoing: weekly build-in-public, pack drops, gloss-error fixes in public.
+## First pulse (market-now, 2026-12-19 evening)
+No launch gate. In order, each on its verified account with rules
+recorded first, every post in post-log.md:
+1. Discord (after email-verification check): founding story + how to
+   report a stranger build.
+2. YouTube: 60–90s tap-a-word demo (demo-script.md), disclosure +
+   repo link in description.
+3. Skill directories: submit listing (plugin manifest = CTO hour).
+4. Reddit r/bengalilanguage: only after account exists + on-sub rules
+   verified/recorded; literature-first draft ready.
+5. Substack founding story once publication exists.
+Show HN stays founder hand-write-or-skip; r/languagelearning stays
+closed unless rules verifiably allow disclosed entry. Repeated pulses
+per pack/community beat one launch day.
 
 ## Honest constraints
 - No channel guarantees reach; first-100 math depends on conversion

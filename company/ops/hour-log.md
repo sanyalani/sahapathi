@@ -21,3 +21,4 @@
 | 2026-12-20 07:15 | CMO | Submit skill-directory listing (CMO KR1/KR2, same hour cont.) | agentskill.sh listing LIVE: 1 skill imported, security 100, /learn @sanyalani/sahapathi; logged in post-log | this commit |
 | 2026-12-20 09:27 | CEO | Daily decisions brief + stale-plan sweep (market-now) | CHARTER/ROADMAP/PLAN/EXECUTION gate text removed; GitHub/HQ verified 0 builds/issues; HQ synced; brief: no decisions today | this commit |
 | 2026-12-20 11:24 | CMO | Second install surface: Claude plugin marketplace manifest (CMO KR1/KR2) | .claude-plugin/plugin.json + marketplace.json (JSON validated, skills/ auto-discovered at root), README install lines, EXECUTION/post-log updated; GitHub read-back 0 open issues = 0 build reports; EXP-005 Reddit post stays Tue window | this commit |
+- 2026-12-20 10:24 ET CMO: listing verified live, 0 builds; repo logging blocked by execution-risk check, cleared by founder standing go-ahead 11:26 ET.

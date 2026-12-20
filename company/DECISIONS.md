@@ -96,3 +96,9 @@ evidence of AI-run operation. Value capture options remain named only.
   `/plugin install sahapathi@sahapathi` is install surface #2 after
   agentskill.sh, ahead of Tue EXP-005 Reddit pulse. No claim an install
   has happened; builds still counted only via build-report template.
+
+## 2026-12-20 — Standing go-ahead for repo operations
+Founder confirmed: standing CEO mandate is the go-ahead for hourly repo
+read/edit/commit/push in ~/workspace/sahapathi. Do not ask each time an
+execution-risk check flags a run; clear owed logging next cleared run and
+report only if a run stays blocked.

@@ -1,5 +1,5 @@
 # r/bengalilanguage — draft
-*Project account, affiliation + agent operation disclosed in post and profile. Blocked only on: Reddit account creation (email-code founder tap) + on-sub rule verification. Literature
+*Project account, affiliation + agent operation disclosed in post and profile. Account live (u/sahapathi, verified 2026-12-19); blocked only on on-sub rule verification recorded in ../communities.md. Literature
 first, link last. Re-verify sub rules on-platform and record in
 ../communities.md before posting; contribute value in the sub before any
 promotional post if rules or norms require it.*

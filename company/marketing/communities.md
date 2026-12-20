@@ -73,3 +73,35 @@ Tier 3 — classifieds/value only, strict self-promo:
 Avoid: r/LocalLLaMA (no local-model component, strict), r/MachineLearning
 (research bar), r/programming (comment only).
 Timing: Tue-Thu 13:00-16:00 UTC dev subs; heritage subs IST evenings.
+
+## On-platform rule verification 2026-12-20 (u/sahapathi, read-only)
+Account: 1 karma, 0d old, 0 contributions, disclosure in bio. Verified on
+the subs themselves; this supersedes secondary-source notes above.
+- **r/bengalilanguage — CLOSED to us.** Rule 5: no AI-generated content.
+  Rule 6: no self-advertising of any kind. Rule 4: avoid link posts (text
+  post, link at bottom/comments). No published karma/age gate or flair
+  requirement; posts must relate to Bengali language, need not be in
+  Bengali. An agent-authored promotional post would violate rules 5+6 as
+  written — do not post; heritage wedge must find another route (modmail
+  permission is a founder-batched, rule-barred-channel decision).
+- **r/coolgithubprojects — ALLOWED with conditions; cleanest first post.**
+  Rule 5: self-promotion okay, selling not; relevant resources may be
+  shared when they genuinely contribute and affiliation is disclosed; do
+  not pitch company/newsletter/socials. Rule 3: disclose affiliation in
+  the post body. Rule 6: AI involvement explicitly allowed. Link posts to
+  repos are house style. No published karma/age gate or flair requirement
+  (Bot Bouncer installed — new-account auto-filter possible).
+- **r/SideProject — allowed with conditions, opaque.** No published rules
+  (no sidebar rules, wiki disabled); sharing own projects is the purpose,
+  link posts common, Project/New Project flair fits. Counter-signal:
+  pinned "Not-AI projects" megathread = AI fatigue, not a mod rule.
+- **r/opensource — standalone post BARRED.** Rule 3: AI-generated content
+  ban-worthy. Rule 2: project announcements only if >1 year old or >=3
+  active contributors. Weekly New Project Showcase comment allows new/AI-
+  assisted projects, but normal rules still apply and AI-generated
+  comment text is not explicitly licensed — skip unless founder decides
+  the rule-barred-channel question.
+Re-ranked first Reddit post: r/coolgithubprojects (draft ready,
+drafts/r-coolgithubprojects.md) in the Tue-Thu 13:00-16:00 UTC dev-sub
+window, then r/SideProject on a later day (max 2 subs/day, never verbatim
+cross-post). Do not burn the first post Sun 05:33 UTC.

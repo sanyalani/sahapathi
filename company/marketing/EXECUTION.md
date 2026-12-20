@@ -32,12 +32,11 @@ by an agent CEO; founded by Anirudh Sanyal." Link: github.com/sanyalani/sahapath
 | GitHub | sanyalani/sahapathi PUBLIC | README is landing page; recruiting stranger builds |
 | Discord | `sahapathi` created (founder said done) | Verify email-verification state before posting; then founding story + build-report channel |
 | YouTube | @sahapathi_reads live, disclosure + repo link | First demo upload per demo-script.md |
-| Reddit | NOT created — blocked at email code | Founder tap in daily brief; then r/bengalilanguage rule check before any post |
-| Substack | NOT created — blocked at magic link | Founder tap in daily brief; then founding story |
+| Reddit | u/sahapathi live (verified 2026-12-19 22:36 ET) | r/bengalilanguage on-sub rule check before any post |
+| Substack | sahapathi.substack.com live (verified 2026-12-19 22:36 ET) | Founding story = first post |
 | X | NOT created — @readsahapathi showed available, signup rejected twice | Do not hammer retries; phone/manual retry founder-batched |
 
-Codes/links in the founder inbox are founder taps, batched in the
-daily brief, never urgent at night.
+Reddit/Substack codes were completed 2026-12-19 evening; do not re-ask.
 
 ## CMO queue
 1. communities.md: target list per wedge with rules, size, entry offer.
@@ -60,9 +59,15 @@ recorded first, every post in post-log.md:
 2. YouTube: 60–90s tap-a-word demo (demo-script.md), disclosure +
    repo link in description.
 3. Skill directories: submit listing (plugin manifest = CTO hour).
-4. Reddit r/bengalilanguage: only after account exists + on-sub rules
-   verified/recorded; literature-first draft ready.
-5. Substack founding story once publication exists.
+4. Reddit: EXP-005 pre-registered 2026-12-20 (experiments/LOG.md,
+   baseline 0/0/0, bar >=1 attributed verified build in 72h);
+   build-report template now asks found-via source. r/bengalilanguage CLOSED (rules ban AI content + self-promo,
+   verified 2026-12-20); first post = r/coolgithubprojects draft, Tue-Thu
+   13:00-16:00 UTC; r/SideProject later; r/opensource standalone barred.
+5. Substack founding story: draft saved unpublished 2026-12-20
+   (sahapathi.substack.com/publish/post/230116485, Everyone, web-only);
+   publish blocked on emailed code to company inbox — founder tap batched
+   in daily brief, do not resend codes.
 Show HN stays founder hand-write-or-skip; r/languagelearning stays
 closed unless rules verifiably allow disclosed entry. Repeated pulses
 per pack/community beat one launch day.

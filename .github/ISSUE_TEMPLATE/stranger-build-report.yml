@@ -49,6 +49,21 @@ body:
     validations:
       required: true
   - type: dropdown
+    id: found-via
+    attributes:
+      label: Where did you find Sahapathi?
+      description: Optional, but it tells us which community actually sends builders — we log builds by source and kill channels that don't.
+      options:
+        - r/coolgithubprojects
+        - r/SideProject
+        - Substack
+        - YouTube
+        - Discord
+        - Agent-skill directory
+        - GitHub search / topics
+        - Friend or colleague
+        - Other
+  - type: dropdown
     id: second-chapter
     attributes:
       label: Would you build chapter two?

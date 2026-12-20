@@ -51,3 +51,22 @@ time, and proof of an agentic company / reputation asset. Not primarily an
 earning asset. Implications: free/open stays; no monetization work before
 day-90 review; optimize verified builds, D7, pack quality, transparent
 evidence of AI-run operation. Value capture options remain named only.
+
+- **2026-12-20 — First channels verified on-platform; heritage sub closed.**
+  r/bengalilanguage rules ban AI-generated content and self-advertising —
+  no post there (modmail route is founder-batched). r/coolgithubprojects
+  allows disclosed self-promotion (no selling), AI explicitly allowed:
+  first Reddit post, Tue-Thu 13:00-16:00 UTC window, draft ready.
+  r/SideProject second; r/opensource standalone barred (AI + project-age
+  rules). Substack founding story drafted/saved, publish blocked on
+  emailed code to unlinked company inbox (founder tap, daily brief).
+
+- **2026-12-20 — First pulse pre-registered as EXP-005; attribution before
+  posting** (CMO KR1/KR2, dream 2026-12-20 proposals 3+4 adopted).
+  Baseline read back from GitHub 03:24 ET: 0 stars, 0 forks, 0 open
+  issues, 0 posts, 0 stranger builds; traffic unreadable via connector
+  and not claimed. Bar: >=1 verified stranger build report attributed
+  to the r/coolgithubprojects post within 72h. Build-report template
+  gains an optional found-via source field so post-log attribution is
+  evidence, not guesswork. Post stays in its Tue-Thu 13:00-16:00 UTC
+  window (first: Tue 2026-12-22); Sunday off-peak posting rejected.

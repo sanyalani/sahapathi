@@ -1,0 +1,65 @@
+name: Stranger build report
+description: You (or your agent) tried to build a chapter from this repo alone. Pass or fail, this is the metric we run on.
+title: "[build] <book> in <language> — <pass/fail>"
+labels: ["stranger-build"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for building. A failed build with a clear stumble is as
+        valuable as a passing one — it becomes a playbook fix.
+        **Never paste copyrighted book text into an issue.** Public-domain
+        excerpts and your own package files are fine.
+  - type: input
+    id: book-language
+    attributes:
+      label: Book and language
+      placeholder: "e.g. Godan (Premchand) in Hindi, chapter 1"
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent / tool used
+      placeholder: "e.g. Claude Code, Codex, ChatGPT, other — and model if known"
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome
+      options:
+        - Lint PASS, read it in the player
+        - Lint PASS, but quality problems (glosses / segmentation / narration)
+        - Lint FAIL
+        - Build never finished (agent stuck or gave up)
+    validations:
+      required: true
+  - type: textarea
+    id: lint-output
+    attributes:
+      label: Lint output
+      description: Paste the output of `python3 tools/lint_package.py <your-package>` if you ran it.
+      render: text
+  - type: textarea
+    id: stumbles
+    attributes:
+      label: Where did the playbook leave you guessing?
+      description: Every ambiguous instruction, missing tool, or wrong gloss. Quote the step if you can.
+    validations:
+      required: true
+  - type: dropdown
+    id: second-chapter
+    attributes:
+      label: Would you build chapter two?
+      options:
+        - Yes — already did
+        - Yes — planning to
+        - Not yet — something needs fixing first
+        - No
+  - type: checkboxes
+    id: gallery
+    attributes:
+      label: Gallery
+      options:
+        - label: My package is public-domain text and may be proposed for the examples gallery, credited to me

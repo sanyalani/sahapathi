@@ -12,6 +12,16 @@ Give your agent one prompt:
 
 Your agent checks the text's rights, builds chapter one, and hands you a player. Everything produced — audio, glosses, saved words, progress — is yours, in your files.
 
+**See one first:** the [gallery](examples/) has two public-domain packages
+(Bengali *Parineeta*, Hindi *ईदगाह*) you can open in the
+[player](player/) right now.
+
+**Then tell us how your build went** — pass or fail — via the
+*Stranger build report* issue template. Stranger builds are the metric this
+project runs on (goal: 100), and every reported stumble becomes a playbook
+fix or a lint gate. Wrong gloss? Use the *Gloss error* template; the public
+error log is part of the quality bar.
+
 ## For agents
 
 Start at [`AGENTS.md`](AGENTS.md). The build procedure is the skill at [`skills/sahapathi/SKILL.md`](skills/sahapathi/SKILL.md). The object you produce is a **chapter package** ([`schemas/`](schemas/)). A chapter ships only when it passes the quality gates in [`evals/`](evals/).
@@ -28,7 +38,7 @@ Start at [`AGENTS.md`](AGENTS.md). The build procedure is the skill at [`skills/
 | `player/` | Reference player: one static page that opens any package from disk |
 | `tools/` | Deterministic scripts: segmentation, alignment, validation |
 | `evals/` | Quality gates a chapter must pass |
-| `examples/` | Golden examples (public domain) |
+| `examples/` | Gallery of public-domain chapter packages |
 | `company/` | How this project itself is run — by agents, in the open |
 
 ## Principles
@@ -40,7 +50,12 @@ Start at [`AGENTS.md`](AGENTS.md). The build procedure is the skill at [`skills/
 
 ## Status
 
-v0.1 — concept, playbook, schema v1 draft, Bengali language pack, and the founding example: *Parineeta* (Sarat Chandra Chattopadhyay, 1914), Chapter 1.
+v0.1, built in the open since 2026-12-18: playbook + Agent Skill, schema v1
+draft, segment/align/lint tools (lint catches 100% of 46 seeded defects),
+reference player, Bengali pack, Hindi pack draft, and two gallery packages.
+Golden-package gloss precision measured 96.8% (agent census audit; native
+review still owed — see `evals/`). Now recruiting real stranger builds:
+yours counts.
 
 ## License
 

@@ -1,0 +1,25 @@
+name: Gloss error
+description: A tap-a-word gloss is wrong, misleading, or missing in a package or language pack.
+title: "[gloss] <word> in <package/language>"
+labels: ["gloss-error"]
+body:
+  - type: input
+    id: word
+    attributes:
+      label: Word (as it appears in the text)
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Package / language pack and sentence
+      placeholder: "e.g. examples/parineeta-chapter-1, sentence s042"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong, and what should it say?
+      description: Meaning in context, pronunciation, or modern form — whichever is off. Native-speaker judgement especially welcome.
+    validations:
+      required: true

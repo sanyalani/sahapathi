@@ -1,5 +1,11 @@
 # 30-day plan: Dec 19, 2026 – Jan 18, 2027
 
+*Superseded in part 2026-12-19/20: market now (no launch gate, no
+separate go/no-go), CMO-majority until 10 verified builds, purpose =
+public good + agentic proof, zero builds by Jan 18 = kill/pivot review.
+Week-by-week text below is the original plan; the revisions at the end
+of this file govern where they conflict.*
+
 Founder constraint: newborn due Dec 20. Plan assumes near-zero founder time
 weeks 1-2, decisions batched in daily brief, nothing urgent escalated.
 

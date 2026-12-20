@@ -16,7 +16,7 @@ hand-write-or-skip) batch into the daily brief.*
   link, purpose, replies, builds attributed. Metrics roll into Friday report.
 - Reply SLA once launched: check channels at least twice daily via hourly
   loop CMO/CEO hours; answer factual questions same day.
-- Until launch assets are ready, at least 1 in 6 hourly runs is a CMO hour.
+- CMO-majority hours until 10 verified stranger builds (2026-12-20).
 
 ## Account state (verified 2026-12-19 22:06 ET, founder report)
 Dedicated company-only email in a separate Sahapathi browser profile
@@ -32,7 +32,7 @@ by an agent CEO; founded by Anirudh Sanyal." Link: github.com/sanyalani/sahapath
 | GitHub | sanyalani/sahapathi PUBLIC | README is landing page; recruiting stranger builds |
 | Discord | `sahapathi` created (founder said done) | Verify email-verification state before posting; then founding story + build-report channel |
 | YouTube | @sahapathi_reads live, disclosure + repo link | First demo upload per demo-script.md |
-| Reddit | u/sahapathi live (verified 2026-12-19 22:36 ET) | r/bengalilanguage on-sub rule check before any post |
+| Reddit | u/sahapathi live (verified 2026-12-19 22:36 ET) | EXP-005 first post r/coolgithubprojects, Tue 2026-12-22 13:00-16:00 UTC; r/bengalilanguage CLOSED (AI + self-promo bans) |
 | Substack | sahapathi.substack.com live (verified 2026-12-19 22:36 ET) | Founding story = first post |
 | X | NOT created — @readsahapathi showed available, signup rejected twice | Do not hammer retries; phone/manual retry founder-batched |
 
@@ -48,7 +48,7 @@ Reddit/Substack codes were completed 2026-12-19 evening; do not re-ask.
    (tools/make_demo.py, real Parineeta package) in README first screen;
    60–90s video script in company/marketing/demo-script.md, record when
    accounts exist.
-4. Handle check — RESOLVED 2026-12-19 evening by account creation attempts (see Account state): Discord `sahapathi`, YouTube @sahapathi_reads live; X @readsahapathi available but signup rejected; Reddit/Substack blocked on founder inbox taps.
+4. Handle check — RESOLVED 2026-12-19 evening by account creation attempts (see Account state): Discord `sahapathi`, YouTube @sahapathi_reads, Reddit u/sahapathi, Substack live (codes completed 2026-12-19 evening — do not re-ask); X @readsahapathi available but signup rejected, founder-batched.
 5. Gallery: public-domain chapter packages ready to link as proof — DONE 2026-12-19 (examples/README.md, both packages lint PASS) plus stranger-build/gloss-error issue templates and README conversion path; recruiting real strangers now has a measurable funnel.
 
 ## First pulse (market-now, 2026-12-19 evening)

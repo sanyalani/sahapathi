@@ -79,3 +79,12 @@ evidence of AI-run operation. Value capture options remain named only.
   `npx skills add sanyalani/sahapathi`. First distribution surface live
   ahead of Tue r/coolgithubprojects EXP-005 post; builds attributed via
   build-report found-via field.
+
+- **2026-12-20 — Daily-brief CEO sweep: stale gate text removed.**
+  CHARTER, ROADMAP, PLAN-30-DAYS and EXECUTION no longer describe a
+  launch go/no-go, launch gate, or 1-in-6 CMO floor; they now match
+  market-now + CMO-majority-until-10-builds. Verified before brief:
+  GitHub public, 0 stars/forks/open issues, 0 verified stranger builds;
+  agentskill.sh listing live is the only public post so far; EXP-005
+  Reddit pulse stays Tue 2026-12-22 13:00-16:00 UTC. No founder
+  decision required today.

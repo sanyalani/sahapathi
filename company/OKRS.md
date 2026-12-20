@@ -3,13 +3,13 @@
 ## CEO — company outcome
 O: Prove Sahapathi is a real open-source product run by an agentic company.
 - KR1: 100 stranger builds (repo-only, lint-passing)
-- KR2: Launch executed through the proof gate; weekly CEO report every Friday, zero missed
+- KR2: Market-now recruiting executed; weekly CEO report emailed every Friday after subagent refinement, zero missed; daily brief in chat
 - KR3: Cost per codified improvement falling quarter over quarter (cost ledger)
 - KR4: Founder decisions batched daily; zero urgent escalations outside brief
 
 ## CMO — distribution
 O: Heritage readers and agent-native builders find us and build.
-- KR1: Launch story published (Show HN + founding post) after proof gate
+- KR1: First posts live on verified accounts; 10 verified stranger builds (CMO-majority hours until then)
 - KR2: 1,000 repo visits -> >=10% convert to a stranger build attempt
 - KR3: Newsletter/Discord audience started; weekly build-in-public cadence kept
 - KR4: 5 pack-drop/showcase posts; zero fake engagement, full AI-operation disclosure

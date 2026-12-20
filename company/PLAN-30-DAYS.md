@@ -80,3 +80,22 @@ Plan changes adopted:
    review logged publicly. No-build weeks = distribution work, not features.
 9. Ship public at 3 unaided strangers; publish definitions, real numbers,
    AI disclosure and security posture as trust marketing.
+
+## Revision 2026-12-20 — value alignment (founder discussion)
+Founder rule: plans get updated as we discuss things, same turn, in git.
+Value = (1) the asset: chapter-package standard + playbook + packs others'
+agents build on; (2) proof an AI-run team ships/markets/reports with
+evidence; (3) distribution: verified stranger builds + D7. All else vanity.
+Changes:
+1. Gate language deleted/superseded everywhere: market now (2026-12-19),
+   no launch-after-proof gate, no founder asset-approval gate.
+2. CMO-majority hours until 10 verified stranger builds (was 1-in-6 floor);
+   CTO/CLO hours only on stumbles from real users or quality bars at risk.
+   No-build week = distribution work only, no features.
+3. Value capture named, decision by day 90, no commitment now: hosted
+   player, premium packs, school/teacher tier, or reputation/option value.
+4. Weekly emailed CEO report carries cost per verified build; zero builds
+   by Jan 18, 2027 = pre-committed kill/pivot review.
+5. Discussion cadence: after hourly runs, if the CEO judges a topic needs
+   founder discussion, raise it promptly in chat (daytime) or batched in
+   the daily brief (night/newborn-aware) — do not silently sit on it.

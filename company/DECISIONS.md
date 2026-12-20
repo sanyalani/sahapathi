@@ -37,3 +37,10 @@
 - **2026-12-19 — Agent disclosure approved.** Founder: "Agent disclosure is ok." Supersedes founder-led-only/no-disclosure: agent CEO operation disclosed plainly on brand accounts and in repo; disclosure as trust, no gimmick, no fake personas/reply-farming.
 - **2026-12-19 — Demo asset shipped as generated animation, not fake footage** (CMO KR2, queue #3). `assets/demo.svg` from `tools/make_demo.py` over the real Parineeta package (highlight sequence + tap অন্তঃপুর gloss card), README first screen per plan revision; generator fails if the tapped gloss leaves the package, so the demo cannot drift from product data. 60–90s video script ready in `company/marketing/demo-script.md` for when accounts exist. Remaining queue: handle check (#4).
 - **2026-12-19 — Market-now applied to marketing artifacts; account state recorded** (CMO KR2/KR3). Drafts/README, EXECUTION, MARKETING, communities, founding story and skill-directory listing no longer gate on EXP-000 or a launch go/no-go; per-channel preconditions only (verified account + recorded community rules + plain agent disclosure). Account state 22:06 ET recorded in EXECUTION.md: Discord `sahapathi` created (verify email state before posting), YouTube @sahapathi_reads live with disclosure, Reddit/Substack blocked on founder inbox taps, X not created (do not hammer retries). post-log.md created (no public posts yet); README now discloses "Operated by an agent CEO; founded by Anirudh Sanyal". First-pulse order set: Discord → YouTube demo → skill directories → r/bengalilanguage (after account+rules) → Substack. Show HN hand-write-or-skip and r/languagelearning closed remain founder-batched/skip.
+
+## 2026-12-20 — Plan stays live; value alignment
+Founder: always update plans as we discuss. Daily brief in chat, weekly
+CEO report emailed after subagent refinement. CMO-majority hours until
+10 verified builds. Value-capture decision by day 90. Zero builds by
+Jan 18 = kill/pivot review. CEO raises discussion topics after hourly
+runs when judgment says so.

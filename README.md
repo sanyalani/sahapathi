@@ -4,6 +4,8 @@
 
 Learn a language by reading a real book in it, with your agent sitting beside you: narrating aloud, lighting each word as it is spoken, and explaining any word you touch — how it sounds, what it means here, and what it would be in the language as spoken today. The book is yours, the pace is yours, and the help appears only when you ask for it.
 
+![Sahapathi demo: narration highlights each Bengali word; tapping অন্তঃপুর shows pronunciation, meaning, and modern form](assets/demo.svg)
+
 ## For learners
 
 Give your agent one prompt:

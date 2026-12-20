@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-label="Sahapathi demo: narration highlights each Bengali word; tapping a word shows pronunciation, meaning, and modern form">
+<style>text{font-family:Georgia,'Noto Serif Bengali',serif} .sans{font-family:system-ui,sans-serif} .h0{animation:h0 12.0s infinite}@keyframes h0{0%,0.0%{opacity:0}1.0%,7.5%{opacity:1}8.5%,100%{opacity:0}}.h1{animation:h1 12.0s infinite}@keyframes h1{0%,7.5%{opacity:0}8.5%,15.0%{opacity:1}16.0%,100%{opacity:0}}.h2{animation:h2 12.0s infinite}@keyframes h2{0%,15.0%{opacity:0}16.0%,22.5%{opacity:1}23.5%,100%{opacity:0}}.h3{animation:h3 12.0s infinite}@keyframes h3{0%,22.5%{opacity:0}23.5%,30.0%{opacity:1}31.0%,100%{opacity:0}}.h4{animation:h4 12.0s infinite}@keyframes h4{0%,30.0%{opacity:0}31.0%,37.5%{opacity:1}38.5%,100%{opacity:0}}.h5{animation:h5 12.0s infinite}@keyframes h5{0%,37.5%{opacity:0}38.5%,45.0%{opacity:1}46.0%,100%{opacity:0}}.card{animation:card 12.0s infinite}@keyframes card{0%,45%{opacity:0;transform:translateY(8px)}49%,92%{opacity:1;transform:none}100%{opacity:0}}.tap{animation:tap 12.0s infinite}@keyframes tap{0%,43%{opacity:0}45%,92%{opacity:1}100%{opacity:0}}</style>
+<rect width="900" height="430" fill="#fafaf9"/>
+<text x="70" y="62" font-size="26" font-weight="bold" fill="#111827">Sahapathi — সহপাঠী, the co-reader</text>
+<text class="sans" x="70" y="94" font-size="16" fill="#6b7280">Your agent narrates a book you own, lighting each word. Tap any word for help.</text>
+<rect class="h0" x="64" y="128" width="70" height="52" rx="10" fill="#fde68a"/><text x="99.0" y="166" text-anchor="middle" font-size="30" fill="#111827">যখন</text><rect class="h1" x="136" y="128" width="182" height="52" rx="10" fill="#fde68a"/><text x="227.0" y="166" text-anchor="middle" font-size="30" fill="#111827">প্রত্যূষেই</text><rect class="h2" x="320" y="128" width="148" height="52" rx="10" fill="#fde68a"/><text x="394.0" y="166" text-anchor="middle" font-size="30" fill="#111827">অন্তঃপুর</text><rect class="h3" x="470" y="128" width="80" height="52" rx="10" fill="#fde68a"/><text x="510.0" y="166" text-anchor="middle" font-size="30" fill="#111827">হইতে</text><rect class="h4" x="552" y="128" width="97" height="52" rx="10" fill="#fde68a"/><text x="600.5" y="166" text-anchor="middle" font-size="30" fill="#111827">সংবাদ</text><rect class="h5" x="651" y="128" width="114" height="52" rx="10" fill="#fde68a"/><text x="708.0" y="166" text-anchor="middle" font-size="30" fill="#111827">পৌঁছিল</text>
+<circle class="tap" cx="394.0" cy="196" r="13" fill="none" stroke="#2563eb" stroke-width="3"/>
+<g class="card">
+<rect x="70" y="224" width="760" height="118" rx="14" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="96" y="266" font-size="30" fill="#111827">অন্তঃপুর</text>
+<text class="sans" x="250" y="266" font-size="17" fill="#2563eb">on-toh-pur</text>
+<text class="sans" x="96" y="298" font-size="17" fill="#374151">the inner quarters of the house, where the women lived</text>
+<text x="96" y="328" font-size="17" fill="#6b7280">আজকের বাংলায়: বাড়ির ভিতরের অংশ</text>
+</g>
+<text class="sans" x="70" y="392" font-size="15" fill="#6b7280">Real package: Parineeta ch.1 (public domain) · bring your own book · help on tap, never in the way</text>
+</svg>

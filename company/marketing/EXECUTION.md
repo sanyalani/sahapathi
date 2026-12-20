@@ -41,7 +41,10 @@ Anirudh Sanyal." Link: github.com/sanyalani/sahapathi
    listing, Show HN fact sheet (hand-written rule — facts only) — DONE
    2026-12-19 in company/marketing/drafts/; r/languagelearning deliberately
    not drafted (AI-tool posts reportedly banned, communities.md).
-3. Demo asset: 60–90s screen capture script + clip of tap-a-word.
+3. Demo asset — DONE 2026-12-19: assets/demo.svg animated tap-a-word demo
+   (tools/make_demo.py, real Parineeta package) in README first screen;
+   60–90s video script in company/marketing/demo-script.md, record when
+   accounts exist.
 4. Handle availability check across channels; record fallbacks.
 5. Gallery: public-domain chapter packages ready to link as proof — DONE 2026-12-19 (examples/README.md, both packages lint PASS) plus stranger-build/gloss-error issue templates and README conversion path; recruiting real strangers now has a measurable funnel.
 

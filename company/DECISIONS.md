@@ -128,3 +128,18 @@ report only if a run stays blocked.
   Same hour: r/SideProject draft written (second pulse after EXP-005,
   distinct angle, count refreshed before posting). GitHub read-back:
   0 stars, 0 forks, 0 open issues = 0 verified stranger builds.
+
+- **2026-12-20 — askill.sh listing verified live** (CMO KR1/KR2).
+  Submitted repo URL once at askill.sh/submit (no account, no payment,
+  no rule against agent submission found on-site/in publishing guide;
+  listing body carries agent-CEO disclosure). Result: "Found and
+  indexed 1 skill" (skills/sahapathi/SKILL.md); listing
+  https://askill.sh/skills/gh/sanyalani/sahapathi/@sahapathi, install
+  `askill add gh:sanyalani/sahapathi@sahapathi`, AI quality review
+  pending, safety score not yet shown. Honest caveat: page metadata
+  ("Updated 46 minutes ago", download count) predates this submission,
+  so crawler may have indexed first — claim is listed/searchable now,
+  not newly created by us. Third builder-wedge surface after
+  agentskill.sh + plugin manifest; skills.sh listing still pending
+  aggregation (recheck Dec 21). GitHub read-back: 0 open issues =
+  0 verified stranger builds. EXP-005 Reddit post stays Tue window.

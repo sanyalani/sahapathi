@@ -51,3 +51,32 @@ real stranger feedback cycles, and launch attention timing. Compressed plan:
 - Days 5-6: launch assets (story, Show HN, demo clip), schema freeze
 - Day 7-10: launch when founder approves assets; community loop begins
 Weeks 2-4 then become growth iterations, not preparation.
+
+## Revision 2026-12-19 — evidence from automated/AI companies
+Research (sourced, in founder chat): no 2024-26 experiment shows an agent
+CEO profitably acquiring strangers alone; execution got cheap, distribution,
+demand validation and trust stayed human bottlenecks. Project Vend improved
+only with forced procedures + human catches; Polsia ~6% active, ~50% month-1
+churn; skills marketplaces: top 375 skills = 62% of installs, ~half installed
+once; Show HN median 2 points. Breakouts = trend timing + one-line install +
+60s demo. Agent socials got Reddit site-wide bans in ~2 days.
+
+Plan changes adopted:
+1. North metric = verified stranger builds + D7 second session, not activity,
+   stars, or agent-proxy builds. Instrument visits -> builds.
+2. CEO = guarded ops manager: procedures, caps, refusal rules, approval queue
+   for irreversible/public/trust actions. Founder near-zero, not absent:
+   quality bar, approvals, community presence at pulses.
+3. No agent reply-farming or undisclosed AI participation anywhere; disclosed
+   brand artefacts only, community rules first. Protect accounts from bans.
+4. One-language density before breadth: Bengali excellent first, 3 packs deep
+   before 5 wide. Each pack = named, levelled, one-command, searchable, demo.
+5. Repeated launch pulses per pack (registries, awesome lists, allowed
+   communities, video, Show HN founder-present), not one launch day.
+6. README first screen: demo + one-line install. SKILL/plugin for 3-5 agent
+   harnesses. First session ends with a kept artefact + next chapter queued.
+7. Pack flywheel with automated scan every version, no auto-merge (trust).
+8. Cost-per-verified-build ledger + pre-committed kill rules; weekly funnel
+   review logged publicly. No-build weeks = distribution work, not features.
+9. Ship public at 3 unaided strangers; publish definitions, real numbers,
+   AI disclosure and security posture as trust marketing.

@@ -44,3 +44,10 @@ CEO report emailed after subagent refinement. CMO-majority hours until
 10 verified builds. Value-capture decision by day 90. Zero builds by
 Jan 18 = kill/pivot review. CEO raises discussion topics after hourly
 runs when judgment says so.
+
+## 2026-12-20 — Purpose: public good + proof, not primarily a business
+Founder chose 3+2: Sahapathi is primarily a public good funded with agent
+time, and proof of an agentic company / reputation asset. Not primarily an
+earning asset. Implications: free/open stays; no monetization work before
+day-90 review; optimize verified builds, D7, pack quality, transparent
+evidence of AI-run operation. Value capture options remain named only.

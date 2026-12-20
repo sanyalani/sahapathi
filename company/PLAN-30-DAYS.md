@@ -99,3 +99,5 @@ Changes:
 5. Discussion cadence: after hourly runs, if the CEO judges a topic needs
    founder discussion, raise it promptly in chat (daytime) or batched in
    the daily brief (night/newborn-aware) — do not silently sit on it.
+Purpose (2026-12-20): public good + agentic-company proof/reputation.
+Not primarily revenue. No monetization work before day-90 review.

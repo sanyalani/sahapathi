@@ -17,7 +17,7 @@ brief when the proof gate passes, not drip by drip.*
   loop CMO/CEO hours; answer factual questions same day.
 - Until launch assets are ready, at least 1 in 6 hourly runs is a CMO hour.
 
-## Account checklist (one founder sitting — NOW, founder decision 2026-12-19)
+## Account checklist (one founder sitting, after proof gate)
 Try handles in order: `sahapathi`, `sahapathi_reads`, `readsahapathi`.
 Bio (all channels): "Open-source co-reader. Your agent turns a book you own
 into a guided read-along in the language you're learning. Founded by
@@ -45,8 +45,8 @@ Anirudh Sanyal." Link: github.com/sanyalani/sahapathi
 4. Handle availability check across channels; record fallbacks.
 5. Gallery: public-domain chapter packages ready to link as proof.
 
-## Launch sequence (founder go given 2026-12-19)
-Day 0: repo public flip (founder click), accounts created (founder sitting), CEO takes over posting immediately.
+## Launch sequence (after gate + founder go/no-go)
+Day 0: repo public flip (founder click), accounts live, founding story post.
 Day 1: Show HN + X thread + newsletter. CEO monitors/replies all day.
 Days 2–4: one community per day (heritage first), value-first, disclosed.
 Week 2: first pack drop as second launch; build reports as content.

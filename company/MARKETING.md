@@ -49,7 +49,7 @@ Proof before noise: no public launch until stranger-agent test + generality proo
 Three wedges, in order:
 1. **Heritage readers** — diaspora communities who speak but cannot comfortably
    read the ancestral language. Channels: Bengali/Hindi/Urdu diaspora groups,
-   subreddits (r/bengali, r/hindi, r/Urdu, r/languagelearning), Facebook groups,
+   subreddits (r/bengalilanguage, r/Hindi, r/Urdu; r/languagelearning reportedly bans AI-tool posts — see communities.md), Facebook groups,
    cultural associations, weekend language schools. Offer: a founding-text
    chapter package (Parineeta, Premchand) they can try in minutes.
 2. **Agent-native builders** — people already running Muse/Codex/Cursor

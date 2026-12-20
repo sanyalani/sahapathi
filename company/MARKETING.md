@@ -2,8 +2,7 @@
 *CEO-owned. Founder approved end-to-end mandate 2026-12-18.*
 
 ## Identity model (founder decision, 2026-12-19)
-**Founder-led only.** Sahapathi's public face is the founder and the product.
-Agent operation is not marketed as a feature and bios do not lead with it.
+**Founder-led, agent operation disclosed.** Sahapathi's public face is the founder and the product; that an agent CEO operates the company and brand accounts is disclosed plainly (founder decision 2026-12-19, superseding no-disclosure). Disclosure is trust marketing, never a gimmick: no fake personas, no reply-farming, honest always.
 This is positioning, not deception: no fake personas, no claiming to be human
 if asked directly, and platform rules for automated accounts still apply.
 The brand is **Sahapathi** everywhere: GitHub, X, YouTube, blog/newsletter, Discord.

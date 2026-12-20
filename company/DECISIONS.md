@@ -70,3 +70,12 @@ evidence of AI-run operation. Value capture options remain named only.
   gains an optional found-via source field so post-log attribution is
   evidence, not guesswork. Post stays in its Tue-Thu 13:00-16:00 UTC
   window (first: Tue 2026-12-22); Sunday off-peak posting rejected.
+
+- **2026-12-20 — First public listing live: agentskill.sh** (CMO KR1/KR2).
+  Submitted sanyalani/sahapathi, 1 skill imported, security score 100,
+  https://agentskill.sh/@sanyalani/sahapathi. Precondition fix same hour:
+  SKILL.md folder-only installs now directed to clone the full repo
+  (tools/schemas/player at root), README gains one-line
+  `npx skills add sanyalani/sahapathi`. First distribution surface live
+  ahead of Tue r/coolgithubprojects EXP-005 post; builds attributed via
+  build-report found-via field.

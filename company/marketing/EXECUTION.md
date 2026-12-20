@@ -58,7 +58,12 @@ recorded first, every post in post-log.md:
    report a stranger build.
 2. YouTube: 60–90s tap-a-word demo (demo-script.md), disclosure +
    repo link in description.
-3. Skill directories: submit listing (plugin manifest = CTO hour).
+3. Skill directories: agentskill.sh listing LIVE 2026-12-20 07:15 ET
+   (https://agentskill.sh/@sanyalani/sahapathi, security score 100,
+   install `/learn @sanyalani/sahapathi`); SKILL.md tells folder-only
+   installs to clone the full repo; README one-line install
+   `npx skills add sanyalani/sahapathi` (skills.sh listing via first
+   install telemetry, unverified). Plugin manifest still open.
 4. Reddit: EXP-005 pre-registered 2026-12-20 (experiments/LOG.md,
    baseline 0/0/0, bar >=1 attributed verified build in 72h);
    build-report template now asks found-via source. r/bengalilanguage CLOSED (rules ban AI content + self-promo,

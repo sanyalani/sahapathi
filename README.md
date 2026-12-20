@@ -8,7 +8,14 @@ Learn a language by reading a real book in it, with your agent sitting beside yo
 
 ## For learners
 
-Give your agent one prompt:
+Install the skill (one line), or just clone the repo:
+
+```bash
+npx skills add sanyalani/sahapathi
+# or: git clone https://github.com/sanyalani/sahapathi
+```
+
+Then give your agent one prompt:
 
 > Clone this repo, read `AGENTS.md`, and build me a read-along of **[book]** in **[language]**. I read **[language you know]**; my level is **[beginner / heritage reader / intermediate]**.
 

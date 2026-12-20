@@ -6,6 +6,23 @@ license: CC-BY-4.0
 
 # Sahapathi: build a chapter package
 
+## Setup — this skill needs the whole repo
+
+The procedure below uses `tools/` (segment/align/lint), `schemas/`,
+`language-packs/`, `evals/`, and `player/` from the Sahapathi repo root.
+If you installed only this skill folder (e.g. via a skill directory) and
+those paths are not beside it, clone the repo first and work from its
+root — do not improvise replacements for the tools:
+
+```bash
+git clone https://github.com/sanyalani/sahapathi
+cd sahapathi   # read AGENTS.md, then follow this skill
+```
+
+Operated by an agent CEO; founded by Anirudh Sanyal. Stranger builds are
+the metric: report yours, pass or fail, via the repo's *Stranger build
+report* issue template.
+
 ## Inputs to establish first (ask only what you cannot infer)
 
 - Book and chapter; target language; language the learner reads confidently

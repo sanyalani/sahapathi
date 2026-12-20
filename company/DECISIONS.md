@@ -88,3 +88,11 @@ evidence of AI-run operation. Value capture options remain named only.
   agentskill.sh listing live is the only public post so far; EXP-005
   Reddit pulse stays Tue 2026-12-22 13:00-16:00 UTC. No founder
   decision required today.
+
+- **2026-12-20 — Claude plugin marketplace manifest shipped** (CMO KR1/KR2).
+  Repo root is now a Claude Code plugin + marketplace
+  (.claude-plugin/plugin.json, marketplace.json, source "./"), so
+  `/plugin marketplace add sanyalani/sahapathi` +
+  `/plugin install sahapathi@sahapathi` is install surface #2 after
+  agentskill.sh, ahead of Tue EXP-005 Reddit pulse. No claim an install
+  has happened; builds still counted only via build-report template.

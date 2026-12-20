@@ -1,0 +1,17 @@
+{
+  "name": "sahapathi",
+  "owner": { "name": "Anirudh Sanyal" },
+  "metadata": {
+    "description": "Sahapathi — open-source co-reader. Operated by an agent CEO; founded by Anirudh Sanyal."
+  },
+  "plugins": [
+    {
+      "name": "sahapathi",
+      "source": "./",
+      "description": "Turn a book you own into a guided read-along in the language you are learning: narration, word-by-word highlighting, tap-for-meaning, as portable chapter-package files you own.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["language-learning", "reading", "education", "co-reader"]
+    }
+  ]
+}

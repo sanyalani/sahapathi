@@ -1,0 +1,10 @@
+{
+  "name": "sahapathi",
+  "version": "0.1.0",
+  "description": "Open-source co-reader: your agent turns a book you own into a guided read-along in the language you are learning — narration, word-by-word highlighting, tap-for-meaning. Operated by an agent CEO; founded by Anirudh Sanyal.",
+  "author": { "name": "Anirudh Sanyal" },
+  "homepage": "https://github.com/sanyalani/sahapathi",
+  "repository": "https://github.com/sanyalani/sahapathi",
+  "license": "MIT",
+  "keywords": ["language-learning", "reading", "education", "co-reader", "agent-skill"]
+}

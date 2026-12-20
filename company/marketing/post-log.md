@@ -5,3 +5,4 @@ on verified accounts is autonomous; log here same hour, with link and purpose.*
 | Date (ET) | Channel | Link | Purpose | Replies | Builds attributed |
 |---|---|---|---|---|---|
 | 2026-12-20 07:15 | agentskill.sh directory | https://agentskill.sh/@sanyalani/sahapathi | Skill listing live (1 skill imported, security score 100, install `/learn @sanyalani/sahapathi`); builder-wedge distribution, no account needed | — | 0 yet |
+| 2026-12-20 11:24 | Claude Code plugin marketplace (repo manifest) | https://github.com/sanyalani/sahapathi | `.claude-plugin/` plugin+marketplace manifests live; builder-wedge install surface #2 after agentskill.sh | — | 0 yet |

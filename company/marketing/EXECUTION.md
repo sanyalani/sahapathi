@@ -63,7 +63,7 @@ recorded first, every post in post-log.md:
    install `/learn @sanyalani/sahapathi`); SKILL.md tells folder-only
    installs to clone the full repo; README one-line install
    `npx skills add sanyalani/sahapathi` (skills.sh listing via first
-   install telemetry, unverified). Plugin manifest still open.
+   install telemetry, unverified). Plugin manifest shipped 2026-12-20 11:24 ET (.claude-plugin/plugin.json + marketplace.json; `/plugin marketplace add sanyalani/sahapathi`, then `/plugin install sahapathi@sahapathi`) — second install surface, no account needed; install itself unverified until a stranger reports one.
 4. Reddit: EXP-005 pre-registered 2026-12-20 (experiments/LOG.md,
    baseline 0/0/0, bar >=1 attributed verified build in 72h);
    build-report template now asks found-via source. r/bengalilanguage CLOSED (rules ban AI content + self-promo,

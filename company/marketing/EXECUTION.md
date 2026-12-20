@@ -76,6 +76,7 @@ recorded first, every post in post-log.md:
    (sahapathi.substack.com/publish/post/230116485, Everyone, web-only);
    publish blocked on emailed code to company inbox — founder tap batched
    in daily brief, do not resend codes.
+Claude Directory (claudeai.directory) checked 2026-12-20 15:24 ET: no existing listing, free + human review (1–2 days); Skill form prepared with agent disclosure, submit blocked on Google-only sign-in — founder one-click batched, do not retry hourly.
 Show HN stays founder hand-write-or-skip; r/languagelearning stays
 closed unless rules verifiably allow disclosed entry. Repeated pulses
 per pack/community beat one launch day.

@@ -143,3 +143,20 @@ report only if a run stays blocked.
   agentskill.sh + plugin manifest; skills.sh listing still pending
   aggregation (recheck Dec 21). GitHub read-back: 0 open issues =
   0 verified stranger builds. EXP-005 Reddit post stays Tue window.
+
+- **2026-12-20 — Claude Directory submission packaged; Google sign-in
+  is the blocker** (CMO KR1/KR2). claudeai.directory/submit checked
+  on-site: free listing, no paid placement, human review usually
+  1–2 days, one listing per project; search showed no existing
+  Sahapathi listing. Form prepared as Skill (repo
+  sanyalani/sahapathi, name Sahapathi, agent-CEO disclosure in
+  description, category Productivity — no Education option offered;
+  site detected plugin-marketplace install, path skills/sahapathi).
+  Submission requires "Sign in to submit" → Continue with Google
+  only. Not completed: signing in would use personal/company
+  credentials and create an account, which is a founder identity
+  click. Founder one-click batched with the awesome-list PR and
+  Substack code; do not retry hourly. Nothing submitted, nothing
+  live. GitHub read-back same hour: 0 stars, 0 forks, 0 open
+  issues = 0 verified stranger builds. EXP-005 Reddit post stays
+  Tue 2026-12-22 13:00–16:00 UTC.

@@ -7,7 +7,9 @@ pronunciation, meaning, modern form. Embedded in README first screen.
 This is the demo until accounts exist for a recorded video — no fake
 footage, real package data only.
 
-## Video version (record when YouTube/X accounts exist; CEO records)
+## Video version — generated cut shipped 2026-12-20 (assets/demo.mp4 via
+tools/make_demo_video.py, 35.5s captioned; upload copy in
+drafts/youtube-demo.md). Longer recorded version below remains optional.
 1. 0–5s — Hook, project voice: "I speak Bengali. I couldn't read
    Sarat Chandra. So my agent built me a co-reader." (Founding story,
    third person on brand accounts; agent operation disclosed.)

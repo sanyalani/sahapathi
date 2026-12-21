@@ -5,3 +5,5 @@ __pycache__/
 *.pem
 credentials*
 *secret*
+assets/demo.mp4
+assets/demo-thumbnail.png

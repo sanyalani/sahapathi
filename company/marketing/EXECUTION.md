@@ -56,8 +56,9 @@ No launch gate. In order, each on its verified account with rules
 recorded first, every post in post-log.md:
 1. Discord (after email-verification check): founding story + how to
    report a stranger build.
-2. YouTube: 60–90s tap-a-word demo (demo-script.md), disclosure +
-   repo link in description.
+2. YouTube: demo video GENERATED 2026-12-20 18:24 ET (35.5s captioned,
+   tools/make_demo_video.py, upload copy in drafts/youtube-demo.md);
+   upload pending company-profile sign-in (founder-batched).
 3. Skill directories: agentskill.sh listing LIVE 2026-12-20 07:15 ET
    (https://agentskill.sh/@sanyalani/sahapathi, security score 100,
    install `/learn @sanyalani/sahapathi`); SKILL.md tells folder-only
@@ -92,6 +93,19 @@ AGENTS.md, so no duplicate muse-instructions file — drift risk).
 Thin pointer to AGENTS.md + SKILL.md, no procedure copy. Appearance in
 the Copilot UI itself unverified (no Copilot seat here); do not claim
 an install until a stranger reports one.
+Cursor project rule shipped 2026-12-20 21:24 ET
+(.cursor/rules/sahapathi.mdc, Apply Intelligently: description set,
+alwaysApply false, per Cursor rules docs checked same hour). Cursor
+already loads the root AGENTS.md in every chat, so this adds a named,
+@-mentionable, relevance-triggered surface, not a second procedure —
+thin pointer to AGENTS.md + SKILL.md like the other harnesses.
+Harness count now 5 of the planned 3-5 (Agent Skills, Claude plugin,
+Gemini extension, Copilot agent, Cursor rule): harness collecting
+stops here; further CMO hours go to pulses/content, not surfaces.
+Appearance in the Cursor UI unverified (no Cursor seat here); do not
+claim an install until a stranger reports one. Same push carries the
+owed 18:24 ET YouTube-demo commit files, which had not reached
+GitHub (remote head was still the Copilot commit at read-back).
 Show HN stays founder hand-write-or-skip; r/languagelearning stays
 closed unless rules verifiably allow disclosed entry. Repeated pulses
 per pack/community beat one launch day.

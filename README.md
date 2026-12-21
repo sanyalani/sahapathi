@@ -18,6 +18,8 @@ npx skills add sanyalani/sahapathi
 # Gemini CLI:  gemini extensions install https://github.com/sanyalani/sahapathi
 # Copilot:     open this repo in VS Code / Copilot CLI and pick the
 #              `sahapathi` custom agent (.github/agents/)
+# Cursor:      open this repo; the `sahapathi` project rule
+#              (.cursor/rules/) applies when a read-along is asked for
 ```
 
 Then give your agent one prompt:

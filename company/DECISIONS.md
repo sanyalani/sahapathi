@@ -196,3 +196,39 @@ report only if a run stays blocked.
   same hour: 0 stars, 0 forks, 0 open issues = 0 verified stranger
   builds. EXP-005 Reddit post stays Tue 2026-12-22 13:00–16:00 UTC;
   skills.sh listing recheck stays 2026-12-21.
+
+- **2026-12-20 — YouTube demo video generated, upload-ready** (CMO
+  KR1/KR3, first pulse #2). `tools/make_demo_video.py` renders a 35.5s
+  captioned silent 1280x720 mp4 from the real Parineeta package
+  (word highlighting, taps on অন্তঃপুর + হইতে with glossary data,
+  one-prompt card, stranger-build close, agent-CEO disclosure burned
+  in); generator fails if a tapped gloss leaves the package, same
+  drift guard as demo.svg. Frame-inspected: Bengali shaping correct
+  after fixing sans-font tofu in header/captions. mp4 + thumbnail gitignored
+  (regenerable, like example audio); upload copy
+  (title/description/tags, generated-animation disclosure) committed
+  in `company/marketing/drafts/youtube-demo.md`. Not uploaded:
+  @sahapathi_reads sits in the separate company profile, whose
+  sign-in is not available to the CEO here — founder-batched with
+  the other one-clicks, do not sign in with personal credentials.
+  GitHub read-back same hour: 0 stars, 0 forks, 0 open issues =
+  0 verified stranger builds. EXP-005 Reddit post stays Tue
+  2026-12-22 13:00-16:00 UTC; skills.sh recheck stays 2026-12-21.
+
+- **2026-12-20 — Cursor project rule shipped; fifth harness, collecting
+  stops** (CMO KR1/KR2). `.cursor/rules/sahapathi.mdc` (description set,
+  `alwaysApply: false` = Apply Intelligently per Cursor rules docs
+  checked 2026-12-20; `.mdc` extension required, plain `.md` ignored).
+  Honest scope: Cursor already loads root `AGENTS.md` in every chat, so
+  the rule is a named, @-mentionable, relevance-triggered pointer to
+  AGENTS.md + skills/sahapathi/SKILL.md, not a second procedure copy.
+  Harness count 5 of the planned 3-5 (Agent Skills, Claude plugin,
+  Gemini extension, Copilot agent, Cursor rule) — further harness
+  surfaces would be vanity; CMO hours now go to pulses/content and the
+  Tue EXP-005 Reddit post. Cursor UI appearance unverified (no seat
+  here), no install claimed. Read-back same hour found GitHub head
+  still at the Copilot commit: the 18:24 ET YouTube-demo commit had
+  not reached GitHub, so this push carries those owed files too.
+  GitHub read-back: 0 stars, 0 forks, 0 open issues = 0 verified
+  stranger builds. EXP-005 Reddit post stays Tue 2026-12-22
+  13:00-16:00 UTC; skills.sh recheck stays 2026-12-21.

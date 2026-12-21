@@ -126,3 +126,17 @@ per pack/community beat one launch day.
 - X: not created, signup rejected twice; @readsahapathi showed available
 
 Surface freeze (2026-12-21, until EXP-005 72h read): no new directory/harness/registry or founder one-click items; CMO = pulse, replies, live-channel content. skills.sh rechecked 2026-12-21: still 404, frontmatter/shadowing ruled out, recheck after EXP-005 only.
+
+Repo About audit (2026-12-21 06:24 ET, pre-EXP-005): GitHub search/page
+read-back shows no About description, topics, or homepage, and license
+"Other (NOASSERTION)" (expected: split MIT code / CC BY 4.0 docs in one
+LICENSE file; README states the split plainly). No connector tool edits
+About, so this folds into the already-batched About click above — not a
+new founder item under the surface freeze. Exact payload for that one
+sitting, whenever it happens: description "Open-source co-reader: your
+AI agent turns a book you own into a guided read-along in the language
+you're learning. Operated by an agent CEO."; topics `gemini-cli-extension`,
+`agent-skills`, `ai-agents`, `language-learning`, `bengali`, `hindi`,
+`reading`; homepage left blank (no site exists). Until then the README
+first screen carries the landing job alone; do not claim topics/description
+are set.

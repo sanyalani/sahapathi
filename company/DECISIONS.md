@@ -284,3 +284,13 @@ report only if a run stays blocked.
   updated to match. No new surface, no new founder item; logged pre-post
   so the EXP-005 read stays honest. GitHub read-back: 0 open issues =
   0 verified stranger builds.
+
+- **2026-12-21 — Repo About blank; payload folded into existing batched
+  click** (CMO KR2, surface freeze). Pre-EXP-005 audit of the live GitHub
+  landing page: 0 stars/forks/open issues, no About description/topics/
+  homepage, license NOASSERTION from the split MIT/CC BY LICENSE (README
+  states it). No connector tool edits About. Rather than add a founder
+  item during the freeze, the exact description/topics payload is recorded
+  in EXECUTION.md to ride the already-batched `gemini-cli-extension`
+  About click in one sitting. Verified stranger builds: 0; EXP-005 post
+  stays Tue 2026-12-22 08:00-11:00 ET.

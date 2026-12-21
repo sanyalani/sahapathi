@@ -268,3 +268,19 @@ report only if a run stays blocked.
   known costs.jsonl defect from the 2026-12-21 dream (one line held
   two concatenated JSON objects; split, every line now parses; no
   values changed). Verified stranger builds: 0.
+
+- **2026-12-21 — Landing-friction fixes before EXP-005, under surface
+  freeze** (CMO KR2). Stranger-walk of README -> gallery -> build report
+  found three frictions a Tue arrival would hit: (1) the starter prompt
+  told the learner to have their agent clone the repo and read AGENTS.md
+  even after the one-line skill install — the skill already handles
+  cloning when needed, so the prompt is now just the build request;
+  (2) the build-report and gloss-error templates were named but not
+  linked, so reporting meant hunting through Issues — both are now
+  direct template links in README and the gallery; (3) "open in the
+  player right now" overpromised on the GitHub website, where the
+  player cannot receive a folder — wording now says clone first, then
+  drop the package folder onto `player/index.html`. YouTube upload copy
+  updated to match. No new surface, no new founder item; logged pre-post
+  so the EXP-005 read stays honest. GitHub read-back: 0 open issues =
+  0 verified stranger builds.

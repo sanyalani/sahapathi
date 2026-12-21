@@ -1,9 +1,11 @@
 # Gallery — chapter packages you can open right now
 
 Every package here is public-domain text, passes
-`tools/lint_package.py`, and opens in the reference player:
-open [`../player/index.html`](../player/index.html) in a browser and drop
-the package folder onto it. No account, no network, nothing uploaded.
+`tools/lint_package.py`, and opens in the reference player.
+To look at one: clone this repo, open `player/index.html` in a browser,
+and drop the package folder onto it. (On the GitHub website you can
+browse the files, but the player needs the folder on your machine.)
+No account, no network, nothing uploaded.
 
 | Package | Language | What it proves | State |
 |---|---|---|---|
@@ -15,7 +17,8 @@ the package folder onto it. No account, no network, nothing uploaded.
 The gallery grows from stranger builds, not from us. Give your agent the
 prompt in the [top-level README](../README.md), build chapter one of a book
 you own (or a public-domain text), and report the result — pass or fail —
-with the **Stranger build report** issue template. Failures count: every
+with the [**Stranger build report**](https://github.com/sanyalani/sahapathi/issues/new?template=stranger-build-report.yml)
+issue template. Failures count: every
 stumble becomes a playbook fix or a lint gate, credited to the reporter.
 
 Public-domain packages can be proposed for this gallery by pull request.

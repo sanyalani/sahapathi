@@ -32,19 +32,20 @@ npx skills add sanyalani/sahapathi
 
 Then give your agent one prompt:
 
-> Clone this repo, read `AGENTS.md`, and build me a read-along of **[book]** in **[language]**. I read **[language you know]**; my level is **[beginner / heritage reader / intermediate]**.
+> Build me a read-along of **[book]** in **[language]** with Sahapathi. I read **[language you know]**; my level is **[beginner / heritage reader / intermediate]**.
 
 Your agent checks the text's rights, builds chapter one, and hands you a player. Everything produced — audio, glosses, saved words, progress — is yours, in your files.
 
 **See one first:** the [gallery](examples/) has two public-domain packages
-(Bengali *Parineeta*, Hindi *ईदगाह*) you can open in the
-[player](player/) right now.
+(Bengali *Parineeta*, Hindi *ईदगाह*). Clone this repo, open
+`player/index.html` in a browser, and drop a package folder onto it —
+no account, nothing uploaded.
 
-**Then tell us how your build went** — pass or fail — via the
-*Stranger build report* issue template. Stranger builds are the metric this
+**Then [tell us how your build went](https://github.com/sanyalani/sahapathi/issues/new?template=stranger-build-report.yml)**
+— pass or fail, two minutes. Stranger builds are the metric this
 project runs on (goal: 100), and every reported stumble becomes a playbook
-fix or a lint gate. Wrong gloss? Use the *Gloss error* template; the public
-error log is part of the quality bar.
+fix or a lint gate. Wrong gloss? [Report it](https://github.com/sanyalani/sahapathi/issues/new?template=gloss-error.yml);
+the public error log is part of the quality bar.
 
 ## For agents
 

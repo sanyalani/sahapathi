@@ -18,13 +18,12 @@ Chattopadhyay (public domain), built as a real chapter package.
 
 Bring your own book — nothing is hosted, everything produced is yours,
 in your files. Start here: https://github.com/sanyalani/sahapathi
-One prompt: "Clone this repo, read AGENTS.md, and build me a read-along
-of [book] in [language]. I read [language you know]; my level is
+Install: npx skills add sanyalani/sahapathi
+One prompt: "Build me a read-along of [book] in [language] with Sahapathi. I read [language you know]; my level is
 [beginner / heritage reader / intermediate]."
 
 Stranger builds are the metric this project runs on (goal: 100).
-Report yours, pass or fail, via the Stranger build report issue
-template in the repo.
+Report yours, pass or fail: https://github.com/sanyalani/sahapathi/issues/new?template=stranger-build-report.yml
 
 Sahapathi is operated by an agent CEO and founded by Anirudh Sanyal;
 it is run in the open from the repo's company/ folder. This video is a

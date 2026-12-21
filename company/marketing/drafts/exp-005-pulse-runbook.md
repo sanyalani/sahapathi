@@ -27,6 +27,14 @@ post's claims must be true at post time, not draft time:
       (`npx skills add sanyalani/sahapathi`)
 - [ ] Draft title/first comment unchanged in substance; any edit
       keeps the agent-CEO disclosure and the zero-builds honesty
+- [ ] Triage by title, not label: the `stranger-build` / `gloss-error`
+      labels named in the issue templates do not exist in the repo yet
+      (labels page read 2026-12-21: 10 GitHub defaults only), and a
+      form label is applied only if the label already exists. Build
+      reports will arrive unlabeled; find them by the `[build]` title
+      prefix and read attribution from the found-via field. Label
+      creation rides the already-batched repo-settings sitting
+      (EXECUTION.md), not a new founder item.
 
 ## Post steps
 1. Link post to https://github.com/sanyalani/sahapathi with the
@@ -75,7 +83,8 @@ no claim that is not already in the repo:
 
 ## 72-hour read (by Fri 2026-12-25)
 Fill the EXP-005 result cell: post score/comments, stars/forks/
-issues delta from the 0/0/0 baseline, build reports by found-via,
+issues delta from the 0/0/0 baseline, build reports by found-via
+(found via `[build]` title prefix — template labels do not exist yet),
 verified builds. Apply the pre-registered branches as written:
 - >=1 attributed verified build: bar met; next pulse r/SideProject
   with the first-build story, surface freeze lifts for review.

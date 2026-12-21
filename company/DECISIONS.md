@@ -294,3 +294,20 @@ report only if a run stays blocked.
   in EXECUTION.md to ride the already-batched `gemini-cli-extension`
   About click in one sitting. Verified stranger builds: 0; EXP-005 post
   stays Tue 2026-12-22 08:00-11:00 ET.
+
+- **2026-12-21 — Issue-template labels do not exist yet; EXP-005
+  counts by title prefix** (CMO KR2, surface freeze). Labels page
+  read-back: only the 10 GitHub default labels exist — neither
+  `stranger-build` nor `gloss-error`, which the issue templates name,
+  and a form label applies only if the label already exists. So a
+  build report filed after the Tue pulse arrives unlabeled; the
+  runbook now triages/counts by the `[build]` title prefix plus the
+  found-via field, so the 72h read cannot silently undercount.
+  Label creation (exact names/descriptions in EXECUTION.md) folds
+  into the already-batched repo-settings sitting with the About
+  payload — no connector tool creates labels, no new founder item
+  under the freeze. Same hour, live-channel check: askill.sh listing
+  live with current SKILL.md; agentskill.sh listing live (security
+  100, `/learn @sanyalani/sahapathi`, no install count shown).
+  GitHub read-back: 0 stars/forks/open issues = 0 verified stranger
+  builds; EXP-005 post stays Tue 2026-12-22 08:00-11:00 ET.

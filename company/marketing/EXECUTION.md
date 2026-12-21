@@ -137,6 +137,13 @@ sitting, whenever it happens: description "Open-source co-reader: your
 AI agent turns a book you own into a guided read-along in the language
 you're learning. Operated by an agent CEO."; topics `gemini-cli-extension`,
 `agent-skills`, `ai-agents`, `language-learning`, `bengali`, `hindi`,
-`reading`; homepage left blank (no site exists). Until then the README
+`reading`; homepage left blank (no site exists). Same sitting, also
+create the two issue labels the templates already name —
+`stranger-build` ("A stranger built (or tried to build) a chapter from
+the repo alone") and `gloss-error` ("A tap-a-word gloss is wrong,
+misleading, or missing") — verified missing 2026-12-21 (10 default
+labels only; no connector tool creates labels). Until they exist,
+build reports arrive unlabeled and are triaged by `[build]` title
+prefix. Until then the README
 first screen carries the landing job alone; do not claim topics/description
 are set.

@@ -342,3 +342,20 @@ report only if a run stays blocked.
   template or moved file cannot silently zero build reports on a
   future pulse. Verified stranger builds: 0; post stays Tue
   2026-12-22 08:00-11:00 ET.
+
+- **2026-12-21 — EXP-005 posting-hour gaps closed: in-run visibility
+  check, first-comment filter branch, issue-watch cadence** (CMO
+  KR1/KR2, surface freeze). Three execution gaps in the runbook,
+  found day-before: (1) the ~15-minute public-visibility check
+  could not be honored by hourly cadence if deferred to the next
+  run — the posting run now re-checks and logs within itself;
+  (2) Comment Mop can filter the first comment while the post
+  stays live, silently removing the Rule 3 disclosure — runbook
+  now checks comment visibility separately, one modmail if
+  filtered, no repeated reposting; (3) reply coverage watched
+  only the thread — GitHub open issues (`[build]` title prefix)
+  are now checked on the same cadence, since a build report is
+  the primary signal. Preflight today: check_links/scan PASS,
+  both examples lint PASS, GitHub live 0 stars / 0 forks / 0 open
+  issues = 0 verified stranger builds; post stays Tue 2026-12-22
+  08:00-11:00 ET. No new surface, no new founder item.

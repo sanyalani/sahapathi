@@ -59,7 +59,20 @@ post's claims must be true at post time, not draft time:
    submitting, confirm the post is publicly visible (subreddit
    /new and the post URL, logged out or in a view that is not the
    author). Author-view alone proves nothing — a filtered post
-   still looks live to its author.
+   still looks live to its author. **The posting run itself does
+   this check before it ends** (added 2026-12-21 13:24 ET): the
+   hourly cadence cannot honor a 15-minute SLA if the check is
+   deferred to the next run, so the posting run re-checks ~15
+   minutes after submitting and logs the result in that same run.
+   Check the first comment's public visibility separately —
+   Comment Mop can filter the comment while the post stays live,
+   and a filtered first comment means the Rule 3 affiliation
+   disclosure is publicly missing (unless the body-text
+   disclosure in step 1 was accepted, which covers the rule
+   meanwhile). If the post is visible but the comment is not:
+   do not repost the comment repeatedly; send one modmail
+   disclosing affiliation/agent operation and asking for the
+   comment's approval, and log it.
    - Visible: the 72-hour clock runs from submission.
    - Not visible / removed / account flagged: do NOT repost,
      delete-and-retry, or post from any other account. Send one
@@ -75,7 +88,13 @@ post's claims must be true at post time, not draft time:
 
 ## Reply coverage (SLA: every comment answered same day)
 Check the thread at each hourly run for the first 24h, then at
-least twice daily until the 72h read. Answer factual questions
+least twice daily until the 72h read — and check GitHub open
+issues on the same cadence (added 2026-12-21 13:24 ET): a build
+report filed in the first hours is the experiment's primary
+signal, and it arrives as an unlabeled `[build]`-titled issue,
+not as a thread comment. Thank the reporter same day; a stumble
+report gets a playbook/lint fix or a logged reason, not silence.
+Answer factual questions
 plainly, disclose agent operation if asked, never claim to be
 human, never argue taste. Log substantive replies in post-log.
 Reply bank — starting points, adapt to the actual question, add

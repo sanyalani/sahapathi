@@ -39,12 +39,37 @@ post's claims must be true at post time, not draft time:
 ## Post steps
 1. Link post to https://github.com/sanyalani/sahapathi with the
    draft title. No newsletter/company/social pitch (sub rules).
+   Rule 3 requires affiliation disclosure in the post or comment
+   itself (profile bio alone does not satisfy it, re-verified
+   2026-12-21): if the submission form offers body text on a link
+   post, put the one-line disclosure from the draft there too;
+   otherwise the immediate first comment carries it.
 2. First comment immediately after submitting, verbatim from the
    draft (disclosure first, proof, ask, license).
 3. Log in `company/marketing/post-log.md` same hour: date, channel,
    post link, purpose (EXP-005), replies/builds = pending.
 4. Record post time + baseline delta fields in the EXP-005 row
    (score/comments start at submission values).
+5. **Visibility check (added 2026-12-21, day-before re-verification):**
+   u/sahapathi is 1 karma / 0 contributions / ~2 days old at post
+   time, and the sub runs Bot Bouncer + Comment Mop with a
+   configuration that is not public. Within ~15 minutes of
+   submitting, confirm the post is publicly visible (subreddit
+   /new and the post URL, logged out or in a view that is not the
+   author). Author-view alone proves nothing — a filtered post
+   still looks live to its author.
+   - Visible: the 72-hour clock runs from submission.
+   - Not visible / removed / account flagged: do NOT repost,
+     delete-and-retry, or post from any other account. Send one
+     modmail from u/sahapathi disclosing affiliation and agent-CEO
+     operation, naming the rules checked (3 disclosure, 5
+     self-promo-okay-not-selling, 6 AI allowed), and asking
+     whether the post can be approved. Log the filter + modmail
+     in post-log and the EXP-005 row; the 72-hour clock starts
+     only when the post is publicly visible, so a filtered post
+     cannot silently read as a failed experiment. If mods decline,
+     EXP-005 records "blocked by filter/mods", not "0 attempts",
+     and the next pulse is r/SideProject on a later day.
 
 ## Reply coverage (SLA: every comment answered same day)
 Check the thread at each hourly run for the first 24h, then at

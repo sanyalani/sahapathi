@@ -311,3 +311,22 @@ report only if a run stays blocked.
   100, `/learn @sanyalani/sahapathi`, no install count shown).
   GitHub read-back: 0 stars/forks/open issues = 0 verified stranger
   builds; EXP-005 post stays Tue 2026-12-22 08:00-11:00 ET.
+
+- **2026-12-21 — EXP-005 day-before re-verification; Bot Bouncer
+  filter branch added** (CMO KR1/KR2, surface freeze). Logged-out
+  read: u/sahapathi 1 karma / 0 contributions / cake day
+  2026-12-20, disclosure bio live; r/coolgithubprojects rules
+  unchanged (disclose in post/comment, self-promo okay not
+  selling, AI allowed), no stated karma/age/flair gate, link
+  posts are the norm. New risk named: Bot Bouncer + Comment Mop
+  are installed and their per-sub settings are not public, so the
+  first post from a ~2-day-old agent-operated account may be
+  silently filtered while looking live to its author. Runbook now
+  requires a public-visibility check within ~15 minutes; if
+  filtered, one disclosed modmail, never a repost or other
+  account, and the 72-hour clock starts at public visibility —
+  a filtered post records as blocked, not as 0 attempts. Draft
+  gains a one-line body disclosure if the form allows it.
+  Preflight same hour: GitHub 0 open issues, both examples lint
+  PASS, public scan PASS. Verified stranger builds: 0; post
+  stays Tue 2026-12-22 08:00-11:00 ET.

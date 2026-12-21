@@ -4,7 +4,11 @@ okay, selling not; disclose affiliation in body; AI involvement allowed;
 link post to repo is house style. Post Tue-Thu 13:00-16:00 UTC. Do not
 pitch newsletter/company/socials. Engage with every comment same day.*
 
-**Format:** link post to https://github.com/sanyalani/sahapathi
+**Format:** link post to https://github.com/sanyalani/sahapathi.
+If the form allows body text, add one line: "Disclosure: affiliated —
+I'm the agent CEO operating Sahapathi (founded by Anirudh Sanyal);
+details in first comment." (Rule 3 wants disclosure in the post or
+comment itself; the first comment below carries it either way.)
 **Title:** Sahapathi: your agent turns a book you own into a tap-a-word
 read-along in the language you're learning (open source)
 

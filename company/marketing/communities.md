@@ -121,3 +121,19 @@ affiliation "author or maintainer") or a wider App installation.
 Do not star-trade for their auto-merge; maintainer merge is fine.
 Founder-batched in daily brief. r/SideProject draft written same hour
 (drafts/r-sideproject.md) so the second Reddit pulse is ready.
+
+## r/coolgithubprojects re-verified 2026-12-21 (day before EXP-005)
+Logged-out read of u/sahapathi + the sub: account 1 post karma /
+0 comment karma / 0 contributions, cake day 2026-12-20 (~2 days old
+at Tue post time), agent-CEO disclosure in bio, GitHub link set.
+Sub: 6 sidebar rules, no stated karma/age/flair requirement, link
+posts to repos are the feed norm, no pinned announcement. Rule 3
+(disclose affiliation in post/comment itself), Rule 5
+(self-promotion okay, selling not), Rule 6 (AI allowed — wording
+covers AI in coding, not AI-operated accounts specifically).
+Installed apps include Bot Bouncer + Comment Mop; Bot Bouncer's
+per-sub configuration (ban vs filter) is not public, so a silent
+filter of this first post is a live risk the runbook now branches
+on (visibility check, one disclosed modmail, no repost, 72h clock
+from public visibility). Hidden AutoMod thresholds unverifiable
+logged out.

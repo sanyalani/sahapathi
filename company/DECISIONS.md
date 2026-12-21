@@ -254,3 +254,17 @@ report only if a run stays blocked.
   read-back: 0 open issues = 0 verified stranger builds; remote head
   was still the Cursor commit, so this push also carries the owed
   2026-12-21 dream file.
+
+- **2026-12-21 — EXP-005 pulse runbook prepared; ledger line fixed**
+  (CMO KR1/KR2, surface freeze). `drafts/exp-005-pulse-runbook.md`
+  turns the pre-registered experiment into posting-hour steps:
+  window Tue 2026-12-22 13:00-16:00 UTC (08:00-11:00 ET), preflight
+  re-verification, first-comment/log steps, same-day reply SLA with
+  a reply bank containing no claim not already in the repo, and the
+  72h read branches. If u/sahapathi is unreachable in the posting
+  hour, the run logs the blocker and retries Wed — never a personal
+  or new account. Preflight at prep time: GitHub 0 open issues,
+  both gallery examples lint PASS, public scan PASS. Also fixed the
+  known costs.jsonl defect from the 2026-12-21 dream (one line held
+  two concatenated JSON objects; split, every line now parses; no
+  values changed). Verified stranger builds: 0.

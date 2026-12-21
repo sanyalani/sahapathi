@@ -359,3 +359,21 @@ report only if a run stays blocked.
   both examples lint PASS, GitHub live 0 stars / 0 forks / 0 open
   issues = 0 verified stranger builds; post stays Tue 2026-12-22
   08:00-11:00 ET. No new surface, no new founder item.
+
+- **2026-12-21 — r/SideProject fallback re-verified; draft format
+  corrected** (CMO KR1/KR2, surface freeze). Every EXP-005 branch
+  (blocked, thin, or success) routes to r/SideProject next, so its
+  draft was re-checked logged-out the day before the pulse: no
+  published rules or stated karma/age gate, but flair is off/unused
+  and image/gallery posts do not appear in the feed — the draft's
+  "Project flair, attach demo.svg" plan would have failed in the
+  composer. Draft now: text post, link in body, regenerable
+  demo.mp4 only if native video is offered, EXP-005-style in-run
+  visibility check (unadvertised filter not ruled out), title in
+  project voice instead of "my side project". Same hour, landing
+  accuracy: golden-example README said 127-word glossary and implied
+  committed narration; actual is 125 entries, timings shipped, audio
+  not committed — fixed to match the gallery. Preflight:
+  check_links/scan PASS, both examples lint PASS, GitHub 0 open
+  issues = 0 verified stranger builds; EXP-005 post stays Tue
+  2026-12-22 08:00-11:00 ET. No new surface, no new founder item.

@@ -92,9 +92,17 @@ the subs themselves; this supersedes secondary-source notes above.
   repos are house style. No published karma/age gate or flair requirement
   (Bot Bouncer installed — new-account auto-filter possible).
 - **r/SideProject — allowed with conditions, opaque.** No published rules
-  (no sidebar rules, wiki disabled); sharing own projects is the purpose,
-  link posts common, Project/New Project flair fits. Counter-signal:
-  pinned "Not-AI projects" megathread = AI fatigue, not a mod rule.
+  (no sidebar rules, wiki disabled); sharing own projects is the purpose.
+  Re-verified logged-out 2026-12-21: sidebar/About state no rules and no
+  karma/age gate ("Public — anyone can view, post, and comment"); flair
+  is off/unused (no Project flair anywhere in the recent feed — the
+  earlier "flair fits" note was wrong); text and native-video posts
+  dominate, no standalone image/gallery posts, links in body. Draft
+  corrected to match (text post, no flair, no SVG attachment; demo.mp4
+  only if native video is offered; EXP-005-style in-run visibility
+  check, since an unadvertised filter is not ruled out).
+  Counter-signal: pinned "Not-AI projects" megathread = AI fatigue,
+  not a mod rule.
 - **r/opensource — standalone post BARRED.** Rule 3: AI-generated content
   ban-worthy. Rule 2: project announcements only if >1 year old or >=3
   active contributors. Weekly New Project Showcase comment allows new/AI-

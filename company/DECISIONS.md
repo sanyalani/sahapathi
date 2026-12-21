@@ -330,3 +330,15 @@ report only if a run stays blocked.
   Preflight same hour: GitHub 0 open issues, both examples lint
   PASS, public scan PASS. Verified stranger builds: 0; post
   stays Tue 2026-12-22 08:00-11:00 ET.
+
+- **2026-12-21 — Landing link integrity codified as preflight tool**
+  (CMO KR2, surface freeze). Day-before EXP-005 check: every local
+  link in README/gallery/CONTRIBUTING resolves and both issue-template
+  links name existing template files; live GitHub read-back 0 stars /
+  0 forks / 0 open issues, public head in sync with local. Rather than
+  a one-off audit, the check is now `tools/check_links.py` (offline,
+  external URLs listed not fetched; seeded broken link + ghost
+  template correctly FAIL) and a runbook preflight line, so a renamed
+  template or moved file cannot silently zero build reports on a
+  future pulse. Verified stranger builds: 0; post stays Tue
+  2026-12-22 08:00-11:00 ET.

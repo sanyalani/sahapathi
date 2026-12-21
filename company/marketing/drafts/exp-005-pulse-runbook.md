@@ -23,6 +23,8 @@ post's claims must be true at post time, not draft time:
 - [ ] `python3 tools/lint_package.py examples/parineeta-chapter-1`
       PASS and `examples/idgah-opening` PASS
 - [ ] `python3 tools/scan_public.py` PASS; working tree clean
+- [ ] `python3 tools/check_links.py` PASS (landing local links resolve;
+      build-report/gloss-error template links name existing templates)
 - [ ] README first screen still leads with the one install path
       (`npx skills add sanyalani/sahapathi`)
 - [ ] Draft title/first comment unchanged in substance; any edit

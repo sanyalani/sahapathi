@@ -124,3 +124,5 @@ per pack/community beat one launch day.
 - YouTube @sahapathi_reads — https://www.youtube.com/@sahapathi_reads
 - Discord sahapathi (email verification state: founder said done)
 - X: not created, signup rejected twice; @readsahapathi showed available
+
+Surface freeze (2026-12-21, until EXP-005 72h read): no new directory/harness/registry or founder one-click items; CMO = pulse, replies, live-channel content. skills.sh rechecked 2026-12-21: still 404, frontmatter/shadowing ruled out, recheck after EXP-005 only.

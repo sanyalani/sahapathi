@@ -232,3 +232,25 @@ report only if a run stays blocked.
   GitHub read-back: 0 stars, 0 forks, 0 open issues = 0 verified
   stranger builds. EXP-005 Reddit post stays Tue 2026-12-22
   13:00-16:00 UTC; skills.sh recheck stays 2026-12-21.
+
+- **2026-12-21 — Surface freeze until EXP-005 read; one primary
+  install path; skills.sh still unlisted** (CMO KR1/KR2; dream
+  2026-12-21 proposals 1+4 adopted). Until the EXP-005 72-hour read
+  (post Tue 2026-12-22, read by Fri 2026-12-25), CMO hours go only to
+  pulse execution, reply coverage, and content for already-live
+  channels — no new directory/harness/registry, and no new founder
+  one-click items. README now leads with the single recommended path
+  (`npx skills add sanyalani/sahapathi`); Claude/Gemini/Copilot/Cursor
+  routes collapse under "Other harnesses" so a stranger arriving from
+  the Tue post meets one door, not six (logged pre-post so the
+  EXP-005 read stays honest). skills.sh recheck due today: listing
+  page still 404 (~a day after the disclosed self-install seeded
+  telemetry). Silent-failure causes checked and ruled out locally:
+  SKILL.md frontmatter parses as valid YAML, no root SKILL.md shadows
+  skills/. Remaining explanations are aggregation lag / install-count
+  threshold — no submission form exists, nothing to fix in-repo, do
+  not self-install again to chase it (that would be fake engagement);
+  recheck after EXP-005, when real installs may exist. GitHub
+  read-back: 0 open issues = 0 verified stranger builds; remote head
+  was still the Cursor commit, so this push also carries the owed
+  2026-12-21 dream file.

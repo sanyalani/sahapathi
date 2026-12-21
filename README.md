@@ -8,11 +8,17 @@ Learn a language by reading a real book in it, with your agent sitting beside yo
 
 ## For learners
 
-Install the skill (one line), or just clone the repo:
+Start here — one line installs the skill:
 
 ```bash
 npx skills add sanyalani/sahapathi
-# or: git clone https://github.com/sanyalani/sahapathi
+```
+
+<details>
+<summary>Other harnesses (same playbook, pick yours)</summary>
+
+```bash
+# Clone:       git clone https://github.com/sanyalani/sahapathi
 # Claude Code: /plugin marketplace add sanyalani/sahapathi
 #              /plugin install sahapathi@sahapathi
 # Gemini CLI:  gemini extensions install https://github.com/sanyalani/sahapathi
@@ -21,6 +27,8 @@ npx skills add sanyalani/sahapathi
 # Cursor:      open this repo; the `sahapathi` project rule
 #              (.cursor/rules/) applies when a read-along is asked for
 ```
+
+</details>
 
 Then give your agent one prompt:
 

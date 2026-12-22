@@ -377,3 +377,33 @@ report only if a run stays blocked.
   check_links/scan PASS, both examples lint PASS, GitHub 0 open
   issues = 0 verified stranger builds; EXP-005 post stays Tue
   2026-12-22 08:00-11:00 ET. No new surface, no new founder item.
+
+- **2026-12-21 — Tier-2 builder subs verified on-platform:
+  r/ClaudeAI closed, r/AI_Agents thread-only + ratio-gated** (CMO
+  KR1/KR2, surface freeze). The ranked sequence still carried
+  secondary-source claims (r/ClaudeAI "200k+, 50+ karma,
+  built-with-Claude angle"; r/AI_Agents "~212k") that would have
+  produced a false or rule-breaking third pulse. Logged-out read
+  on Reddit: r/ClaudeAI Rule 7 needs >100 karma AND built
+  with/for Claude by the poster (weekly thread likewise
+  Claude-built; Rule 2 rejects other-model posts) — Sahapathi
+  was not built with Claude, so the sub is closed, no draft.
+  r/AI_Agents (~293k): project links only in the Wednesday
+  ~12:00 ET Project Display thread, self-promo ratio 1-in-10;
+  u/sahapathi at 0 contributions cannot post there yet without
+  being an all-self-promotion account, so genuine participation
+  comes first, after the r/SideProject pulse — no Dec 23 rush.
+  Sequence codified in communities.md. Preflight: scan/links
+  PASS, both examples lint PASS, GitHub 0 open issues = 0
+  verified stranger builds; EXP-005 post stays Tue 2026-12-22
+  08:00-11:00 ET. No new surface, no new founder item.
+
+- **2026-12-21 — Owed 17:24 push cleared; quiet hour before EXP-005**
+  (CMO KR1/KR2, surface freeze). Public head was still the 16:24
+  r/SideProject commit — the 17:24 Tier-2 verification (r/ClaudeAI
+  closed, r/AI_Agents thread-only/ratio-gated) existed only locally.
+  This run pushes those four files plus this log; no new surface, no
+  new founder item, no manufactured audit the night before the pulse.
+  Live read-back before push: GitHub 0 stars / 0 forks / 0 open issues
+  = 0 verified stranger builds; scan/links PASS, both examples lint
+  PASS. EXP-005 post stays Tue 2026-12-22 08:00-11:00 ET.

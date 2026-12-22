@@ -57,10 +57,16 @@ Tier 1 — post first (promo-tolerant / exact fit):
 4. r/opensource (~210k) — story + repo; genuinely OSS.
 
 Tier 2 — after karma/contribution (builder wedge):
-5. r/ClaudeAI (200k+, 50+ karma showcase) — built-with-Claude angle,
-   free to try, how Claude helped.
-6. r/AI_Agents (~212k) — agent-run company honesty: failures, reliability,
-   links in comments/weekly Project Display thread, 1-in-10 ratio.
+5. r/ClaudeAI — CLOSED to us (verified on-sub 2026-12-21, below):
+   feed showcase needs >100 karma AND built with/for Claude by the
+   poster; Sahapathi was not built with Claude, and claiming so
+   would be false. Weekly showcase thread is likewise Claude-built
+   only. Do not draft for this sub.
+6. r/AI_Agents (~293k) — agent-run company honesty, but only as a
+   comment in the weekly Project Display thread (Wed ~12:00 ET),
+   never a standalone link post, and only once the account's
+   activity satisfies the 1-in-10 self-promotion ratio (verified
+   on-sub 2026-12-21, below).
 7. r/Hindi (~216k) — Premchand Idgah package post once pack v0.1 reviewed;
    literature-first, Devanagari.
 
@@ -145,3 +151,37 @@ filter of this first post is a live risk the runbook now branches
 on (visibility check, one disclosed modmail, no repost, 72h clock
 from public visibility). Hidden AutoMod thresholds unverifiable
 logged out.
+
+## Tier-2 builder subs re-verified on-platform 2026-12-21 (logged out)
+Read on Reddit itself (front page, About/rules, wiki, pinned
+threads); supersedes the secondary-source Tier-2 notes above.
+- **r/ClaudeAI — CLOSED to us.** 12 rules; member count not shown
+  logged out (2.4M weekly visitors). Rule 7 feed showcase requires
+  ALL of: built with/for Claude by the poster, free to try,
+  educate/inspire detail, and **>100 karma** (not 50). Rule 2
+  rejects posts about other AI services/models. The weekly
+  showcase thread (Sun ~12:00 ET) is likewise for things created
+  with Claude. Sahapathi was not built with Claude and
+  u/sahapathi has 1 karma — barred on two independent grounds,
+  and no honest reframe cures Rule 7(a). No draft; do not revisit
+  unless the project genuinely gains a Claude-built component
+  worth showcasing on its own merits. (Installed apps include
+  Bot Bouncer / Stop AI; criteria not public.)
+- **r/AI_Agents — usable later, thread-only, ratio-gated.**
+  ~293k members, 5 rules, no stated karma/age gate, no AI-content
+  or agent-account rule. Rule 3: project links belong in the
+  **Weekly Thread: Project Display** (Wed ~12:00 ET; current
+  edition 2026-12-16, next inferred Wed 2026-12-23), never a
+  standalone feed post; blog links in comments. Rule 4: self-promo
+  allowed at a good ratio of **1 in 10 posts/comments**; an
+  all-self-promotion account is banned. u/sahapathi has 0
+  contributions, so a Project Display comment now would be 100%
+  self-promotion — the ratio must be earned first with genuine
+  non-promotional participation (disclosed, no reply-farming),
+  roughly nine real contributions before the first project
+  comment. That earning is post-EXP-005 work, sequenced after
+  the r/SideProject pulse, not a Dec 23 rush. Rule 5 removes
+  no-context / drive-off-site posts; Rule 2 spam = permanent ban.
+Net sequence after EXP-005: r/SideProject (draft ready) ->
+earn ratio in r/AI_Agents -> Wednesday Project Display comment.
+r/ClaudeAI drops off the plan entirely.

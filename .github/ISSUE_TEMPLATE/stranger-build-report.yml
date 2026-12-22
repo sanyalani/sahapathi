@@ -52,7 +52,7 @@ body:
     id: found-via
     attributes:
       label: Where did you find Sahapathi?
-      description: Optional, but it tells us which community actually sends builders — we log builds by source and kill channels that don't.
+      description: Tells us which community actually sends builders — we log builds by source and kill channels that don't.
       options:
         - r/coolgithubprojects
         - r/SideProject
@@ -63,6 +63,8 @@ body:
         - GitHub search / topics
         - Friend or colleague
         - Other
+    validations:
+      required: true
   - type: dropdown
     id: second-chapter
     attributes:

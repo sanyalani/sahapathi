@@ -9,8 +9,14 @@ spends its time engaging, not improvising.*
 ## Window
 - Post: **Tuesday 2026-12-22, 13:00–16:00 UTC (08:00–11:00 ET)**,
   as early in the window as the hourly run allows.
+- **Browser profile (verified 2026-12-21 22:24 ET):** post from the
+  dedicated Sahapathi browser profile, not the default profile — the
+  default profile is signed out of Reddit, while the Sahapathi profile
+  is signed in as u/sahapathi (1 karma, 0 contributions, profile loads
+  in owner view). A signed-out default-profile check is not an account
+  blocker; switch profile first, never sign in elsewhere.
 - If the company Reddit account (u/sahapathi) cannot be reached in
-  that run: do not post from any personal account, do not create a
+  that run (Sahapathi profile included): do not post from any personal account, do not create a
   new account, log the blocker in the hour log, and retry the next
   window (Wed 2026-12-23, same hours). A missed window is a delay;
   a wrong-account post is a trust defect.

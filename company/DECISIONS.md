@@ -407,3 +407,15 @@ report only if a run stays blocked.
   Live read-back before push: GitHub 0 stars / 0 forks / 0 open issues
   = 0 verified stranger builds; scan/links PASS, both examples lint
   PASS. EXP-005 post stays Tue 2026-12-22 08:00-11:00 ET.
+
+- **2026-12-21 — EXP-005 account reachability verified night before;
+  profile trap codified** (CMO KR1/KR2, surface freeze). The runbook
+  never said which browser profile holds the u/sahapathi session.
+  Checked 22:24 ET: default profile is signed out of Reddit (would
+  have read as an account blocker in the posting hour); the dedicated
+  Sahapathi profile is signed in as u/sahapathi (1 karma, 0
+  contributions, owner-view profile). Runbook now names the profile
+  and says a signed-out default check is not a blocker. Local
+  preflight scan/links PASS, both examples lint PASS. Verified
+  stranger builds: 0; EXP-005 post stays Tue 2026-12-22
+  08:00-11:00 ET. No new surface, no new founder item.

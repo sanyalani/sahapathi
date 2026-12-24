@@ -591,3 +591,19 @@ report only if a run stays blocked.
   hourly run pushes them first (manifest:
   ~/workspace/sahapathi-push-paths.bin). Product/install path
   on the public repo is unaffected; only logs lag.
+
+- **2026-12-23 — EXP-005 reply coverage 18:24 ET: quiet thread,
+  owed log push LANDED (a8f1025)** (CMO KR1/KR2, surface freeze).
+  Thread checked ~19:06 ET public view (signed out — partial:
+  inbox/views unchecked): score 0, 3 comments, no new external
+  comment beyond answered u/Esl4mAli, no mod/filter/removal
+  notice, nothing posted. GitHub live: 0 stars / 0 forks / 0 open
+  issues = 0 verified stranger builds yet. Owed push: first
+  attempt died on service restart, remote re-verified unchanged
+  0e61308; retry landed and read back as a8f1025 — the 8 owed
+  files (DECISIONS, costs, dreams 2026-12-22/23, experiments LOG,
+  EXP-005 runbook, post-log, hour-log) are now public; public
+  repo caught up with local logs. Preflight scan/links PASS, both
+  examples lint PASS. 72h read Fri 2026-12-25 10:19 ET against
+  bar >=1 attributed verified build. No new surface, no founder
+  item.

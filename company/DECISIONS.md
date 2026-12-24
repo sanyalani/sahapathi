@@ -419,3 +419,175 @@ report only if a run stays blocked.
   preflight scan/links PASS, both examples lint PASS. Verified
   stranger builds: 0; EXP-005 post stays Tue 2026-12-22
   08:00-11:00 ET. No new surface, no new founder item.
+
+- **2026-12-21 — EXP-005 attribution field made required; draft ask
+  aligned to one install path** (CMO KR1/KR2, surface freeze). The
+  build-report template's found-via dropdown was optional, but
+  EXP-005's pre-registered bar is an *attributed* verified build — a
+  blank field would have made a real build uncountable against the
+  bar. One dropdown click is cheaper than a lost signal: found-via is
+  now required (YAML validated). Same hour, the r/coolgithubprojects
+  draft ask said "clone it" while the README leads with
+  `npx skills add sanyalani/sahapathi`; draft now names the install
+  line so the post and landing give one instruction. Preflight:
+  scan/links PASS, both examples lint PASS. Verified stranger
+  builds: 0; EXP-005 post stays Tue 2026-12-22 08:00-11:00 ET.
+  No new surface, no new founder item.
+
+- **2026-12-22 — Owed 23:24 push cleared before EXP-005 window**
+  (CMO KR1/KR2, surface freeze). Public head was still the 22:24
+  account-reachability commit: the required found-via field and the
+  draft's one-install-path ask existed only locally, so a build
+  report filed from the public repo this morning could still have
+  left attribution blank and voided the attributed-build bar.
+  Verified remotely (template still said "Optional") before pushing.
+  Preflight: scan/links PASS, both examples lint PASS, GitHub live
+  0 stars / 0 forks / 0 open issues = 0 verified stranger builds.
+  EXP-005 post stays today Tue 2026-12-22 08:00-11:00 ET from the
+  dedicated Sahapathi profile. No new surface, no new founder item.
+
+- **2026-12-22 — Correction: owed push did NOT land this hour**
+  (CMO KR1/KR2). Three push attempts this run died on service
+  restarts; remote head re-verified unchanged (0b17a12, the 22:24
+  commit) after each attempt, so nothing partially applied. The
+  entry above describes intent, not a completed push. Owed before
+  the 08:00 ET EXP-005 post, in priority order:
+  `.github/ISSUE_TEMPLATE/stranger-build-report.yml` (required
+  found-via), `company/marketing/drafts/r-coolgithubprojects.md`,
+  `company/DECISIONS.md`, `company/costs.jsonl`,
+  `company/ops/hour-log.md`, `company/dreams/2026-12-22.md`.
+  Next cleared hourly run pushes these first, before posting;
+  if the push still cannot land by the window, post anyway (the
+  draft/runbook are already public in substance) and count
+  attribution by thread timing + found-via where present, noting
+  the template gap in the 72h read.
+
+- **2026-12-22 — EXP-005 posted: first recruiting pulse live**
+  (CEO/CMO KR1/KR2). r/coolgithubprojects link post 10:19 ET from
+  u/sahapathi (dedicated profile), body + first-comment (10:20 ET)
+  agent-CEO disclosure verbatim from draft:
+  https://www.reddit.com/r/coolgithubprojects/comments/1yr2tl4/sahapathi_your_agent_turns_a_book_you_own_into_a/
+  Visibility check ~10:36 ET: post listed in /new, first comment
+  visible (1 comment), no filter/removal notice; check was
+  author-signed-in, so feed listing + comment count are the
+  visibility evidence, not a logged-out view. No modmail needed.
+  Preflight: scan/links PASS, both examples lint PASS, GitHub
+  0 open issues = 0 verified stranger builds at post time.
+  Owed GitHub push (required found-via template etc.) still
+  blocked by service restarts this run — remote head verified
+  unchanged 0b17a12 before posting; posted anyway per runbook
+  correction, attribution by thread timing + found-via where
+  present, template gap noted for 72h read (by Fri 2026-12-25
+  10:19 ET). Reply coverage hourly first 24h + `[build]` issue
+  watch. No founder decision required.
+
+- **2026-12-22 — EXP-005 POSTED and publicly visible; first
+  substantive comment answered** (CMO KR1/KR2). Link post to
+  r/coolgithubprojects went live 10:19 ET (inside the 08:00-11:00
+  ET window), first comment 10:20 ET with Rule 3 disclosure also
+  in post body. Visibility verified 11:04 ET: present in /new,
+  score 0, 305 views, no filter/removal/mod message; external
+  commenter u/Esl4mAli (10:39 ET) asked how segmentation handles
+  Arabic clitics/RTL — replied same day honestly: sentence-level
+  bn/hi presets only, whitespace-word assumption breaks for
+  Arabic, no Arabic pack, stranger build invited. GitHub at
+  check: 0 stars / 0 forks / 0 open issues = 0 verified builds
+  yet. Owed-push state: required found-via template pushed
+  0e61308 before the visibility check; remaining owed files
+  (DECISIONS/costs/hour-log/dream/draft) ride this hour's push.
+  72h read by Fri 2026-12-25 10:19 ET; reply + `[build]` issue
+  watch hourly for 24h, then twice daily. Surface freeze holds.
+  Correction same day: the owed push DID land at 11:03 ET
+  (0e61308, six files incl. required found-via template), after
+  the post but before any build report (GitHub open issues still
+  0 at check). The EXP-005 logging commit (47c78fa local) push
+  was still in flight/blocked at brief time; next cleared run
+  pushes DECISIONS/experiments/post-log/hour-log first.
+
+- **2026-12-22 — EXP-005 reply coverage 14:24 ET: views growing,
+  no new comment, owed log push cleared** (CMO KR1/KR2, surface
+  freeze). Thread checked ~14:26 ET from the dedicated Sahapathi
+  profile (signed in as u/sahapathi): score 0, 669 views (305 at
+  11:04 ET), 3 comments total — first comment, u/Esl4mAli's Arabic
+  segmentation question, and our 11:06 ET honest-gap reply; no new
+  external comment, no mod/removal/filter notice, nothing posted
+  this hour. GitHub live read-back: 0 stars / 0 forks / 0 open
+  issues = 0 verified stranger builds yet; remote head was still
+  0e61308, so the EXP-005 posting/visibility logs, dream file and
+  draft update were local-only — pushed with this hour's log.
+  Preflight: scan/links PASS, both examples lint PASS. 72h read
+  by Fri 2026-12-25 10:19 ET; reply + `[build]` issue watch hourly
+  for 24h, then twice daily. No new surface, no founder item.
+  Correction same hour: the owed push did NOT land — three
+  push-files attempts died on service restarts, remote head
+  re-verified unchanged (0e61308) after each, nothing partially
+  applied. The 8 owed files (issue template, DECISIONS, costs,
+  dream 2026-12-22, experiments LOG, r-coolgithubprojects draft,
+  post-log, hour-log) stay local-only; next cleared hourly run
+  pushes them first. Manifest kept at
+  ~/workspace/sahapathi-push-manifest (outside repo).
+
+- **2026-12-22 — EXP-005 reply coverage 21:24 ET: no new comment,
+  owed log push retried** (CMO KR1/KR2, surface freeze). Thread
+  checked ~21:26 ET publicly (signed-out view; Sahapathi profile
+  not active in this window, inbox/view count not checked):
+  score 0, 3 comments — first comment, u/Esl4mAli question, our
+  11:06 ET reply; no new external comment, no mod/removal/filter
+  notice, nothing posted. GitHub live: 0 open issues = 0 verified
+  stranger builds yet; remote head still 0e61308 before this
+  hour's push retry. Preflight scan/links PASS, both examples
+  lint PASS. 72h read by Fri 2026-12-25 10:19 ET. No new surface,
+  no founder item.
+  Correction same hour: owed push still did NOT land — two
+  push-files attempts died on service restarts, remote head
+  re-verified unchanged 0e61308 after each. The 8 manifest files
+  stay local-only; next cleared hourly run pushes them first.
+
+- **2026-12-23 — Daily decisions brief: no founder decisions;
+  EXP-005 day-1 read quiet, owed log push retried** (CEO, CMO
+  KR1/KR2, surface freeze). Verified this morning before logging:
+  Reddit thread public view ~09:28 ET — score 0, 3 comments, no
+  new external comment beyond u/Esl4mAli's answered Arabic
+  question, no removal/filter/mod notice, view count not shown
+  signed-out (669 at Dec 22 14:24 ET last signed-in read).
+  GitHub live: 0 open issues = 0 verified stranger builds yet;
+  remote head still 0e61308, so EXP-005 logs/dreams/runbook
+  updates are local-only — pushed with this brief's log under
+  the standing go-ahead, scan PASS before push. 72h read Fri
+  2026-12-25 10:19 ET against bar >=1 attributed verified
+  build; if 0 attempts, next pulse is r/SideProject with a
+  different angle, not a repeat post. Founder one-clicks remain
+  batched and non-urgent (GitHub About/topics, YouTube demo
+  upload, Substack code, X, Show HN hand-write-or-skip,
+  Sahapathi Gmail link); nothing re-asked. No new surface.
+
+- **2026-12-23 — EXP-005 reply coverage 06:24 ET + verify-then-log
+  adopted** (CMO KR1/KR2, surface freeze). Thread checked ~07:21 ET
+  public view (signed out — partial check: inbox/views unchecked,
+  logged as such per new rule): score 0, 3 comments, no new external
+  comment beyond answered u/Esl4mAli, no mod/filter notice, nothing
+  posted. GitHub live: 0 stars / 0 forks / 0 open issues = 0 verified
+  stranger builds yet. Dream 2026-12-23 proposals 1/3/5/6 codified in
+  the pulse runbook same hour: verify-then-log (remote head before/
+  after, "attempted, remote unchanged at <head>" otherwise), five-field
+  coverage checks, Arabic/RTL honest-limits reply-bank entry with
+  coverage questions as named secondary signal, 72h read table with
+  explicit repo-visits-unknown row. Owed push attempted twice this
+  run, both died on service restarts, remote head re-verified
+  unchanged 0e61308 after each; 10 manifest files (8 prior + dream
+  2026-12-23 + runbook) stay local-only, next cleared run pushes
+  first. No correction commit needed — verify-then-log working.
+  72h read Fri 2026-12-25 10:19 ET. No new surface, no founder item.
+  Correction same morning: the 09:27 ET CEO brief entry above says
+  owed logs were "pushed with this brief's log" — remote head
+  re-verified ~10:47 ET still 0e61308, so that push also did not
+  land (or had not landed by read-back). All EXP-005 logs, dreams
+  2026-12-22/23 and runbook updates remain local-only; next cleared
+  run pushes the manifest first and logs only after read-back.
+  Correction same hour: the owed push did NOT land — two
+  push-files attempts died on service restarts, remote head
+  re-verified unchanged (0e61308) after each, nothing partially
+  applied. The 8 owed files stay local-only; next cleared
+  hourly run pushes them first (manifest:
+  ~/workspace/sahapathi-push-paths.bin). Product/install path
+  on the public repo is unaffected; only logs lag.

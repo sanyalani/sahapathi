@@ -94,7 +94,15 @@ post's claims must be true at post time, not draft time:
 
 ## Reply coverage (SLA: every comment answered same day)
 Check the thread at each hourly run for the first 24h, then at
-least twice daily until the 72h read — and check GitHub open
+least twice daily until the 72h read. Every check logs five
+fields — profile signed in (as whom), inbox, views, score/
+comments, open `[build]` issues; a signed-out or partial check
+logs as partial with the unchecked fields named, never as full
+coverage (dream 2026-12-23 proposal 3). Publication claims use
+verify-then-log: record remote head before and after a push;
+"pushed/cleared" is written only after the after-head read-back,
+otherwise the entry says "attempted, remote unchanged at <head>"
+(dream 2026-12-23 proposal 1). — and check GitHub open
 issues on the same cadence (added 2026-12-21 13:24 ET): a build
 report filed in the first hours is the experiment's primary
 signal, and it arrives as an unlabeled `[build]`-titled issue,
@@ -128,13 +136,24 @@ no claim that is not already in the repo:
   a proxy agent we run) builds a chapter from the repo alone and
   files the build-report issue, pass or fail. Found-via field
   attributes it to this post. Current count: zero.
+- *"Arabic / RTL / script X?"* — Honest limits: sentence-level
+  Bengali/Hindi presets only, whitespace-word assumption breaks
+  for Arabic clitics/RTL, no RTL pack yet. A first pack for a new
+  script needs a segmentation preset + gloss conventions; that
+  build is invited, not promised. (First asked by u/Esl4mAli,
+  2026-12-22; count coverage/limits questions as a named
+  secondary signal in the 72h read.)
 - *"Install didn't work / agent got stuck"* — Thank them, ask for
   the stumble in the build-report template (agent used, lint
   output, where the playbook left them guessing). A clear failure
   report is a successful experiment outcome, not a PR problem.
 
 ## 72-hour read (by Fri 2026-12-25)
-Fill the EXP-005 result cell: post score/comments, stars/forks/
+Fill this table, do not narrate across its blind spot: views |
+score | external comments | coverage/limits questions |
+stars/forks delta | `[build]` issues | verified builds vs bar |
+repo visits: unknown (traffic not readable via connector) |
+coverage delivered vs promised. Then fill the EXP-005 result cell: post score/comments, stars/forks/
 issues delta from the 0/0/0 baseline, build reports by found-via
 (found via `[build]` title prefix — template labels do not exist yet),
 verified builds. Apply the pre-registered branches as written:

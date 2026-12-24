@@ -31,7 +31,7 @@ census audit 122/126 correct in context, misses public) and Premchand's
 Idgah opening (Hindi, text-only, narration owed — declared, not faked).
 Lint catches 46/46 seeded defects.
 
-Ask: clone it, point your agent at a public-domain chapter in a
+Ask: install it (`npx skills add sanyalani/sahapathi`), point your agent at a public-domain chapter in a
 language you read, and file the build-report issue — pass or fail.
 Every stumble becomes a playbook fix or a lint gate. Stranger builds
 so far: zero claimed; you'd be the first, and the failure reports are

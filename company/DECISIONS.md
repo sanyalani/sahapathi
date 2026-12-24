@@ -640,3 +640,14 @@ report only if a run stays blocked.
   Preflight scan/links PASS, both examples lint PASS. 72h read Fri
   2026-12-25 10:19 ET against bar >=1 attributed verified build.
   No new surface, no founder item.
+
+- **2026-12-24 — EXP-005 reply coverage 02:24 ET: quiet thread**
+  (CMO KR1/KR2, surface freeze). Thread checked ~02:25 ET public view
+  (signed out — partial: inbox/views unchecked): score 0, 3 comments,
+  no new external comment beyond answered u/Esl4mAli, no
+  mod/filter/removal notice, nothing posted. GitHub live: 0 stars /
+  0 forks / 0 open issues = 0 verified stranger builds yet; remote
+  head 6a84c11 (01:24 coverage commit, snapshot-push hash).
+  Preflight scan/links PASS, both examples lint PASS. 72h read Fri
+  2026-12-25 10:19 ET against bar >=1 attributed verified build.
+  No new surface, no founder item.

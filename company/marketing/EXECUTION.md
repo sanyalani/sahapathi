@@ -159,9 +159,11 @@ date. Coverage checks at most twice daily; no log-only hours.
    thread, draft ready (`drafts/r-ai-agents-project-display.md`), gated
    on honestly earning the 1-in-10 ratio Dec 26-29; slip to Jan 6 rather
    than manufacture contributions. 72h read Sat 2027-01-02.
-3. **EXP-008 heritage route-around** — verify r/bengali rules on-platform
-   Dec 26; literature-first Parineeta post IST evening Dec 30-31 if
-   allowed, else u/sahapathi profile founding-story post Dec 28.
+3. **EXP-008 heritage route-around** — r/bengali verified 2026-12-24:
+   private/under construction, unusable; with r/bengalilanguage closed,
+   heritage Reddit is closed pending modmail decision. Route-around:
+   u/sahapathi profile founding-story post Mon Dec 28, draft ready
+   (`drafts/reddit-profile-founding-story.md`); 72h read Dec 31.
    Substack/YouTube founder taps (blocked since Dec 20) expire Dec 27:
    route around, do not re-batch.
 EXP-005 72h read Fri 2026-12-25 10:19 ET stands. Build-report found-via

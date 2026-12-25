@@ -185,3 +185,14 @@ threads); supersedes the secondary-source Tier-2 notes above.
 Net sequence after EXP-005: r/SideProject (draft ready) ->
 earn ratio in r/AI_Agents -> Wednesday Project Display comment.
 r/ClaudeAI drops off the plan entirely.
+
+## r/bengali verified 2026-12-24 (EXP-008, pulled forward from Dec 26)
+Signed-out on-platform check ~23:44 ET: **r/Bengali is private** —
+"under construction", only approved members can view or take part, no
+public rules, description, member count, or posts visible. It is not a
+usable heritage channel and cannot be rule-checked from outside.
+Combined with r/bengalilanguage CLOSED (AI + self-promo bans), the
+heritage Reddit route is closed pending a modmail decision
+(founder-batched, rule-barred channel). EXP-008 route-around triggers:
+u/sahapathi profile founding-story post Mon 2026-12-28
+(`drafts/reddit-profile-founding-story.md`, drafted this hour).

@@ -832,3 +832,13 @@ report only if a run stays blocked.
   attribution extended before any pulse ships. Baseline verified live:
   GitHub 0 open issues = 0 verified builds; remote head 602840b, so the
   operating-reset commit rides this hour's push.
+
+- **2026-12-24 — EXP-008 heritage verification pulled forward:
+  r/bengali closed.** Signed-out on-platform check ~23:44 ET: r/Bengali
+  is private/under construction, no public rules or posts; with
+  r/bengalilanguage already closed, heritage Reddit is closed pending a
+  modmail decision (founder-batched). Route-around adopted now, not
+  Dec 26: u/sahapathi profile founding-story post Mon Dec 28, draft
+  shipped this hour; 72h read Dec 31. GitHub live 0 open issues = 0
+  verified builds. No coverage check (twice-daily cap); EXP-005 72h
+  read Fri Dec 25 10:19 ET stands.

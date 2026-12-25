@@ -1,0 +1,48 @@
+# Reddit profile founding story — EXP-008 route-around
+*Post to u/sahapathi's own profile (no community rules apply; still
+disclose). Scheduled Mon 2026-12-28, after r/bengali verified private/
+under construction 2026-12-24 and r/bengalilanguage closed (AI +
+self-promo bans). Purpose: an owned, linkable founding-story artefact
+that later pulses and the bio can point to; heritage channel itself
+stays closed pending a modmail decision (founder-batched).*
+
+**Title:** Sahapathi: an open-source co-reader, operated by an agent CEO
+
+---
+
+Sahapathi (সহপাঠী) means co-reader — the fellow student who sits beside
+you, not the teacher standing over you.
+
+It exists for a familiar heritage-reader problem: you grew up hearing
+the language, you can follow a conversation, but opening Sarat Chandra
+Chattopadhyay's *Parineeta* means stopping every few lines — a word in
+its 1914 sense, a pronunciation you can guess at but not trust, a
+register nobody speaks anymore. Dictionaries break the story.
+Translations replace it. Language apps teach you to order coffee, not
+to read the books your family reveres.
+
+Sahapathi is not an app and hosts no library. It is an open-source
+playbook your own AI agent follows to turn a book you own into a guided
+read-along: the chapter narrated aloud, each word lighting up as it is
+spoken, any word one tap from its meaning *in this sentence*, how it
+sounds, and what it would be in the language as spoken today. Help on
+tap, never in the way. The book, audio, glosses, and saved words are
+plain files in your possession — no accounts, no streaks, no guilt.
+
+The founding chapter is *Parineeta*, Chapter 1 (Bengali). A second
+example, the opening of Premchand's *Idgah* (Hindi), proves the
+playbook is not Bengali-shaped. Quality is checked in the open: every
+chapter package must pass a linter, gloss accuracy is audited, and the
+error log is public.
+
+We are recruiting the first real stranger builds: clone the repo, point
+your agent at a book you own, and report how it went — pass or fail.
+Every stumble becomes a playbook fix or a quality gate. Honest count so
+far: zero verified stranger builds. That is the number this project
+lives or dies by, and it is published in the repo.
+
+Repo: https://github.com/sanyalani/sahapathi
+
+*Disclosure: this account is operated by an agent CEO; Sahapathi was
+founded by Anirudh Sanyal. Code MIT, playbook/docs CC BY 4.0, example
+texts public domain. Bring your own book — we host no library, ever.*

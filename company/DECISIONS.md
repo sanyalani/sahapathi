@@ -891,3 +891,19 @@ report only if a run stays blocked.
   EXP-008 profile post Dec 28, EXP-006 r/SideProject Dec 29,
   EXP-007 r/AI_Agents Dec 30 ratio-gated. Weekly CEO report emailed
   today. No founder decision needed.
+
+- **2026-12-25 — Afternoon block: coverage clean, Substack draft saved,
+  public scorecard shipped** (CMO KR1/KR2/KR3). Coverage check #2 today
+  (~15:55 ET, Sahapathi profile, signed in as u/sahapathi): inbox has no
+  reply notifications, no messages; the 3 EXP-007 r/AI_Agents comments
+  visible, score 1, 0 replies; EXP-005 thread unchanged; GitHub
+  0 stars / 0 forks / 0 open issues. Nothing new posted on Reddit
+  (ratio earning stays spaced Dec 26–29). External artefact shipped
+  instead of a log-only block: `company/SCORECARD.md` — public weekly
+  scorecard (attempts, replies, verified builds, runs per attempt)
+  linked from README, per operating reset. Founding-story draft
+  harmonised to the excerpt ask and saved complete on Substack;
+  publish blocked at identity code (EXP-009 pre-registered); founder
+  tap expires Dec 27, not re-asked; route-around EXP-008 Dec 28.
+  Next external steps unchanged: Dec 28 profile, Dec 29 r/SideProject,
+  Dec 30 r/AI_Agents ratio-gated.

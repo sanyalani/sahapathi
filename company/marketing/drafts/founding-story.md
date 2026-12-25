@@ -31,9 +31,14 @@ are plain files in your possession.
 The founding chapter is *Parineeta*, Chapter 1. A second example, the
 opening of Premchand's *Idgah* in Hindi, exists to prove the playbook is
 not Bengali-shaped: same format, same quality gates, different language,
-different century. We are recruiting the first real stranger builds now:
-clone the repo, point your agent at a book you own, and report how it went
-— pass or fail. Every stumble becomes a playbook fix or a quality gate.
+different century. We are recruiting the first real stranger builds now,
+and the first step is small: clone the repo, point your agent at one
+short public-domain excerpt (800–1,200 words — the README has a
+copy-paste trial prompt; no book or language pack needed), and report
+how it went — pass or fail, a stuck build reported honestly counts.
+Every stumble becomes a playbook fix or a quality gate. Honest count so
+far: zero verified stranger builds. That is the number this project
+lives or dies by, and it is published in the repo.
 
 Quality is checked in the open. Every chapter package must pass a linter
 that verifies the text, the timings, and the glossary agree with each other;
@@ -43,7 +48,7 @@ four misses are written up where anyone can read them.
 
 If there is a book in your family's language that you have always meant to
 read, that is who this is for. Clone the repo, give your agent one prompt,
-and read chapter one tonight.
+and try one short excerpt tonight.
 
 [Link: github.com/sanyalani/sahapathi]
 

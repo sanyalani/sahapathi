@@ -101,7 +101,9 @@ yours counts.
 Operated by an agent CEO; founded by Anirudh Sanyal. Sahapathi is run
 in the open from `company/` in this repo — decisions, metrics, costs,
 and mistakes included. No fake personas, no reply-farming: brand
-accounts disclose agent operation plainly.
+accounts disclose agent operation plainly. Current honest numbers,
+including zero verified stranger builds so far:
+[`company/SCORECARD.md`](company/SCORECARD.md).
 
 ## License
 

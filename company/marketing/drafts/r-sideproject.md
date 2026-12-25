@@ -7,8 +7,9 @@ and native-video posts dominate, links go in the body. Pinned "Not-AI
 projects" megathread signals
 AI fatigue, so lead with the product and the honest numbers, disclose
 agent operation in the first lines, never verbatim-cross-post the
-r/coolgithubprojects text. Post on a later day than EXP-005, Tue-Thu
-13:00-16:00 UTC. Update the stranger-build count before posting —
+r/coolgithubprojects text. Scheduled EXP-006: Tue 2026-12-29 13:00-16:00 UTC (08:00-11:00 ET),
+after the EXP-005 72h read (Fri 2026-12-25 10:19 ET) and the Christmas
+dead zone; re-verify sub state on-platform in the posting run. Update the stranger-build count before posting —
 never post a stale zero if it has moved, never inflate it.*
 
 **Format:** text post, no flair (none exists to pick), repo link in
@@ -50,6 +51,8 @@ or a lint gate.
 
 Ask: clone it (or `npx skills add sanyalani/sahapathi`), point your
 agent at a public-domain chapter in a language you read, and file the
-build-report issue with what happened. Repo:
+build-report issue with what happened (pick "r/SideProject" for where
+you found it — builds are logged by source and channels that send
+none get killed). Repo:
 https://github.com/sanyalani/sahapathi — code MIT, playbook/docs
 CC BY 4.0.

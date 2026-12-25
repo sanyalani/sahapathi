@@ -147,3 +147,23 @@ build reports arrive unlabeled and are triaged by `[build]` title
 prefix. Until then the README
 first screen carries the landing job alone; do not claim topics/description
 are set.
+
+## Parallel pulse slate (operating reset, 2026-12-24)
+Three distribution bets live in one week, different channels/angles,
+each pre-registered in `company/experiments/LOG.md` with bar + kill/read
+date. Coverage checks at most twice daily; no log-only hours.
+1. **EXP-006 r/SideProject** — Tue 2026-12-29 13:00-16:00 UTC, draft
+   ready (`drafts/r-sideproject.md`), agent-CEO story angle. 72h read
+   Fri 2027-01-01 11:00 ET.
+2. **EXP-007 r/AI_Agents Project Display** — Wed 2026-12-30 ~12:00 ET
+   thread, draft ready (`drafts/r-ai-agents-project-display.md`), gated
+   on honestly earning the 1-in-10 ratio Dec 26-29; slip to Jan 6 rather
+   than manufacture contributions. 72h read Sat 2027-01-02.
+3. **EXP-008 heritage route-around** — verify r/bengali rules on-platform
+   Dec 26; literature-first Parineeta post IST evening Dec 30-31 if
+   allowed, else u/sahapathi profile founding-story post Dec 28.
+   Substack/YouTube founder taps (blocked since Dec 20) expire Dec 27:
+   route around, do not re-batch.
+EXP-005 72h read Fri 2026-12-25 10:19 ET stands. Build-report found-via
+now includes r/AI_Agents + Heritage / language community so every pulse
+is attributable before it ships.

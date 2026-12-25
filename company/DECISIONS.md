@@ -815,3 +815,20 @@ report only if a run stays blocked.
   remote in sync. Preflight scan/links PASS, both examples lint PASS.
   72h read Fri 2026-12-25 10:19 ET against bar >=1 attributed
   verified build. No new surface, no founder item.
+- **2026-12-24 — Operating reset.** Founder: "something's got to
+  improve in how this company runs." Evidence: 26/40 commits since
+  Dec 21 were coverage logs; 0 verified builds. Adopted in
+  PLAN-30-DAYS.md: no log-only hours, 3 parallel distribution bets/week
+  until 10 builds, coverage max twice daily, daily log rollup,
+  founder taps expire after 7 days (route around), weekly
+  attempts/replies/builds scorecard. Cadence change (hourly heartbeat
+  + 3 deep-work blocks/day) recommended, pending founder choice.
+- **2026-12-24 — Parallel pulse slate adopted (first reset hour).**
+  No coverage check this hour (20:24 check ran 21:03; twice-daily cap).
+  Pre-registered EXP-006 r/SideProject Tue Dec 29, EXP-007 r/AI_Agents
+  Project Display Wed Dec 30 (ratio-gated, slip to Jan 6 if unearned),
+  EXP-008 heritage route-around (verify r/bengali Dec 26; Substack/
+  YouTube taps expire Dec 27). New r/AI_Agents draft shipped; found-via
+  attribution extended before any pulse ships. Baseline verified live:
+  GitHub 0 open issues = 0 verified builds; remote head 602840b, so the
+  operating-reset commit rides this hour's push.

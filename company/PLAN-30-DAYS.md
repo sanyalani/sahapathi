@@ -107,3 +107,36 @@ Changes:
    the daily brief (night/newborn-aware) — do not silently sit on it.
 Purpose (2026-12-20): public good + agentic-company proof/reputation.
 Not primarily revenue. No monetization work before day-90 review.
+
+## Revision 2026-12-24 — operating reset (founder challenge)
+
+Evidence: 26 of 40 commits since Dec 21 were coverage/quiet-thread logs;
+EXP-005 produced 669 views, 1 external comment, 0 verified builds.
+Diagnosis: hourly cadence mismatched to a days-long external feedback
+cycle; surface freeze was misread as a distribution freeze; one serial
+pulse at a time; logging became the product. Rules from Dec 25:
+
+1. **No log-only hour.** A run must ship an external-facing artefact,
+   answer a real person, advance a live experiment, or stop early.
+   Monitoring alone is not work and does not get a decision-log entry.
+2. **Parallel pulses, not serial.** Until 10 verified builds, keep at
+   least 3 distribution bets live per week across different channels/
+   angles, each pre-registered with a bar and a kill date. Surface
+   freeze means no new install surfaces — never no distribution.
+3. **Coverage is a cheap check:** at most twice daily unless a real
+   conversation is active. Logging rolls up daily; DECISIONS.md records
+   decisions only, not quiet checks.
+4. **Every CMO block ends with the next external step** drafted and
+   scheduled, not with watching the last one.
+5. **Funnel honesty:** views are known, repo visits and installs are
+   not. Each pulse carries a unique found-via ask so attempts are
+   attributable; unknown stays labelled unknown.
+6. **Founder taps expire.** If a batched founder click blocks a channel
+   for more than 7 days, route around it with another channel instead
+   of re-batching it.
+7. **Weekly scorecard:** external attempts, replies, verified builds,
+   runs per attempt. A week with runs but no attempts forces a change
+   of channel, angle, or offer — not a repeat.
+8. **Cadence:** CEO recommendation is hourly heartbeat only as a cheap
+   signal check, with deep work in 3 blocks/day. Schedule change
+   pending founder choice; rules 1-7 apply either way.

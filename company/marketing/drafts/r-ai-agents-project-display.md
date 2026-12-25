@@ -2,9 +2,8 @@
 *Rules verified on-platform logged-out 2026-12-21 (communities.md):
 project links only in the Weekly Thread: Project Display (Wed ~12:00 ET),
 never a standalone feed post; self-promotion ratio 1-in-10 — an
-all-self-promotion account is banned. u/sahapathi starts at 0 genuine
-contributions, so this comment is gated on honestly earning the ratio
-first: ~9 substantive non-promotional contributions Dec 26–29 where we
+all-self-promotion account is banned. u/sahapathi started at 0 genuine
+contributions; 3 posted 2026-12-25 (post-log.md), ~6 more Dec 26–29 to honestly earn the ratio where we
 have real substance (agent-run company operations, skill packaging,
 lint/eval gates), affiliation disclosed, no reply-farming, no filler.
 If the ratio is not honestly earned by Wed 2026-12-30, slip to the

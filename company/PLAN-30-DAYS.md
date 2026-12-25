@@ -140,3 +140,30 @@ pulse at a time; logging became the product. Rules from Dec 25:
 8. **Cadence:** founder chose 3 runs/day, no hourly loop (2026-12-25).
    Morning/afternoon/evening ET operating blocks; daily brief and
    Friday weekly report unchanged.
+
+## Revision 2026-12-25 — Strategy Office reset (founder challenge)
+
+Evidence: 6 nightly dreams, 8 experiments registered, 0 experiments
+completed with a result, 0 verified builds. The office improved
+internal process (stumble-to-tool, verify-before-draft, attribution,
+surface freeze, verify-then-log) but never owned the external outcome,
+and repeated proposals (verify-then-log, ledger validation) recurred
+unimplemented — a KR1 failure by its own definition. Rules:
+
+1. **Judged by completed experiments and metric movement**, not memos,
+   proposals, or registrations. Weekly scorecard: proposals made,
+   adopted/rejected, experiments completed, repeated stumbles.
+2. **Every proposal gets a disposition within one operating run:**
+   adopt, reject, or defer with owner and date. A proposal repeated
+   in a later dream is an escalation, reported as such.
+3. **Process cap:** at most one internal-process improvement per week
+   until the first verified stranger build. All other experiment
+   capacity goes to audience, offer, and message — the bottleneck.
+4. **Offer experiments, not just channel experiments.** EXP-005..008
+   vary channel with the same DIY offer. Next experiments must vary
+   the offer itself (e.g. concierge first chapter vs self-serve
+   skill, demo-first vs install-first) with pre-registered bars.
+5. **No dream without signal.** Nightly consolidation only when the
+   day produced external signal or a repeated stumble; otherwise the
+   evening run records one line and stops. (Schedule change pending
+   founder choice.)

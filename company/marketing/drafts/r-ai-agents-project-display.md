@@ -34,7 +34,8 @@ Honest status: v0.1, public since Dec 19, zero verified stranger builds.
 That count is the metric the project runs on; a failed build with a clear
 stumble counts as much as a pass and becomes a playbook fix or a lint gate.
 
-Ask: `npx skills add sanyalani/sahapathi`, point your agent at a
-public-domain chapter in a language you read, and file the build-report
+Ask: `npx skills add sanyalani/sahapathi`, point your agent at one short
+public-domain excerpt (800–1,200 words — the README has a copy-paste
+trial prompt; no book or language pack needed), and file the build-report
 issue (pick "r/AI_Agents" for where you found it) with what happened.
 Repo: https://github.com/sanyalani/sahapathi — code MIT, docs CC BY 4.0.

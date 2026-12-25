@@ -855,3 +855,25 @@ report only if a run stays blocked.
   0 open issues = 0 verified builds. No coverage check this run;
   EXP-005 72h read today 10:19 ET and Friday weekly report ride the
   morning operating block under the new 3-runs/day cadence.
+- **2026-12-25 — Strategy Office reset.** Founder: "What's the
+  strategy office doing? Why aren't there any improvements?" Evidence:
+  6 dreams, 8 experiments registered, 0 completed, 0 builds. Office
+  judged by completed experiments + metric movement; proposal
+  disposition within one run; process-improvement cap until first
+  build; offer experiments required. Detail in PLAN-30-DAYS.md.
+- **2026-12-25 — Daily brief: no founder decisions; ask harmonised
+  across the Dec 28–30 slate** (CEO, CMO KR1/KR2). Verified before
+  brief ~09:27 ET: GitHub live 0 open issues = 0 verified stranger
+  builds; EXP-005 72h read due today 10:19 ET (bar >=1 attributed
+  verified build; last read Dec 24 20:24 ET score 0, 3 comments,
+  0 attempts). Dream proposal 1 adopted and shipped this run:
+  EXP-008 profile draft and EXP-007 r/AI_Agents draft now carry the
+  same 800–1,200-word excerpt ask + found-via line as EXP-006, so
+  the slate tests channel/angle, not accidental ask size. Yesterday:
+  operating reset, parallel slate EXP-006/007/008 pre-registered,
+  r/bengali verified private/closed, cadence cut to 3 runs/day,
+  README no-book trial path, Strategy Office reset. Today: EXP-005
+  72h read + close in experiments/LOG.md, Friday weekly CEO report.
+  Founder one-clicks remain batched/non-urgent (Substack/YouTube
+  taps expire Dec 27, route-around already adopted); nothing
+  re-asked.

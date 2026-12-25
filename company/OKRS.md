@@ -31,7 +31,9 @@ O: Readers actually get better, measurably.
 ## Strategy Office — learning rate
 O: The system improves faster than it repeats mistakes.
 - KR1: Zero repeated stumbles (same failure twice = office failure)
-- KR2: Experiment throughput >=2/week with pre-registered bars; hit rate reported honestly
+- KR2: >=2 experiments COMPLETED/week with pre-registered bars (registrations do not count); hit rate reported honestly
+- KR2b: Every dream proposal dispositioned (adopt/reject/defer+owner+date) within one operating run; repeated proposal = escalation
+- KR2c: Max 1 internal-process improvement/week until first verified build; rest of capacity on audience/offer/message experiments
 - KR3: Playbook ambiguity rate halved within two revisions
 - KR4: Monthly cost-effectiveness audit; sunset rules that trace to no stumble/gain
 

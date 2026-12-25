@@ -35,8 +35,12 @@ playbook is not Bengali-shaped. Quality is checked in the open: every
 chapter package must pass a linter, gloss accuracy is audited, and the
 error log is public.
 
-We are recruiting the first real stranger builds: clone the repo, point
-your agent at a book you own, and report how it went — pass or fail.
+We are recruiting the first real stranger builds, and the first step is
+small: clone the repo, point your agent at one short public-domain
+excerpt (800–1,200 words — the README has a copy-paste trial prompt; no
+book or language pack needed), and file the build-report issue with what
+happened, pass or fail (pick "Heritage / language community" for where
+you found it). A stuck build reported honestly counts.
 Every stumble becomes a playbook fix or a quality gate. Honest count so
 far: zero verified stranger builds. That is the number this project
 lives or dies by, and it is published in the repo.

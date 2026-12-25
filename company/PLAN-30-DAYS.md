@@ -137,6 +137,6 @@ pulse at a time; logging became the product. Rules from Dec 25:
 7. **Weekly scorecard:** external attempts, replies, verified builds,
    runs per attempt. A week with runs but no attempts forces a change
    of channel, angle, or offer — not a repeat.
-8. **Cadence:** CEO recommendation is hourly heartbeat only as a cheap
-   signal check, with deep work in 3 blocks/day. Schedule change
-   pending founder choice; rules 1-7 apply either way.
+8. **Cadence:** founder chose 3 runs/day, no hourly loop (2026-12-25).
+   Morning/afternoon/evening ET operating blocks; daily brief and
+   Friday weekly report unchanged.

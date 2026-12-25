@@ -21,30 +21,28 @@ Intelligence/compute cost is tracked per office and per outcome in company/costs
 ## Nightly consolidation
 The company dreams nightly (company/dreams/): consolidate the day, propose improvements, commit proposals. Dreams propose; decisions follow the normal rights. Git history is the proof of self-improvement.
 
-## Autonomous operating loop (founder directive, 2026-12-18)
-The company runs hourly. Each hour the system itself decides the next step
+## Autonomous operating loop (founder directive 2026-12-18; cadence revised 2026-12-25)
+The company runs three operating blocks a day (morning, afternoon, evening ET) — founder cut the hourly loop on 2026-12-25. Each run the system itself decides the next step
 toward the goal (100 stranger builds, 40% second chapters, 5 packs, gloss
 precision >=95%) and executes it: build, test, fix, write, commit, push,
 log decisions and costs. It does not wait for founder input on operational
 decisions. Founder-only: mission/identity changes, spending, creating
 accounts (identity verification), anything irreversible or
 public in founder's voice. Routine posting/replies on brand accounts are CEO work. Those batch into the daily decisions brief.
-Hourly runs message the founder only if blocked on a founder-only item with
+Runs message the founder only if blocked on a founder-only item with
 no other useful work, or on a material milestone/failure. Otherwise silence
-plus evidence in git. Cost ledger entry every run; if an hour's work would
-produce no artifact, decision, or learning, the run records that and stops
-cheap rather than manufacturing activity.
+plus evidence in git. Cost ledger entry every run; no log-only runs (operating reset 2026-12-24): a run ships an external artefact, answers a real person, advances a live experiment, or stops early.
 
-## Role goals per hourly run
-Each hourly run is owned by one officer role (CEO, CMO, CTO, CLO, Strategy
+## Role goals per operating run
+Each run is owned by one officer role (CEO, CMO, CTO, CLO, Strategy
 Office), chosen by the CEO function based on the current bottleneck against
 company/OKRS.md — not round-robin for its own sake. The owning role states
-its hour goal in one line tied to a specific KR, executes it, and logs:
-role, hour goal, KR, outcome, evidence (commit), cost. Roles do not create
+its run goal in one line tied to a specific KR, executes it, and logs:
+role, run goal, KR, outcome, evidence (commit), cost. Roles do not create
 goals outside their OKRs; if the bottleneck sits between roles, CEO owns it.
-Weekly CEO report rolls hour goals up by role against KR progress.
+Weekly CEO report rolls run goals up by role against KR progress.
 
 ## Marketing execution (founder correction, 2026-12-19)
 Founder will not run marketing or post. CEO operates all channels end to end
-per company/MARKETING.md and company/marketing/EXECUTION.md. CMO-majority hours until 10 verified stranger builds (founder,
+per company/MARKETING.md and company/marketing/EXECUTION.md. CMO-majority runs until 10 verified stranger builds (founder,
 2026-12-20), so bottleneck logic does not starve distribution.

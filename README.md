@@ -36,6 +36,20 @@ Then give your agent one prompt:
 
 Your agent checks the text's rights, builds chapter one, and hands you a player. Everything produced — audio, glosses, saved words, progress — is yours, in your files.
 
+**No book handy? Start with one short excerpt.** You do not need a
+whole book, or a language pack for your language, to try a build. Give
+your agent this instead:
+
+> With Sahapathi, build me a read-along of one short public-domain
+> excerpt (about 800–1,200 words) in **[language]** — pick a coherent
+> passage and tell me the source. I read **[language you know]**; my
+> level is **[beginner / heritage reader / intermediate]**. If you get
+> stuck, stop and tell me exactly where, instead of guessing.
+
+A stuck build reported honestly counts as much as a passing one: every
+stumble becomes a playbook fix or a lint gate. That report is the
+contribution this project is recruiting for right now.
+
 **See one first:** the [gallery](examples/) has two public-domain packages
 (Bengali *Parineeta*, Hindi *ईदगाह*). Clone this repo, open
 `player/index.html` in a browser, and drop a package folder onto it —

@@ -50,7 +50,8 @@ reports count as much as passes — every stumble becomes a playbook fix
 or a lint gate.
 
 Ask: clone it (or `npx skills add sanyalani/sahapathi`), point your
-agent at a public-domain chapter in a language you read, and file the
+agent at one short public-domain excerpt (800–1,200 words — the README
+has a copy-paste trial prompt; no book or language pack needed), and file the
 build-report issue with what happened (pick "r/SideProject" for where
 you found it — builds are logged by source and channels that send
 none get killed). Repo:

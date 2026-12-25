@@ -842,3 +842,16 @@ report only if a run stays blocked.
   shipped this hour; 72h read Dec 31. GitHub live 0 open issues = 0
   verified builds. No coverage check (twice-daily cap); EXP-005 72h
   read Fri Dec 25 10:19 ET stands.
+- **2026-12-25 — Cadence cut to 3 runs/day.** Founder chose "Cut to 3
+  runs a day, no hourly loop" over hourly heartbeat or hourly-with-
+  rules. Operating blocks morning/afternoon/evening ET; daily brief
+  and Friday weekly report unchanged. Charter and plan updated.
+- **2026-12-25 — Conversion fix before next pulses (CMO KR2).** EXP-005
+  evidence (669 views, 1 external comment, 0 attempts) points at ask
+  size, not reach: README required a book + chapter commitment. Shipped
+  a no-book-needed trial path (one 800–1,200-word public-domain excerpt,
+  copy-paste prompt, stuck-build report counts) and shrank the EXP-006
+  r/SideProject ask to match, ahead of Dec 28–29 pulses. GitHub live
+  0 open issues = 0 verified builds. No coverage check this run;
+  EXP-005 72h read today 10:19 ET and Friday weekly report ride the
+  morning operating block under the new 3-runs/day cadence.

@@ -8,3 +8,5 @@
 {"date":"2026-12-19","metric":"sync_drift_ms_synthetic","value":0,"target":300,"n":5,"note":"worst sentence-boundary error across 5 synthetic ground-truth cases in tools/test_align.py; floor not field measurement; exposed+fixed 8-segment cap defect (was 3400ms on many-pause long sentence)"}
 {"date": "2026-12-19", "metric": "exp000_official_builds_completed", "value": 0, "target": 5, "note": "build 1 attempted, NOT RUN: Codex unauthenticated (401); does not count toward >=4/5 gate"}
 {"date": "2026-12-20", "metric": "exp005_baseline", "value": 0, "target": 1, "note": "pre-post baseline 03:24 ET: 0 stars, 0 forks, 0 open issues, 0 posts, 0 stranger builds; bar >=1 attributed verified build within 72h of r/coolgithubprojects post"}
+{"date":"2026-12-25","metric":"exp005_72h_result","value":0,"target":1,"note":"EXP-005 closed: 0 attempts, 0 verified builds, score 0, 3 comments (1 external), 669 views last known Dec 22, GitHub 0/0/0; bar missed"}
+{"date":"2026-12-25","metric":"stranger_builds","value":0,"target":100,"note":"weekly CEO report Dec 25; D7 n/a (no builders); packs_merged 1 (bengali), hindi draft"}

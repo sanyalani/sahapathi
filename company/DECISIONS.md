@@ -877,3 +877,17 @@ report only if a run stays blocked.
   Founder one-clicks remain batched/non-urgent (Substack/YouTube
   taps expire Dec 27, route-around already adopted); nothing
   re-asked.
+
+- **2026-12-25 — EXP-005 closed: bar missed, 0 attempts.** 72h read
+  ~10:56 ET signed-out public view: score 0, 3 comments (all Dec 22:
+  OP, u/Esl4mAli, OP reply), no new external comment, no
+  mod/filter/removal notice; views not visible signed out (669 last
+  known Dec 22); inbox/author insights unchecked. GitHub live
+  0 stars / 0 forks / 0 open issues = 0 verified stranger builds.
+  Bar (>=1 attributed verified build) missed; secondary (attempt or
+  substantive thread) also missed beyond one comment. Diagnosis
+  stands: reach without conversion = ask size/friction, already
+  acted on (README excerpt trial, harmonised slate ask). Next:
+  EXP-008 profile post Dec 28, EXP-006 r/SideProject Dec 29,
+  EXP-007 r/AI_Agents Dec 30 ratio-gated. Weekly CEO report emailed
+  today. No founder decision needed.

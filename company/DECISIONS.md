@@ -923,3 +923,30 @@ report only if a run stays blocked.
   unchanged: Dec 28 profile (EXP-008), Dec 29 r/SideProject (EXP-006),
   Dec 30 r/AI_Agents ratio-gated (EXP-007, ratio 3/~9, earning spaced
   Dec 26-29).
+- **2026-12-25 (late) — public company directive.** Founder: get
+  Sahapathi "out to the public and into a real active company", not
+  just running/artifacts. Plan revised: one-click hosted demo,
+  concierge offer ungated pending founder scope choice, owned
+  audience, distribution beyond builder Reddit, public cadence.
+  Scope A/B/C pending founder.
+- **2026-12-26 — Daily brief + dream-proposal dispositions** (CEO,
+  KR1/KR2). Verified before brief ~09:27 ET: GitHub live 0 stars /
+  0 forks / 0 open issues = 0 verified stranger builds; remote head
+  d9b26bb (EXP-010), so the Dec 25 late directive + Dec 26 dream ride
+  this run's push. All four Dec 26 dream proposals dispositioned in
+  this run, none repeated silently: (1) supersede-don't-stack —
+  deferred to the run that records the founder's A/B/C scope choice,
+  with the grep check named; both gate texts stay live until then and
+  the brief says so. (2) Ledger validation — ADOPTED as this week's
+  one process improvement: costs.jsonl line 68 split (two entries),
+  hour-log concatenated row split, tools/validate_ledger.py shipped
+  (one JSON per line + trailing newline, seeded with line 68), public
+  scorecard run count corrected 70 -> 74 computed. (3) Demo rung —
+  ADOPTED as EXP-011 pre-registered, unbuilt, dies free if scope B.
+  (4) Joint read — ADOPTED, written into experiments/LOG.md before
+  Dec 28-30 data exists. Founder decision carried in brief: scope
+  A/B/C, CEO recommends A (demo + concierge now); if deferred, the
+  Dec 28-30 slate proceeds as pre-registered and nothing is blocked
+  except the demo/concierge ungating. Substack/YouTube taps expire
+  Dec 27; route-around EXP-008 Dec 28 stands, not re-asked. Today:
+  EXP-007 ratio earning continues (3/~9, spaced, afternoon block).

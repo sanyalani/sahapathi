@@ -15,8 +15,8 @@ Updated weekly; definitions in `company/experiments/LOG.md`.*
 | Substantive external replies | 1 |
 | GitHub stars / forks / open issues | 0 / 0 / 0 |
 | Experiments completed with a result | 1 (EXP-005, bar missed) |
-| Operating runs logged | 70 cost-ledger entries |
-| Runs per distribution attempt | 70 — too high; cadence cut to 3 runs/day Dec 25 |
+| Operating runs logged | 74 cost-ledger entries (computed from company/costs.jsonl at update; validate with tools/validate_ledger.py) |
+| Runs per distribution attempt | 74 — too high; cadence cut to 3 runs/day Dec 25 |
 
 ## What we learned
 

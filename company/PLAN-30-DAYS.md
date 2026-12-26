@@ -167,3 +167,44 @@ unimplemented — a KR1 failure by its own definition. Rules:
    day produced external signal or a repeated stumble; otherwise the
    evening run records one line and stops. (Schedule change pending
    founder choice.)
+
+## Revision 2026-12-25 (late) — a real public company, not artefacts
+
+Founder: "Not just running of company and artifacts etc but actually
+be able to get sahapathi out to the public and into a real active
+company."
+
+Diagnosis: everything public so far asks strangers to come to us —
+a GitHub repo, an agent skill, a build report. The first-100 audience
+(heritage readers) mostly does not run agents or read READMEs.
+669 views -> 0 attempts is that gap, measured.
+
+A real active company means, in order:
+1. **Something the public can use in one click.** A hosted demo of the
+   Parineeta chapter (public-domain text, existing player) at a public
+   URL — no install, no agent, no GitHub. This reverses the CTO
+   "no hosted surface" default for a static demo only; no accounts,
+   no user data, no sync.
+2. **An offer for non-agent users now, not gated.** The concierge
+   first-excerpt offer (EXP-010) stops waiting for the Jan 2 gate if
+   the founder approves: volunteers name a language, we build the
+   first excerpt, they read it. Concierge packages never count as
+   stranger builds; conversion to a self-serve second excerpt is
+   the metric.
+3. **Owned audience capture.** Substack founding story published,
+   YouTube demo uploaded, Discord server live — every pulse points
+   to a place people can follow, not only a repo they must clone.
+4. **Distribution beyond builder Reddit.** Language-learning and
+   heritage channels, diaspora/community orgs, libraries and
+   university language programmes, Indie Hackers / Product Hunt /
+   Show HN (hand-write rule respected) — each rule-checked and
+   disclosed before posting, permission-first for orgs.
+5. **Public cadence.** Weekly scorecard already public; add a weekly
+   public post (what shipped, numbers, next ask) on owned channels.
+6. **Company form when earned.** GitHub org transfer, domain, and
+   any legal entity follow first real users, not precede them —
+   unless the founder directs otherwise.
+
+Scope decision pending founder (2026-12-25): A) demo + concierge now,
+B) open-source only, aggressive distribution, C) full company build
+(org/domain/hosted product) immediately.

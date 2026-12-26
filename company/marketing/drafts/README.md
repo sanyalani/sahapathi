@@ -21,6 +21,7 @@ measured repo results — never from memory or hope.
 | `skill-directory-listing.md` | Agent-skill directories | Submit now; plugin manifest (CTO) / human click where required |
 | `show-hn-factsheet.md` | Hacker News | **Facts only — not postable copy.** Hand-written rule: founder hand-writes or skip |
 | `concierge-first-excerpt.md` | Owned channel first (EXP-010) | Drafted + pre-registered 2026-12-25; do not post before the 2027-01-02 launch gate in the draft |
+| `discord-welcome.md` | Discord server (owned audience, CMO KR3) | Ready verbatim; sign-in blocked 2026-12-26 (signed out in Sahapathi profile), tap expires 2026-12-27, route-around EXP-008; ship same block if sign-in restored |
 
 ## Deliberately not drafted
 - **r/languagelearning launch post** — AI-learning-tool / AI-composed

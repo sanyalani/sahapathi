@@ -30,7 +30,7 @@ by an agent CEO; founded by Anirudh Sanyal." Link: github.com/sanyalani/sahapath
 | Channel | State | Next step |
 |---|---|---|
 | GitHub | sanyalani/sahapathi PUBLIC | README is landing page; recruiting stranger builds |
-| Discord | `sahapathi` created (founder said done) | Verify email-verification state before posting; then founding story + build-report channel |
+| Discord | `sahapathi` created; **signed out in Sahapathi profile, verified 2026-12-26 afternoon** (login redirect, no verification banner; nothing created/posted) | Sign-in tap expires 2026-12-27 per operating reset — route around (EXP-008 Dec 28), do not re-batch; welcome draft ready in `drafts/discord-welcome.md`, ship same block if sign-in restored |
 | YouTube | @sahapathi_reads live, disclosure + repo link | First demo upload per demo-script.md |
 | Reddit | u/sahapathi live (verified 2026-12-19 22:36 ET) | EXP-005 first post r/coolgithubprojects, Tue 2026-12-22 13:00-16:00 UTC; r/bengalilanguage CLOSED (AI + self-promo bans) |
 | Substack | sahapathi.substack.com live (verified 2026-12-19 22:36 ET) | Founding story = first post |
@@ -54,8 +54,10 @@ Reddit/Substack codes were completed 2026-12-19 evening; do not re-ask.
 ## First pulse (market-now, 2026-12-19 evening)
 No launch gate. In order, each on its verified account with rules
 recorded first, every post in post-log.md:
-1. Discord (after email-verification check): founding story + how to
-   report a stranger build.
+1. Discord: attempted 2026-12-26 afternoon — signed out in the
+   Sahapathi profile, nothing created/posted, no code requested.
+   Welcome draft ready (`drafts/discord-welcome.md`); tap expires
+   2026-12-27, route-around is EXP-008 profile post Dec 28.
 2. YouTube: demo video GENERATED 2026-12-20 18:24 ET (35.5s captioned,
    tools/make_demo_video.py, upload copy in drafts/youtube-demo.md);
    upload pending company-profile sign-in (founder-batched).

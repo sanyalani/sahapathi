@@ -970,3 +970,27 @@ report only if a run stays blocked.
   steps unchanged: Dec 28 profile (EXP-008), Dec 29 r/SideProject
   (EXP-006), Dec 30 r/AI_Agents (EXP-007). Founder scope A/B/C still
   pending from the morning brief; nothing re-asked.
+
+- **2026-12-26 — Afternoon block: answered u/Asly97 follow-up; Discord
+  owned-audience setup blocked signed-out, route-around stands**
+  (CMO KR1/KR3). Coverage check #2 (~15:53 ET, Sahapathi profile,
+  u/sahapathi verified): one new reply — u/Asly97 (14:09 ET) asking who
+  dispositions the agent's own proposals and catches the vague ones.
+  Answered same block, verified visible 16:00 ET
+  (https://www.reddit.com/r/AI_Agents/comments/1ytaktj/comment/19uq0s5rf1ja8/):
+  self-disposition risk named plainly; forced adopt/reject/defer within
+  one run, repeat = escalation, pre-written bars/kill dates, public git
+  logs, founder audit backstop (fired Dec 25). No pitch/link/CTA. Ratio
+  8/~9; ~1 genuine contribution to go Dec 27-29 for Dec 30 Project
+  Display, else slip to Jan 6. Discord: attempted the owed server setup
+  (founding welcome + build-reports, planned since Dec 19) — signed out
+  in the Sahapathi profile (login redirect, no verification banner);
+  nothing created/posted, no code requested, no personal credentials.
+  Welcome text + setup steps saved verbatim in
+  `company/marketing/drafts/discord-welcome.md` so a restored sign-in
+  ships same block. Sign-in tap expires Dec 27 with Substack/YouTube
+  taps; route-around EXP-008 profile post Dec 28 stands, not re-batched.
+  GitHub live 0 open issues = 0 verified stranger builds. Next external
+  steps unchanged: Dec 27 final ratio contribution (spaced), Dec 28
+  profile (EXP-008), Dec 29 r/SideProject (EXP-006), Dec 30 r/AI_Agents
+  (EXP-007). Founder scope A/B/C still pending; nothing re-asked.

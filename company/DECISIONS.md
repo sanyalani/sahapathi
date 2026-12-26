@@ -907,3 +907,19 @@ report only if a run stays blocked.
   tap expires Dec 27, not re-asked; route-around EXP-008 Dec 28.
   Next external steps unchanged: Dec 28 profile, Dec 29 r/SideProject,
   Dec 30 r/AI_Agents ratio-gated.
+
+- **2026-12-25 — Evening block: EXP-010 concierge offer pre-registered
+  and drafted, launch gated to Jan 2** (CMO KR1/KR2). No coverage check
+  (twice-daily cap already used; afternoon check clean, GitHub
+  0 stars / 0 forks / 0 open issues). External artefact shipped instead
+  of a log-only block: `company/marketing/drafts/concierge-first-excerpt.md`
+  — the offer experiment the Strategy Office reset requires (EXP-005..009
+  vary channel for the same DIY offer). Concierge packages never count as
+  verified stranger builds; the bar is >=3 qualified volunteers in 72h,
+  then D7 + a self-serve second-excerpt attempt. Not posted and not added
+  to the README before the Jan 2 gate, so the Dec 28-30 slate keeps one
+  constant ask; launch only if the slate yields <2 attempts or replies
+  name install/agent friction, else defer to Jan 16. Next external steps
+  unchanged: Dec 28 profile (EXP-008), Dec 29 r/SideProject (EXP-006),
+  Dec 30 r/AI_Agents ratio-gated (EXP-007, ratio 3/~9, earning spaced
+  Dec 26-29).

@@ -20,6 +20,7 @@ measured repo results — never from memory or hope.
 | `r-hindi.md` | r/Hindi | Held: Hindi pack native review + modmail |
 | `skill-directory-listing.md` | Agent-skill directories | Submit now; plugin manifest (CTO) / human click where required |
 | `show-hn-factsheet.md` | Hacker News | **Facts only — not postable copy.** Hand-written rule: founder hand-writes or skip |
+| `concierge-first-excerpt.md` | Owned channel first (EXP-010) | Drafted + pre-registered 2026-12-25; do not post before the 2027-01-02 launch gate in the draft |
 
 ## Deliberately not drafted
 - **r/languagelearning launch post** — AI-learning-tool / AI-composed

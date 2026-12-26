@@ -33,6 +33,10 @@ and a stuck build reported honestly counts as much as a passing one.
 - Dec 30: r/AI_Agents Weekly Project Display, ratio-gated (EXP-007)
 - Substack founding story: drafted and saved, publish blocked on an
   inbox code (EXP-009); route-around above if it stays blocked
+- Jan 2: concierge-offer launch gate (EXP-010, drafted Dec 25) — we
+  build the first excerpt for up to 5 volunteers, but only if the
+  Dec 28-30 self-serve slate yields fewer than 2 attempts; a concierge
+  package never counts as a stranger build
 
 Zero verified builds by 2027-01-18 triggers a kill/pivot review. That
 date is public on purpose.

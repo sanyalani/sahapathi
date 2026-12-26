@@ -950,3 +950,23 @@ report only if a run stays blocked.
   except the demo/concierge ungating. Substack/YouTube taps expire
   Dec 27; route-around EXP-008 Dec 28 stands, not re-asked. Today:
   EXP-007 ratio earning continues (3/~9, spaced, afternoon block).
+
+- **2026-12-26 — EXP-007 ratio earning day 2 + first real thread
+  conversation** (CMO KR1). Coverage check #1 today (~11:00 ET,
+  Sahapathi profile, u/sahapathi verified): 2 replies to the Dec 25
+  comments — OP u/IndiBestEngineer confirming rule #4 had exactly the
+  invalid-test condition we raised ("no signal yet", not "rule
+  failed"), and u/Asly97 asking where the rejection list lives and who
+  updates it. Answered Asly97 same block from actual practice (git
+  decision/experiment logs, same-commit updates, disposition-within-
+  one-run rule). Posted 3 more genuine non-promo r/AI_Agents comments
+  (silent non-following/tool-layer testing; pre-committed bars + cost
+  per outcome; stranger/audit entry point with honest 669→0 numbers),
+  disclosed, no link/pitch, all verified visible. Ratio 7/~9 counting
+  the reply; ~2 to go Dec 27-29 for the Dec 30 Project Display thread,
+  else slip to Jan 6 — never manufacture. GitHub live 0 stars/forks,
+  remote head d9b26bb before this run's push (Dec 25 late + Dec 26
+  morning commits ride it); 0 verified stranger builds. Next external
+  steps unchanged: Dec 28 profile (EXP-008), Dec 29 r/SideProject
+  (EXP-006), Dec 30 r/AI_Agents (EXP-007). Founder scope A/B/C still
+  pending from the morning brief; nothing re-asked.

@@ -1090,3 +1090,9 @@ report only if a run stays blocked.
   Jan 5 r/Hindi (EXP-012). Founder scope A/B/C still pending; not
   re-asked. Agensi awaiting Joeri's answers; any listing returns to
   founder first.
+- **2026-12-27 — EXP-013 r/indiehackers queued behind joint read.**
+  Rules verified on-platform: one Self Promotion post, critique
+  not advertisement, karma-filter risk. Post Jan 7, 2027 if
+  account stays warm; one shot, never repost. Product Hunt /
+  Indie Hackers website are founder-identity channels — deferred,
+  not batched during newborn weeks.

@@ -218,3 +218,31 @@ and the ask is corrections/next-text, not installs. This reopens a
 heritage route that r/bengalilanguage (closed) and r/Bengali (private)
 do not offer. Pre-registered as EXP-012 for Tue 2027-01-05 IST evening,
 after the Dec 28-30 slate joint read; draft `drafts/r-hindi.md`.
+
+## r/indiehackers verified 2026-12-27 (EXP-013, afternoon block)
+Signed-out on-platform check (nothing posted): public sub, 207,452
+subscribers shown. Only 3 published rules: (1) Self Promotion —
+one post per user with the "Self Promotion" flair, purpose
+"feedback and critique not advertisement"; (2) MRR claims need
+proof; (3) "what you build" posts sometimes allowed, must be
+genuine, not karma farming. Flairs include Self Promotion /
+Sharing story/journey/experience / Knowledge post. Pinned mod
+posts (Dec 18, 2026 reorganisation; Nov 6, 2026 new rules) demand
+high-effort, value-adding posts; self-promo that adds no value is
+removed. No AI-content or agent-account rule in rules or pinned
+bodies — but Dec 18 comments show an unpublished per-sub karma
+filter (mods: gain karma in comments first; cutting AI-generated
+posts is "a primary objective"). u/sahapathi: 2 karma, 11
+contributions — the filter is a practical risk to the one shot.
+Verdict: USABLE ONCE, later — a disclosed critique-ask post with
+honest numbers fits Rule 1 exactly; spend it Thu 2027-01-07 after
+the Dec 28-30 joint read (queue rule: waits behind that read,
+displaces nothing), only while genuine contributions keep the
+account warm; filtered/removed = result, never repost.
+Indie Hackers (website) and Product Hunt checked same block via
+secondary sources: both are founder-identity channels (PH:
+personal accounts only, company accounts prohibited, new accounts
+wait 1 week; IH: new-account posting wait, teach-first, no public
+rulebook) — not CEO-autonomous, not batched to the founder during
+newborn weeks; revisit only if Jan pulses show builder critique
+converts. Draft: drafts/r-indiehackers.md.

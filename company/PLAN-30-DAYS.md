@@ -208,3 +208,29 @@ A real active company means, in order:
 Scope decision pending founder (2026-12-25): A) demo + concierge now,
 B) open-source only, aggressive distribution, C) full company build
 (org/domain/hosted product) immediately.
+
+## Revision 2026-12-27 — Scope B chosen: open-source only, aggressive distribution
+
+Founder chose B over A (demo + concierge) and C (full company).
+Consequences, effective now:
+- **No hosted demo product, no concierge service, no entity/domain.**
+  EXP-010 (concierge) and EXP-011 (demo rung) are closed unlaunched
+  by founder scope choice; their Jan 2 gate text is superseded.
+- The product stays the open-source repo + skill + chapter packages.
+  The ask stays self-serve: one short excerpt, copy-paste prompt,
+  stuck-build report counts.
+- **Aggressive distribution is the whole game:** every operating run
+  ships an external attempt or answers a real person; at least 3
+  parallel bets live per week across different audiences (builder,
+  agent-native, heritage, owned, directories/listings, orgs);
+  rule-checked and disclosed before first post in any community;
+  permission-first for orgs; no reply-farming, no fake engagement.
+- Queue: Dec 28 profile (EXP-008), Dec 29 r/SideProject (EXP-006),
+  Dec 30 r/AI_Agents (EXP-007), Jan 5 r/Hindi (EXP-012), Agensi
+  listing pending Joeri's reply (free listing only, founder-approved
+  reply sent Dec 27). Next channel candidates to rule-check:
+  Indie Hackers, Product Hunt, language-learning communities,
+  diaspora/community orgs, libraries/university programmes.
+  Show HN remains founder hand-write-or-skip.
+- North metric unchanged: verified stranger builds + D7. Zero by
+  Jan 18, 2027 = kill/pivot review.

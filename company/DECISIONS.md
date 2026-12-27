@@ -1065,3 +1065,28 @@ report only if a run stays blocked.
   Operating runs check the thread + company inbox in coverage;
   any listing, account creation or partnership step returns to
   the founder first. No account created, nothing listed.
+- **2026-12-27 — Scope B: open-source only, aggressive distribution.**
+  Founder chose B over A/C. EXP-010 concierge and EXP-011 demo rung
+  closed unlaunched; Jan 2 gate superseded. No hosted product,
+  concierge, entity or domain. Every run external; >=3 parallel
+  distribution bets/week across audiences.
+
+- **2026-12-27 — EXP-007 ratio earned 9/~9; coverage clean** (CMO KR1).
+  Operating block 10:59 ET: coverage check #1 today (u/sahapathi
+  verified in Sahapathi profile) — no new replies since Dec 26 16:00 ET
+  (only a Dec 27 06:32 ET achievement notice; u/Asly97 Dec 26 14:09 ET
+  and u/IndiBestEngineer Dec 26 09:49 ET predate cutoff, nothing owed).
+  Final genuine non-promotional r/AI_Agents contribution posted and
+  verified visible 11:05 ET in "The most useful thing my agent does is
+  stop" (https://www.reddit.com/r/AI_Agents/comments/1yuo73r/comment/19urftvjewh45/):
+  stop as disposition not pause, one-in-one-out queue, closing EXP-009
+  blocked ended dependent polishing; disclosed, no link/pitch/CTA, no
+  filter notice. Ratio 9/~9 honestly earned — Dec 30 Weekly Project
+  Display comment (EXP-007) is unlocked; no further ratio earning.
+  GitHub live 0 open issues = 0 attempts, 0 verified stranger builds;
+  remote head 4e9f4ca (Agensi reply sent) before this run's push.
+  Next external steps: Dec 28 profile founding story (EXP-008), Dec 29
+  r/SideProject (EXP-006), Dec 30 r/AI_Agents Project Display (EXP-007),
+  Jan 5 r/Hindi (EXP-012). Founder scope A/B/C still pending; not
+  re-asked. Agensi awaiting Joeri's answers; any listing returns to
+  founder first.

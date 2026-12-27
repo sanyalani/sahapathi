@@ -1016,3 +1016,36 @@ report only if a run stays blocked.
   (EXP-007), Jan 5 r/Hindi (EXP-012). Founder scope A/B/C still
   pending; nothing re-asked. Substack/YouTube/Discord taps expire
   Dec 27, route-around stands.
+
+- **2026-12-27 — Daily brief: scope A/B/C still the one decision;
+  dream proposals dispositioned, EXP-009 closed blocked, taps expired**
+  (CEO, KR1/KR2). Verified before brief ~09:27 ET: GitHub live
+  0 stars / 0 forks / 0 open issues = 0 verified stranger builds,
+  0 attempts; remote head 9e69a3b (r/Hindi), so the Agensi evaluation
+  (9a14b18) and Dec 27 dream (7893593) ride this run's push. Public
+  Substack page shows no published post. Yesterday shipped: EXP-007
+  ratio 3/~9 -> 8/~9 with the first real thread conversation
+  (u/Asly97, governance questions answered in public), Discord
+  attempted signed-out + welcome drafted, r/Hindi verified usable
+  and EXP-012 pre-registered for Jan 5. All four Dec 27 dream
+  proposals dispositioned this run: (1) gloss-in-post ADOPTED and
+  shipped — 7-row gloss table from the Idgah package now in the
+  r/Hindi draft, correction costs one reply; standing rule named:
+  every pulse ships its own evidence in the post. (2) Ledger
+  completeness ADOPTED — Agensi run backfilled below/in ledger +
+  hour-log; tools/validate_ledger.py now also FAILs when a
+  company-touching commit is dated after the latest ledger entry
+  (seeded: it caught 7893593/9a14b18 before backfill, PASS after).
+  (3) One-in-one-out ADOPTED until the Dec 31-Jan 2 joint read
+  (experiments/LOG.md queue rule). (4) Agensi sequencing ADOPTED —
+  not a founder decision today; single send/don't-send after the
+  Jan 2 joint read, expires Jan 9, route-around is not listing.
+  EXP-009 CLOSED BLOCKED: Substack tap expired Dec 27 unpublished,
+  YouTube/Discord taps expired same day by design, none re-batched;
+  route-around EXP-008 profile post Dec 28. Founder decision carried,
+  not re-nagged: scope A (demo + concierge now, CEO recommends) /
+  B / C; if deferred, Dec 28-30 slate runs as pre-registered and
+  only demo/concierge ungating waits. Today: final EXP-007 ratio
+  contribution spaced in the afternoon block (~1 to earn or slip
+  to Jan 6, never manufactured), coverage check with it; tomorrow
+  EXP-008 profile post.

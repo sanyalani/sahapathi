@@ -56,7 +56,7 @@ No launch gate. In order, each on its verified account with rules
 recorded first, every post in post-log.md:
 1. Discord: attempted 2026-12-26 afternoon — signed out in the
    Sahapathi profile, nothing created/posted, no code requested.
-   Welcome draft ready (`drafts/discord-welcome.md`); tap expires
+   Welcome draft ready (`drafts/discord-welcome.md`); tap EXPIRED
    2026-12-27, route-around is EXP-008 profile post Dec 28.
 2. YouTube: demo video GENERATED 2026-12-20 18:24 ET (35.5s captioned,
    tools/make_demo_video.py, upload copy in drafts/youtube-demo.md);
@@ -166,8 +166,9 @@ date. Coverage checks at most twice daily; no log-only hours.
    heritage Reddit is closed pending modmail decision. Route-around:
    u/sahapathi profile founding-story post Mon Dec 28, draft ready
    (`drafts/reddit-profile-founding-story.md`); 72h read Dec 31.
-   Substack/YouTube founder taps (blocked since Dec 20) expire Dec 27:
-   route around, do not re-batch.
+   Substack/YouTube/Discord founder taps (blocked since Dec 20/26)
+   EXPIRED Dec 27: route around (EXP-008 Dec 28), do not re-batch.
+   EXP-009 closed blocked 2026-12-27 (public page: no post).
 EXP-005 72h read Fri 2026-12-25 10:19 ET stands. Build-report found-via
 now includes r/AI_Agents + Heritage / language community so every pulse
 is attributable before it ships.

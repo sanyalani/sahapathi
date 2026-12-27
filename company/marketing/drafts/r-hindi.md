@@ -8,7 +8,9 @@ posts, flair on nearly every post, Devanagari preferred, English
 discussion accepted, standalone link posts essentially absent.
 Format therefore: text post, flair साहित्यिक रचना if offered (else
 विनती), disclosure in the first lines, repo link only at the end, ask =
-gloss corrections + next Premchand pick, not installs. Hindi pack is
+gloss corrections (7-row in-post gloss table added 2026-12-27, dream
+proposal 1: the thing asked about is in the post, correction costs
+one reply) + next Premchand pick, not installs. Hindi pack is
 v0.1 draft and narration is still owed — both stated plainly in the
 post; native-reader correction is the point of posting, not a
 precondition we pretend is met. Update the stranger-build count at
@@ -39,11 +41,23 @@ the wrong reading.
 
 So the chapter glosses meaning-in-context, pronunciation (nukta and
 schwa deletion included), and the modern equivalent, with help
-appearing only on tap and the text otherwise left alone.
+appearing only on tap and the text otherwise left alone. Seven of
+our glosses, exactly as shipped in the package — correct any of
+them in a reply, no click needed:
+
+| Word | We gloss it as |
+|---|---|
+| रोज़ों (ro-zon) | fasts — here the thirty days of Ramadan fasting now ended |
+| तेली (te-lee) | oil-presser; the man whose house you run to for oil for stiff shoes |
+| कोस (kos) | a kos — old distance measure, roughly 3 km; three kos on foot to the Eidgah |
+| बला (ba-laa) | in 'इनकी बला से': what do they care! (lit. 'from their calamity') |
+| बदहवास (bad-ha-vaas) | distraught, beside oneself (fathers running to the chaudhary) |
+| चौधरी (chau-dha-ree) | village headman / wealthy notable — here the moneylender figure fathers fear |
+| नियामतें (ni-yaa-ma-ten) | blessings, delightful things (his mother will bring from Allah's house) |
 
 For Hindi readers here, two questions:
 1. Which Premchand story would you give a heritage reader after Idgah?
-2. Are there gloss choices in our package you would correct?
+2. Which gloss above would you correct, and to what?
 Corrections are logged in public and credited — that is the point.
 
 Chapter package + playbook: https://github.com/sanyalani/sahapathi

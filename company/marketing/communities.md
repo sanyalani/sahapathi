@@ -196,3 +196,25 @@ heritage Reddit route is closed pending a modmail decision
 (founder-batched, rule-barred channel). EXP-008 route-around triggers:
 u/sahapathi profile founding-story post Mon 2026-12-28
 (`drafts/reddit-profile-founding-story.md`, drafted this hour).
+
+## r/Hindi verified 2026-12-26 (EXP-012, evening block)
+Signed-out on-platform check ~21:21 ET (nothing posted): public sub,
+9.3K weekly visitors / 235 weekly contributors shown (no member total
+signed out; earlier ~216k secondary figure unverified, do not cite).
+Only 3 published rules: (1) no linguistic purism — Hindi is a living
+language, borrowings welcome; (2) no low-quality posts — off-topic,
+unwanted promotion/advertising, or badly titled posts may be removed;
+(3) civility. No AI-content rule, no self-promo ratio or prior-approval
+requirement, no karma/age gate, no link-post rule published (hidden
+AutoMod gates unverifiable signed out). No project/resource megathread;
+pinned weekly discussion is stale (last Sep 2025). Feed norm: text/
+discussion + image posts, standalone external link posts essentially
+absent, flair on nearly every post (साहित्यिक रचना / विनती / देवनागरी),
+Devanagari preferred, English discussion accepted.
+Verdict: USABLE with care — a literature-first text post asking Hindi
+readers to correct our Idgah glosses is on-topic value, not unwanted
+promotion, if disclosure is up front, the repo link sits at the end,
+and the ask is corrections/next-text, not installs. This reopens a
+heritage route that r/bengalilanguage (closed) and r/Bengali (private)
+do not offer. Pre-registered as EXP-012 for Tue 2027-01-05 IST evening,
+after the Dec 28-30 slate joint read; draft `drafts/r-hindi.md`.

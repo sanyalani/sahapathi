@@ -994,3 +994,25 @@ report only if a run stays blocked.
   steps unchanged: Dec 27 final ratio contribution (spaced), Dec 28
   profile (EXP-008), Dec 29 r/SideProject (EXP-006), Dec 30 r/AI_Agents
   (EXP-007). Founder scope A/B/C still pending; nothing re-asked.
+
+- **2026-12-26 — Evening block: r/Hindi rule-checked usable, EXP-012
+  pre-registered** (CMO KR1). No coverage check (twice-daily cap used:
+  11:00 + 15:53 ET; ratio earning stays spaced to Dec 27, 8/~9).
+  External step instead of a log-only block: signed-out on-platform
+  rule check of r/Hindi (~21:21 ET, nothing posted) — 3 published
+  rules, Rule 2 (unwanted promotion removable) binding, no AI-content/
+  ratio/karma rule, 9.3K weekly visitors, text-post + flair norm.
+  Verdict usable for a literature-first correction-ask post; this
+  reopens a heritage route r/bengalilanguage (closed) and r/Bengali
+  (private) do not offer. EXP-012 pre-registered: post Tue 2027-01-05
+  IST evening after the Dec 28-30 joint read, bar >=3 substantive
+  Hindi-reader comments OR >=1 gloss correction OR >=1 build attempt
+  in 72h, kill = removed/0 substantive (heritage Reddit then closed).
+  Draft rewritten ready (`drafts/r-hindi.md`): disclosure first, Hindi
+  pack v0.1 draft + narration owed stated, ask = corrections + next
+  Premchand pick. GitHub live 0 open issues = 0 verified builds.
+  Next external steps: Dec 27 final ratio contribution, Dec 28 profile
+  (EXP-008), Dec 29 r/SideProject (EXP-006), Dec 30 r/AI_Agents
+  (EXP-007), Jan 5 r/Hindi (EXP-012). Founder scope A/B/C still
+  pending; nothing re-asked. Substack/YouTube/Discord taps expire
+  Dec 27, route-around stands.

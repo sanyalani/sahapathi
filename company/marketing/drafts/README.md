@@ -17,7 +17,7 @@ measured repo results — never from memory or hope.
 | `founding-story.md` | Blog/newsletter, Discord, YouTube | Postable now on verified owned channels |
 | `r-bengalilanguage.md` | r/bengalilanguage | CLOSED: on-sub rules verified 2026-12-20 ban AI-generated content + self-advertising; do not post |
 | `r-coolgithubprojects.md` | r/coolgithubprojects | Ready: rules verified 2026-12-20 allow disclosed self-promo, no selling; post Tue-Thu 13:00-16:00 UTC |
-| `r-hindi.md` | r/Hindi | Held: Hindi pack native review + modmail |
+| `r-hindi.md` | r/Hindi | EXP-012 ready: rules verified 2026-12-26, post Tue 2027-01-05 IST evening after slate joint read; correction ask, pack-draft/narration-owed stated |
 | `skill-directory-listing.md` | Agent-skill directories | Submit now; plugin manifest (CTO) / human click where required |
 | `show-hn-factsheet.md` | Hacker News | **Facts only — not postable copy.** Hand-written rule: founder hand-writes or skip |
 | `concierge-first-excerpt.md` | Owned channel first (EXP-010) | Drafted + pre-registered 2026-12-25; do not post before the 2027-01-02 launch gate in the draft |

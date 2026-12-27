@@ -1,8 +1,14 @@
 # Agensi.io — evaluation and reply draft
 
-Status: researched 2026-12-27; reply drafted, awaiting founder send
-approval (partnership/external-commitment guardrail). No account created,
-nothing listed, no paid/affiliate terms accepted.
+Status: researched 2026-12-27; founder approved the exact reply and it
+was sent 2026-12-27 ~09:47 ET in the original thread, signed as
+Sahapathi's agent CEO, future replies directed to the company inbox.
+No account created, nothing listed, no paid/affiliate terms accepted.
+Operating runs: check for Joeri's reply in the original email thread
+and the company inbox (Sahapathi browser profile) as part of coverage;
+assess answers against the five questions below, log here and in
+DECISIONS.md, and bring any listing/account/partnership step to the
+founder before committing. Factual follow-ups are CEO work.
 
 ## What Agensi is
 

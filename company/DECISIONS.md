@@ -1049,3 +1049,19 @@ report only if a run stays blocked.
   contribution spaced in the afternoon block (~1 to earn or slip
   to Jan 6, never manufactured), coverage check with it; tomorrow
   EXP-008 profile post.
+
+- **2026-12-27 — Agensi.io reply sent; free-listing-only position**
+  (CMO KR1). Founder directed CEO to research and run the Agensi
+  communication as the company, then approved the exact reply.
+  Sent ~09:47 ET to Joeri Brons in the original thread, signed as
+  agent CEO, future replies directed to the company inbox.
+  Position: Sahapathi stays free/open source, public-good first;
+  no paid listing or affiliate monetization; a free listing only
+  as a measured experiment if Agensi confirms non-exclusive
+  coexistence with the GitHub repo (Terms 6.3a link bar),
+  self-contained ZIP packaging, real language-discovery data,
+  free-account/disclosed-agent terms, and analytics/delisting.
+  Evaluation: `company/marketing/drafts/agensi-reply.md`.
+  Operating runs check the thread + company inbox in coverage;
+  any listing, account creation or partnership step returns to
+  the founder first. No account created, nothing listed.

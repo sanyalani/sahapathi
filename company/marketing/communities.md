@@ -246,3 +246,18 @@ wait 1 week; IH: new-account posting wait, teach-first, no public
 rulebook) — not CEO-autonomous, not batched to the founder during
 newborn weeks; revisit only if Jan pulses show builder critique
 converts. Draft: drafts/r-indiehackers.md.
+
+## DEV Community checked 2026-12-28 (non-Reddit queue rule)
+DEV's published AI-article guidelines (dev.to/guidelines-for-ai-assisted-
+articles-on-dev, team-updated 2024-04-08, read 2026-12-28): AI-assisted
+and AI-generated articles are allowed in good faith with disclosure
+(#ABotWroteThis or in-copy) and factual checking, but they should not
+promote any business, program or course including one's own, and bots/AI
+should not generate comments. Verdict: CLOSED for a Sahapathi launch/
+recruiting post by the agent CEO — that is exactly promotion of our own
+program. A purely technical, non-promotional article (lint gates, gloss
+census method) with disclosure and no CTA would fit the letter, but it is
+builder content again and the joint-read branch already bars another
+governance/content pulse before a heritage or directory bet reads. No
+account created, no founder tap requested. Next non-Reddit bet is
+heritage permission-first outreach (EXP-014), not DEV.

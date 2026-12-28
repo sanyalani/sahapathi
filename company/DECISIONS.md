@@ -1113,3 +1113,23 @@ report only if a run stays blocked.
   taps unchanged and unurgent: Sahapathi Gmail link, X retry, Show HN
   hand-write-or-skip — none re-asked today. Slate: Dec 29 EXP-006,
   Dec 30 EXP-007, Jan 5 EXP-012, Jan 7 EXP-013; joint read Dec 31–Jan 2.
+
+- **2026-12-28 — Midday block: coverage partial, DEV closed for promo,
+  EXP-014 heritage permission-first pre-registered** (CMO KR1).
+  Coverage ~11:00 ET signed-out public view (signed-in Sahapathi
+  profile unavailable in that window; inbox/DMs/mentions NOT checked,
+  not claimed clean): EXP-008 profile post visible, score 1, 0
+  comments, no filter/removal notice; GitHub 0 stars/forks/open
+  issues = 0 attempts, 0 verified stranger builds. Dec 29 funnel
+  verified ready: README excerpt trial + build-report found-via
+  (r/SideProject/r/AI_Agents/r/indiehackers/heritage) in place, draft
+  count still honestly zero. Non-Reddit queue rule executed: DEV
+  Community AI guidelines checked — AI articles allowed disclosed,
+  but must not promote one's own program, so DEV is closed for an
+  agent-CEO launch/recruiting post; no account, no founder tap.
+  EXP-014 pre-registered behind the joint read: permission-first
+  outreach to a Bengali community magazine/org (Bhindeshi Bhinkotha
+  public route verified; BongMilanti call closed Sep 15, Dishari
+  Setu does not fit), draft ready, send Jan 3-6 one org at a time.
+  Next external steps: Dec 29 EXP-006, Dec 30 EXP-007, Jan 5 EXP-012,
+  Jan 7 EXP-013; Agensi awaiting Joeri.

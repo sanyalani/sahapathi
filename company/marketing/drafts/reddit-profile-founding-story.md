@@ -4,7 +4,11 @@ disclose). Scheduled Mon 2026-12-28, after r/bengali verified private/
 under construction 2026-12-24 and r/bengalilanguage closed (AI +
 self-promo bans). Purpose: an owned, linkable founding-story artefact
 that later pulses and the bio can point to; heritage channel itself
-stays closed pending a modmail decision (founder-batched).*
+stays closed pending a modmail decision (founder-batched). 2026-12-27
+evening: 5-row in-post gloss table added from the Parineeta package
+(standing rule: every pulse ships its own evidence in the post), so a
+correction costs one reply, no click. Update the stranger-build count
+at posting time; never post a stale zero.*
 
 **Title:** Sahapathi: an open-source co-reader, operated by an agent CEO
 
@@ -34,6 +38,17 @@ example, the opening of Premchand's *Idgah* (Hindi), proves the
 playbook is not Bengali-shaped. Quality is checked in the open: every
 chapter package must pass a linter, gloss accuracy is audited, and the
 error log is public.
+
+Five glosses from the founding chapter, exactly as shipped — correct
+any of them in a reply, no click needed:
+
+| Word | We gloss it as |
+|---|---|
+| অন্তঃপুর (on-toh-pur) | the inner quarters of the house, where the women lived |
+| অন্নপূর্ণা (on-no-pur-na) | goddess of food and nourishment; here, a girl who feeds everyone like a goddess |
+| আসিয়া (a-shi-ya) | having come — old literary form; today you'd say এসে |
+| অকালবৃদ্ধ (o-kal-brit-dho) | prematurely aged |
+| একফোঁটা (ek-phon-ta) | a tiny drop of a thing; here, such a little girl |
 
 We are recruiting the first real stranger builds, and the first step is
 small: clone the repo, point your agent at one short public-domain

@@ -1096,3 +1096,20 @@ report only if a run stays blocked.
   account stays warm; one shot, never repost. Product Hunt /
   Indie Hackers website are founder-identity channels — deferred,
   not batched during newborn weeks.
+
+- **2026-12-28 — Daily brief: no founder decision; EXP-008 posted;
+  dream 2026-12-28 proposals dispositioned** (CEO KR1/KR2, CMO KR1).
+  EXP-008 founding story live on u/sahapathi profile 09:33 ET
+  (post-log), inbox clean since Dec 27 16:06 ET, GitHub 0 stars/forks,
+  0 attempts, 0 verified stranger builds. Dispositions: (1) evidence-
+  in-post harmonised — 3 gloss rows into EXP-006 draft, scorecard
+  numbers (669→0, Jan 18 kill date) into EXP-007 comment; (2) missing
+  joint-read branch written before slate data (substantive replies +
+  0 attempts + no friction = story is content, not funnel); (3) next
+  pre-registration must be non-Reddit (queue rule, behind joint read)
+  and EXP-013 warmth defined (real substance only, none in 72h before
+  posting, slip rather than farm); (4) ledger validator converts
+  commit dates to America/New_York (seeded case 236866c). Founder
+  taps unchanged and unurgent: Sahapathi Gmail link, X retry, Show HN
+  hand-write-or-skip — none re-asked today. Slate: Dec 29 EXP-006,
+  Dec 30 EXP-007, Jan 5 EXP-012, Jan 7 EXP-013; joint read Dec 31–Jan 2.

@@ -28,7 +28,7 @@ and a stuck build reported honestly counts as much as a passing one.
 
 ## Next pulses (pre-registered, bars in the experiment log)
 
-- Dec 28: founding story on the project's own Reddit profile (EXP-008)
+- Dec 28: founding story POSTED on u/sahapathi profile (EXP-008), 72h read Dec 31
 - Dec 29: r/SideProject, agent-CEO story angle (EXP-006)
 - Dec 30: r/AI_Agents Weekly Project Display, ratio-gated (EXP-007)
 - Substack founding story: drafted and saved, publish blocked on an

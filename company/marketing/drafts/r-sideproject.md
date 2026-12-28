@@ -39,6 +39,11 @@ form. Plain files you keep; a dependency-free player opens them from
 disk. A public linter gates every package (text, timings and glossary
 must agree; it catches 46/46 seeded defects).
 
+What a gloss actually looks like (from the founding chapter, correct
+any of them in a reply): অন্তঃপুর (on-toh-pur) — the inner quarters of
+the house, where the women lived; আসিয়া (a-shi-ya) — having come, old
+literary form, today এসে; অকালবৃদ্ধ (o-kal-brit-dho) — prematurely aged.
+
 Why: heritage readers who can speak the language but stall on literary
 text. Proof packages in the repo: Parineeta Ch.1 (Bengali, gloss census
 122/126 correct in context, misses published) and Premchand's Idgah

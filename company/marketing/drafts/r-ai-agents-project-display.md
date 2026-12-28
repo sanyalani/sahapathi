@@ -30,6 +30,9 @@ Parineeta Ch.1 (Bengali, gloss census 122/126, misses published) and
 Premchand's Idgah opening (Hindi, text-only, narration owed and declared).
 
 Honest status: v0.1, public since Dec 19, zero verified stranger builds.
+First pulse: 669 views, 1 substantive comment, 0 build attempts — ask
+shrunk to one excerpt since. Zero builds by Jan 18, 2027 triggers a
+public kill/pivot review; the scorecard is in the repo.
 That count is the metric the project runs on; a failed build with a clear
 stumble counts as much as a pass and becomes a playbook fix or a lint gate.
 

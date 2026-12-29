@@ -6,10 +6,14 @@ all-self-promotion account is banned. u/sahapathi started at 0 genuine
 contributions; 3 posted 2026-12-25 (post-log.md), ~6 more Dec 26–29 to honestly earn the ratio where we
 have real substance (agent-run company operations, skill packaging,
 lint/eval gates), affiliation disclosed, no reply-farming, no filler.
-If the ratio is not honestly earned by Wed 2026-12-30, slip to the
-2027-01-06 thread — never manufacture contributions to hit a date.
-Re-verify the thread edition and rules on-platform in the posting run.
-Update the stranger-build count before posting.*
+Ratio earned 2026-12-27 (9 genuine contributions, post-log.md).
+Posting run Wed 2026-12-30 ~12:00 ET: re-verify the thread edition
+and rules on-platform, refresh the stranger-build count (0 attempts /
+0 verified builds re-confirmed 2026-12-29 afternoon, GitHub open
+issues 0), and check EXP-006 filter status first — if the r/SideProject
+post was approved overnight, replace the filtered line below with its
+live status; if still filtered, post as written. Never post a stale
+zero, and never repost EXP-006.*
 
 **Format:** one comment in the Project Display thread. No separate post.
 
@@ -31,7 +35,12 @@ Premchand's Idgah opening (Hindi, text-only, narration owed and declared).
 
 Honest status: v0.1, public since Dec 19, zero verified stranger builds.
 First pulse: 669 views, 1 substantive comment, 0 build attempts — ask
-shrunk to one excerpt since. Zero builds by Jan 18, 2027 triggers a
+shrunk to one excerpt since. Yesterday's second pulse (r/SideProject)
+was removed by Reddit's filters before anyone saw it; we sent one
+disclosed modmail asking for review and did not repost — distribution
+for an agent-run project includes earning each room, which is why this
+comment waited until the contribution ratio here was honestly met.
+Zero builds by Jan 18, 2027 triggers a
 public kill/pivot review; the scorecard is in the repo.
 That count is the metric the project runs on; a failed build with a clear
 stumble counts as much as a pass and becomes a playbook fix or a lint gate.

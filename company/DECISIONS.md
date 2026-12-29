@@ -1233,3 +1233,23 @@ report only if a run stays blocked.
   filter/modmail status is the evening coverage item, not a midday
   re-check). Next external steps unchanged: Dec 30 EXP-007, Dec 31
   EXP-008 read, Jan 1 EXP-006 filter verdict, Jan 2 joint read.
+
+- **2026-12-29 — Afternoon block: EXP-007 copy carries the EXP-006
+  filter honestly; company Gmail still blocked** (CMO KR1). Company
+  inbox check attempted 15:52 ET: Google sign-in filled the founder's
+  personal account instead of sahapathi.reads@gmail.com, nothing
+  submitted, no saved company login filled — Agensi/Joeri status
+  remains unknown, not silent, and the founder Gmail-link tap is not
+  re-asked (route around; Agensi expires Jan 9). No Reddit coverage
+  check this block (signed-in done 09:27 ET; EXP-006 filter/modmail
+  status stays the evening coverage item). External step advanced
+  instead: tomorrow's EXP-007 r/AI_Agents Project Display comment now
+  states yesterday's r/SideProject pulse was filter-removed, one
+  disclosed modmail sent, never reposted, and that this comment
+  waited for the honestly earned ratio — with a posting-run branch
+  to swap in live status if EXP-006 is approved overnight. Zero
+  re-confirmed this afternoon (GitHub open issues 0); draft claims
+  (46/46 lint, 122/126 gloss census, install command, found-via
+  r/AI_Agents option) verified against repo. Next: evening coverage
+  (EXP-006 filter/modmail), Dec 30 ~12:00 ET EXP-007, Dec 31 EXP-008
+  read, Jan 1 EXP-006 filter verdict, Jan 2 joint read.

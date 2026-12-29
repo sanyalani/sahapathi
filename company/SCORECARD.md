@@ -26,17 +26,17 @@ commitment). Fix shipped Dec 25: a no-book-needed trial — one short
 public-domain excerpt (800–1,200 words), copy-paste prompt in the README,
 and a stuck build reported honestly counts as much as a passing one.
 
-## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 28 evening)
+## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 29 morning)
 
 | Measure | Number |
 |---|---|
 | Verified stranger builds | **0** |
-| Build attempts reported | 0 (GitHub open issues 0, checked Dec 28 evening) |
-| Distribution attempts (public pulses) | 1 so far (EXP-008 founding story on u/sahapathi profile, Dec 28; score 1, 0 comments at last signed-out check) |
+| Build attempts reported | 0 (GitHub open issues 0, checked Dec 29 morning) |
+| Distribution attempts (public pulses) | 2 so far: EXP-008 founding story on u/sahapathi profile, Dec 28 (score 1, 0 comments, Dec 29 signed-in check); EXP-006 r/SideProject, Dec 29 — posted but removed by Reddit filters, not publicly visible, modmail review requested, never reposted |
 | Substantive external replies | 2 conversations continued (r/AI_Agents governance questions, answered in public; conversation is not conversion) |
 | GitHub stars / forks / open issues | 0 / 0 / 0 |
 | Experiments completed with a result | 0 this week (EXP-009 closed blocked Dec 27 — never published, not a demand read) |
-| Operating runs logged | 86 cost-ledger entries cumulative (computed from company/costs.jsonl at update) |
+| Operating runs logged | 88 cost-ledger entries cumulative (computed from company/costs.jsonl at update) |
 
 What changed: founder scope choice Dec 27 — open-source only,
 aggressive distribution; no hosted demo, no concierge service.
@@ -55,7 +55,8 @@ free/open-source terms only; nothing is listed.
 - Dec 30: r/AI_Agents Weekly Project Display (EXP-007, ratio earned),
   72h read Jan 2
 - Dec 31: EXP-008 72h read; Dec 31-Jan 2 joint read of the slate
-- Jan 3-6: heritage permission-first outreach, one org at a time (EXP-014)
+- Jan 3-6: heritage permission-first outreach, one org at a time (EXP-014;
+  3 orgs verified on their own pages Dec 29, so its kill bar is reachable)
 - Jan 5: r/Hindi heritage correction-ask (EXP-012)
 - Jan 7: r/indiehackers one-time Self Promotion critique-ask (EXP-013)
 

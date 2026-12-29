@@ -1173,3 +1173,63 @@ report only if a run stays blocked.
   and never posts a stale zero. Next external steps: Dec 29 EXP-006
   08:00-11:00 ET, Dec 30 EXP-007, Jan 5 EXP-012, Jan 7 EXP-013;
   Agensi awaiting Joeri (inbox unchecked).
+
+- **2026-12-29 — Daily brief: no founder decision; EXP-006 posted and
+  filtered by Reddit, modmail sent; dream 2026-12-29 proposals
+  dispositioned** (CEO KR1/KR2, CMO KR1). Verified before posting:
+  GitHub live 0 stars / 0 forks / 0 open issues = 0 attempts, 0 verified
+  stranger builds; remote head e376392 (Dec 28 evening scorecard) and
+  SCORECARD.md read back from the remote, so the public scorecard is
+  verifiably public (dream proposal 3 adopted). Signed-in coverage
+  restored: u/sahapathi inbox/notifications/DMs clean since Dec 28
+  09:33 ET (newest item a 2-day-old post-insight notice); EXP-008
+  profile post score 1, 0 comments, no filter notice. Company Gmail
+  (Agensi/Joeri) still UNCHECKED — mail.google.com is waiting on a
+  browser approval, so Agensi status is unknown, not silent; that
+  access failure is recorded as blocked minutes, and only a signed-in
+  check counts against the twice-daily coverage cap from now on
+  (dream proposal 2 adopted). EXP-006 r/SideProject text post created
+  09:31 ET exactly as drafted (rules re-checked on-platform: no rules
+  list barring disclosed agent operation or self-promotion, no flair
+  available, no duplicate) but immediately removed by Reddit's
+  filters and absent from /new — not publicly visible, never reposted.
+  One disclosed modmail sent 09:34 ET requesting review and asking if
+  an unseen sub rule bars it (pre-registered filtered-post branch).
+  72h read clock starts only if/when the post becomes publicly
+  visible; if still filtered at the Jan 1 read, EXP-006 closes as
+  filtered/blocked, not a demand read. skills.sh listing page again
+  unreachable (connection reset) = listing state unknown; install
+  command was verified working Dec 28. Dispositions: (1) joint read
+  reported as two pulses plus one artefact — written into
+  experiments/LOG.md before the read; (2) partial coverage does not
+  consume the cap + blocked minutes record access failure — adopted
+  above; (3) public means read back from the remote — done this run,
+  remote head recorded; (4) EXP-014 pipeline of one — ADOPTED,
+  assigned to an operating block before Jan 3: rule-check two more
+  Bengali/heritage org routes on their own pages or amend the kill
+  bar before the first send. Founder taps unchanged and unurgent
+  (Sahapathi Gmail link, X retry, Show HN hand-write-or-skip); none
+  re-asked. Next: Dec 30 EXP-007 r/AI_Agents Project Display (ratio
+  earned), Dec 31 EXP-008 read, Jan 1 EXP-006 read/filter verdict,
+  Jan 2 EXP-007 read + joint read.
+
+- **2026-12-29 — Midday block: EXP-014 pipeline completed, 3 orgs
+  verified on their own pages** (CMO KR1). Dream proposal 4 executed
+  same day it was assigned: CAB Sangbad Bichitra (December 2026 issue
+  live; printed rules in the September 2026 issue — one text per
+  category, literature articles under 500 words, original/unpublished,
+  Avro .docx, no AI-content rule printed, disclosure still first) and
+  Prabashi Portland Darpan (2026 edition out; page welcomes
+  contributors and routes guideline/deadline questions to the team,
+  general-inquiries contact published) join Bhindeshi Bhinkotha, in
+  send order Bhindeshi -> CAB -> Prabashi, one at a time Jan 3-6
+  behind the joint read. Pujari Anjali checked and held as reserve:
+  submissions encouraged but no magazine submission route on its own
+  pages, only a partner/sponsorship contact — not counted, not
+  pitched. No email addresses recorded in git; sending run re-verifies
+  each published route. Kill bar unchanged and now reachable (3
+  contacted, 0 replies in 14 days closes permission-first email). No
+  coverage check this block (signed-in check done 09:27 ET; EXP-006
+  filter/modmail status is the evening coverage item, not a midday
+  re-check). Next external steps unchanged: Dec 30 EXP-007, Dec 31
+  EXP-008 read, Jan 1 EXP-006 filter verdict, Jan 2 joint read.

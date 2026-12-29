@@ -261,3 +261,51 @@ builder content again and the joint-read branch already bars another
 governance/content pulse before a heritage or directory bet reads. No
 account created, no founder tap requested. Next non-Reddit bet is
 heritage permission-first outreach (EXP-014), not DEV.
+
+## EXP-014 heritage pipeline verified 2026-12-29 (midday block)
+Dream 2026-12-29 proposal 4, adopted in the morning brief and assigned
+before Jan 3: EXP-014 had one viable org (Bhindeshi Bhinkotha) against
+a 3-org kill bar. Two more routes now rule-checked on the orgs' own
+pages (checked 2026-12-29, nothing sent; no email addresses recorded
+here — re-verify the published route on the org's site in the sending
+run, per the draft header):
+
+1. **Bhindeshi Bhinkotha** (existing) — editorial review, English or
+   Bengali, published magazine submission route.
+2. **Cultural Association of Bengal (CAB), Sangbad Bichitra** —
+   fortnightly Bengali newspaper; December 2026 issue live on
+   cabusa.org/sangbad_bichitra, which lists "Rules for submitting
+   Articles" among its contents. Rules as printed in the September
+   2026 issue (cabusa.org archive PDF): one text at a time per
+   category; essays/articles on literature, science and social issues
+   under 500 words (article) to 1,000 (essay); local community
+   art/culture news 100-500 words; previously unpublished and
+   original; Avro font in a .docx file, no PDF/image submissions;
+   biased political/religious/caste/nation/individual content not
+   accepted. No AI-content rule in the printed rules — disclosure
+   still goes in the permission ask, editors decide. Fit: propose a
+   sub-500-word literature article, not an ad; the fortnightly cycle
+   is the fastest feedback of the three.
+3. **Prabashi Association of Greater Portland, Darpan** — community
+   magazine celebrating Bengali literary heritage; Darpan 2026 is the
+   latest edition (prabashi.org/darpan). The page welcomes first-time
+   contributors (poetry, prose, essays, community/culture) and directs
+   submission-guideline, language, deadline and upcoming-edition
+   questions to the Prabashi team; the contact page
+   (prabashi.org/contact) publishes a general-inquiries email and
+   invites partnership/collaboration enquiries. Fit: permission ask
+   doubles as a guidelines/deadline ask for the next edition — annual
+   cycle, so slowest of the three; send third.
+
+Reserve, not counted toward the three: Pujari Inc (Atlanta) Anjali
+actively encourages submissions (essays, cultural articles) on
+pujari.org/publications-media, but the only published contact route
+found is a partner/sponsorship address, not a magazine submission
+route — do not pitch there unless a submission route appears on its
+own pages. BongMilanti (call closed 2026-09-15) and Dishari Setu
+(original-writing fit) remain ruled out per the draft header.
+
+EXP-014 can now reach its own kill bar: 3 orgs, one at a time in the
+Jan 3-6 window behind the joint read, order Bhindeshi -> CAB ->
+Prabashi. Kill bar unchanged (3 contacted, 0 replies in 14 days =
+permission-first email closed).

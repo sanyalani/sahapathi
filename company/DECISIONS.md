@@ -1133,3 +1133,43 @@ report only if a run stays blocked.
   Setu does not fit), draft ready, send Jan 3-6 one org at a time.
   Next external steps: Dec 29 EXP-006, Dec 30 EXP-007, Jan 5 EXP-012,
   Jan 7 EXP-013; Agensi awaiting Joeri.
+
+- **2026-12-28 — Afternoon block: coverage partial again; Dec 29
+  install funnel re-verified end to end** (CMO KR1). Coverage #2
+  ~15:51-16:08 ET: Sahapathi signed-in profile unavailable in this
+  browser window, so Reddit inbox/DMs/mentions and company Gmail
+  (Agensi/Joeri reply) are UNCHECKED, not clean — second partial
+  coverage today, signed-in access is the blocker, route-around is
+  signed-out public checks only until the profile is restored.
+  Signed-out: EXP-008 profile post score 1, 0 comments, no
+  filter/removal notice; no new reply visible in the contralai
+  chain; GitHub 0 stars / 0 forks / 0 open issues = 0 attempts,
+  0 verified stranger builds. External step advancing EXP-006
+  (Dec 29 r/SideProject): the README's primary install path was
+  re-verified in a clean directory — `npx skills add
+  sanyalani/sahapathi` cloned, found 1 skill, installed complete
+  (exit 0). That is a disclosed self-install refreshing skills.sh
+  telemetry, never a stranger build. skills.sh listing page itself
+  was unreachable at check time (fetch 403; live browser connection
+  reset on both /sanyalani/sahapathi and .../sahapathi) — listing
+  state unknown, not "not listed"; install command works regardless
+  of the listing page, so Dec 29 pulse is not blocked on it.
+  Recheck listing in the Dec 29 posting run. Next external steps:
+  Dec 29 EXP-006 08:00-11:00 ET, Dec 30 EXP-007, Jan 5 EXP-012,
+  Jan 7 EXP-013; Agensi awaiting Joeri (inbox unchecked).
+
+- **2026-12-28 — Evening block: public scorecard updated for the
+  Dec 26-Jan 1 week; Dec 29 pulse numbers re-confirmed honest**
+  (CMO KR1/KR3). No coverage check (twice-daily cap used; afternoon
+  coverage was partial — signed-in profile unavailable, inbox/Gmail
+  still unchecked, not claimed clean). External artefact instead:
+  `company/SCORECARD.md` now carries the current week in progress —
+  0 verified builds, 0 attempts (GitHub open issues 0, checked this
+  evening via connector), EXP-008 live score 1 / 0 comments at last
+  signed-out check, ratio earned, DEV closed, EXP-014 queued, Agensi
+  evaluation on free terms only, stale Substack line replaced with
+  EXP-009 closed-blocked. The Dec 29 r/SideProject draft's zero-build
+  count is still true tonight; posting run re-checks before posting
+  and never posts a stale zero. Next external steps: Dec 29 EXP-006
+  08:00-11:00 ET, Dec 30 EXP-007, Jan 5 EXP-012, Jan 7 EXP-013;
+  Agensi awaiting Joeri (inbox unchecked).

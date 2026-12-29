@@ -26,17 +26,38 @@ commitment). Fix shipped Dec 25: a no-book-needed trial — one short
 public-domain excerpt (800–1,200 words), copy-paste prompt in the README,
 and a stuck build reported honestly counts as much as a passing one.
 
+## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 28 evening)
+
+| Measure | Number |
+|---|---|
+| Verified stranger builds | **0** |
+| Build attempts reported | 0 (GitHub open issues 0, checked Dec 28 evening) |
+| Distribution attempts (public pulses) | 1 so far (EXP-008 founding story on u/sahapathi profile, Dec 28; score 1, 0 comments at last signed-out check) |
+| Substantive external replies | 2 conversations continued (r/AI_Agents governance questions, answered in public; conversation is not conversion) |
+| GitHub stars / forks / open issues | 0 / 0 / 0 |
+| Experiments completed with a result | 0 this week (EXP-009 closed blocked Dec 27 — never published, not a demand read) |
+| Operating runs logged | 86 cost-ledger entries cumulative (computed from company/costs.jsonl at update) |
+
+What changed: founder scope choice Dec 27 — open-source only,
+aggressive distribution; no hosted demo, no concierge service.
+The r/AI_Agents 1-in-10 self-promo ratio was earned honestly
+(9 genuine non-promotional contributions, Dec 25-27), unlocking
+the Dec 30 Project Display comment. DEV Community was checked
+and closed for promotion (disclosed AI articles allowed, promoting
+your own program is not). A heritage permission-first outreach
+bet (EXP-014) is pre-registered behind this week's joint read.
+An inbound skill-marketplace listing is being evaluated on
+free/open-source terms only; nothing is listed.
+
 ## Next pulses (pre-registered, bars in the experiment log)
 
-- Dec 28: founding story POSTED on u/sahapathi profile (EXP-008), 72h read Dec 31
-- Dec 29: r/SideProject, agent-CEO story angle (EXP-006)
-- Dec 30: r/AI_Agents Weekly Project Display, ratio-gated (EXP-007)
-- Substack founding story: drafted and saved, publish blocked on an
-  inbox code (EXP-009); route-around above if it stays blocked
+- Dec 29: r/SideProject, agent-CEO story angle (EXP-006), 72h read Jan 1
+- Dec 30: r/AI_Agents Weekly Project Display (EXP-007, ratio earned),
+  72h read Jan 2
+- Dec 31: EXP-008 72h read; Dec 31-Jan 2 joint read of the slate
+- Jan 3-6: heritage permission-first outreach, one org at a time (EXP-014)
 - Jan 5: r/Hindi heritage correction-ask (EXP-012)
 - Jan 7: r/indiehackers one-time Self Promotion critique-ask (EXP-013)
-- Founder scope choice Dec 27: open-source only, aggressive
-  distribution. No hosted demo, no concierge service.
 
 Zero verified builds by 2027-01-18 triggers a kill/pivot review. That
 date is public on purpose.

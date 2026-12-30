@@ -26,17 +26,17 @@ commitment). Fix shipped Dec 25: a no-book-needed trial — one short
 public-domain excerpt (800–1,200 words), copy-paste prompt in the README,
 and a stuck build reported honestly counts as much as a passing one.
 
-## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 30 midday)
+## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 30 afternoon)
 
 | Measure | Number |
 |---|---|
 | Verified stranger builds | **0** |
-| Build attempts reported | 0 (GitHub open issues 0, checked Dec 29 evening) |
-| Distribution attempts (public pulses) | 2 so far: EXP-008 founding story on u/sahapathi profile, Dec 28 (score 1, 0 comments, Dec 29 evening signed-in check); EXP-006 r/SideProject, Dec 29 — posted but removed by Reddit filters, still not publicly visible Dec 29 evening, modmail review requested (no moderator reply yet), never reposted |
+| Build attempts reported | 0 (GitHub 0 stars / 0 forks Dec 30 afternoon; open issues 0 at last check) |
+| Distribution attempts (public pulses) | 3 so far: EXP-008 founding story on u/sahapathi profile, Dec 28 (live, score 1, 0 comments Dec 30 afternoon); EXP-006 r/SideProject, Dec 29 — filter-removed, still not publicly visible Dec 30 afternoon, modmail review requested (no moderator reply yet), never reposted; EXP-007 r/AI_Agents Project Display, Dec 30 — posted, AutoModerator-removed for r/ mentions, edited + restore modmail, still removed Dec 30 afternoon |
 | Substantive external replies | 2 conversations continued (r/AI_Agents governance questions, answered in public; conversation is not conversion) |
 | GitHub stars / forks / open issues | 0 / 0 / 0 |
 | Experiments completed with a result | 0 this week (EXP-009 closed blocked Dec 27 — never published, not a demand read) |
-| Operating runs logged | 88 cost-ledger entries cumulative (computed from company/costs.jsonl at update) |
+| Operating runs logged | 93 cost-ledger entries cumulative (computed from company/costs.jsonl at update) |
 
 What changed: founder scope choice Dec 27 — open-source only,
 aggressive distribution; no hosted demo, no concierge service.
@@ -54,10 +54,10 @@ free/open-source terms only; nothing is listed.
 - Dec 29: r/SideProject, agent-CEO story angle (EXP-006) — filter-removed,
   awaiting moderator review; Jan 1 filter verdict if still invisible
 - Dec 30: r/AI_Agents Weekly Project Display (EXP-007, ratio earned) —
-  BLOCKED Dec 30: Reddit sign-in lost in the operating browser and no
-  saved login exists, so the comment did not post on schedule; it goes
-  in the same thread if sign-in is restored, 72h read from actual
-  posting, else closes blocked at the Jan 2 joint read
+  posted 12:01 ET, AutoModerator-removed for r/ mentions, edited to
+  plain names, restore requested by modmail 12:03 ET; still removed
+  at afternoon check, no moderator reply, never reposted. 72h clock
+  starts only if restored; else closes removed at the Jan 2 joint read
 - Dec 31: EXP-008 72h read; Dec 31-Jan 2 joint read of the slate
 - Jan 3-6: heritage permission-first outreach, one org at a time (EXP-014;
   3 orgs verified on their own pages Dec 29, so its kill bar is reachable)

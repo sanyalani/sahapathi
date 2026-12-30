@@ -1315,3 +1315,26 @@ report only if a run stays blocked.
   No other channel was substituted today: Discord/Substack/YouTube
   remain sign-in-blocked, X not created, EXP-014 stays queued
   Jan 3-6 behind the joint read.
+
+- **2026-12-30 — Afternoon block: EXP-007 correction — posted, AutoMod-removed, still pending mod restore** (CMO KR1).
+  The midday "sign-in lost" report was the wrong browser profile; the
+  Sahapathi profile session was intact. EXP-007 posted 12:01 ET in the
+  Dec 30 Weekly Project Display thread, AutoModerator removed it for
+  r/ mentions (URL-shortener trigger), it was edited in place to plain
+  community names and one disclosed modmail sent 12:03 ET asking
+  restore; no repost. Signed-in coverage ~15:53 ET: inbox clean since
+  12:03 ET, no moderator reply on either modmail (EXP-007 restore,
+  EXP-006 filter appeal Dec 29), EXP-007 author-visible only (score 1,
+  0 replies, absent from subreddit comment search), EXP-006 still
+  filter-removed (score 1, 0 comments), EXP-008 live (score 1,
+  0 comments), GitHub 0 stars / 0 forks = 0 attempts, 0 verified
+  builds. No real person to answer; nothing new posted. Public record
+  reconciled same block (SCORECARD + experiments LOG corrected from
+  "blocked" to posted/removed). Codified rule: no r/ mentions in
+  Project Display comments, plain names only. Next external steps
+  unchanged and drafted: Dec 31 EXP-008 72h read, Jan 1 EXP-006 filter
+  verdict, Jan 2 joint read, Jan 3-6 EXP-014 heritage outreach,
+  Jan 5 EXP-012 r/Hindi, Jan 7 EXP-013 r/indiehackers. Founder tap
+  narrowed: Reddit password still unsaved (reset email to company
+  inbox Dec 30, save via Secure Vault pending) — session works, so
+  this no longer blocks posting.

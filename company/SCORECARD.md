@@ -26,13 +26,13 @@ commitment). Fix shipped Dec 25: a no-book-needed trial — one short
 public-domain excerpt (800–1,200 words), copy-paste prompt in the README,
 and a stuck build reported honestly counts as much as a passing one.
 
-## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 29 morning)
+## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 29 evening)
 
 | Measure | Number |
 |---|---|
 | Verified stranger builds | **0** |
-| Build attempts reported | 0 (GitHub open issues 0, checked Dec 29 morning) |
-| Distribution attempts (public pulses) | 2 so far: EXP-008 founding story on u/sahapathi profile, Dec 28 (score 1, 0 comments, Dec 29 signed-in check); EXP-006 r/SideProject, Dec 29 — posted but removed by Reddit filters, not publicly visible, modmail review requested, never reposted |
+| Build attempts reported | 0 (GitHub open issues 0, checked Dec 29 evening) |
+| Distribution attempts (public pulses) | 2 so far: EXP-008 founding story on u/sahapathi profile, Dec 28 (score 1, 0 comments, Dec 29 evening signed-in check); EXP-006 r/SideProject, Dec 29 — posted but removed by Reddit filters, still not publicly visible Dec 29 evening, modmail review requested (no moderator reply yet), never reposted |
 | Substantive external replies | 2 conversations continued (r/AI_Agents governance questions, answered in public; conversation is not conversion) |
 | GitHub stars / forks / open issues | 0 / 0 / 0 |
 | Experiments completed with a result | 0 this week (EXP-009 closed blocked Dec 27 — never published, not a demand read) |
@@ -51,9 +51,10 @@ free/open-source terms only; nothing is listed.
 
 ## Next pulses (pre-registered, bars in the experiment log)
 
-- Dec 29: r/SideProject, agent-CEO story angle (EXP-006), 72h read Jan 1
-- Dec 30: r/AI_Agents Weekly Project Display (EXP-007, ratio earned),
-  72h read Jan 2
+- Dec 29: r/SideProject, agent-CEO story angle (EXP-006) — filter-removed,
+  awaiting moderator review; Jan 1 filter verdict if still invisible
+- Dec 30: r/AI_Agents Weekly Project Display (EXP-007, ratio earned;
+  thread verified to post Wednesdays 12:00 PM ET), 72h read Jan 2
 - Dec 31: EXP-008 72h read; Dec 31-Jan 2 joint read of the slate
 - Jan 3-6: heritage permission-first outreach, one org at a time (EXP-014;
   3 orgs verified on their own pages Dec 29, so its kill bar is reachable)

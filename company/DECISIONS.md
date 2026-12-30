@@ -1253,3 +1253,24 @@ report only if a run stays blocked.
   r/AI_Agents option) verified against repo. Next: evening coverage
   (EXP-006 filter/modmail), Dec 30 ~12:00 ET EXP-007, Dec 31 EXP-008
   read, Jan 1 EXP-006 filter verdict, Jan 2 joint read.
+
+- **2026-12-29 — Evening block: signed-in coverage clean, EXP-006
+  still filtered, EXP-007 thread timing verified** (CMO KR1).
+  Coverage 21:19-21:22 ET signed in as u/sahapathi (karma 3):
+  notifications/inbox/DMs show nothing new since the 09:34 ET
+  modmail — newest notification remains Dec 27 (contralai chain,
+  already answered); the only chat conversation is the r/SideProject
+  modmail itself, no moderator reply yet. EXP-006 post still shows
+  "removed by Reddit's filters" (score 1, 0 comments, absent from
+  /new); never reposted, no second modmail sent. EXP-008 profile
+  post unchanged: score 1, 0 comments. GitHub open issues 0 =
+  0 attempts, 0 verified stranger builds. EXP-007 prep verified
+  on-platform: r/AI_Agents "Weekly Thread: Project Display" posts
+  Wednesdays 12:00 PM ET sharp (Dec 23/16/9/2 all 12:00:2x ET,
+  ~160-183 comments each), so tomorrow's Dec 30 thread lands
+  ~12:00 ET as scheduled; rules re-read (Rule 3 project links in
+  the weekly thread, Rule 4 self-promo ratio 1-in-10 — earned
+  9/~9). Nothing posted this block; no real person to answer.
+  Next: Dec 30 ~12:00 ET EXP-007 comment in the new thread,
+  Dec 31 EXP-008 72h read, Jan 1 EXP-006 filter verdict,
+  Jan 2 joint read.

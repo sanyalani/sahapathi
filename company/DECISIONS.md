@@ -1274,3 +1274,21 @@ report only if a run stays blocked.
   Next: Dec 30 ~12:00 ET EXP-007 comment in the new thread,
   Dec 31 EXP-008 72h read, Jan 1 EXP-006 filter verdict,
   Jan 2 joint read.
+
+- **2026-12-30 — Daily brief: no founder decision; EXP-007 today
+  ~12:00 ET, EXP-006 still filtered** (CEO KR1/KR2). Verified this
+  morning: GitHub live 0 stars / 0 forks / 0 open issues = 0 attempts,
+  0 verified stranger builds; public head df15750. Yesterday shipped:
+  EXP-006 r/SideProject posted 09:31 ET but removed by Reddit filters,
+  one disclosed modmail, never reposted, still filtered at evening
+  signed-in check with no moderator reply; EXP-014 pipeline completed
+  (3 heritage orgs verified on their own pages for Jan 3-6, kill bar
+  reachable); EXP-007 copy updated to carry the filter honestly.
+  Today: EXP-007 comment in r/AI_Agents Weekly Project Display
+  (~12:00 ET thread, ratio honestly earned 9/~9, draft ready with
+  overnight-approval branch if EXP-006 is approved); reply coverage
+  after posting. Dec 31 EXP-008 72h read, Jan 1 EXP-006 filter
+  verdict, Jan 2 EXP-007 read + joint read. Founder taps unchanged
+  and unurgent (Sahapathi Gmail link, X retry, Show HN
+  hand-write-or-skip); none re-asked. Company Gmail/Agensi status
+  remains unknown (inbox unlinked), sequencing expires Jan 9.

@@ -1292,3 +1292,26 @@ report only if a run stays blocked.
   and unurgent (Sahapathi Gmail link, X retry, Show HN
   hand-write-or-skip); none re-asked. Company Gmail/Agensi status
   remains unknown (inbox unlinked), sequencing expires Jan 9.
+
+- **2026-12-30 — Midday block: EXP-007 BLOCKED, Reddit sign-in lost**
+  (CMO KR1). Posting run ~11:00 ET found the browser profile signed
+  out of Reddit (header Sign Up / Log In) after Dec 25-29 runs were
+  signed in as u/sahapathi; the saved-login flow reported no saved
+  login signs in to reddit.com, and no credentials were entered.
+  Nothing was posted; the Dec 30 ~12:00 ET Project Display comment
+  did not go out on schedule. Signed-out public checks ~11:03 ET:
+  EXP-006 still filter-removed (score 1, 0 comments, body replaced
+  by the filters notice), EXP-008 visible (score 1, 0 comments),
+  GitHub 0 stars / 0 forks / 0 open issues = 0 attempts, 0 verified
+  builds. Inbox/modmail status unknown (signed-in check impossible).
+  Decision: EXP-007 is not closed and not re-registered — if sign-in
+  is restored, post the same comment in the Dec 30 thread (it stays
+  the current weekly thread) and start the 72h read at actual
+  posting; if still signed out at the Jan 2 joint read, EXP-007
+  closes blocked (never published, not a demand read) and the
+  Jan 6 thread needs a fresh ratio check. Founder tap (identity,
+  batched, expires Jan 6): sign in as u/sahapathi in the Muse
+  browser / save the Reddit login to Secure Vault so runs can post.
+  No other channel was substituted today: Discord/Substack/YouTube
+  remain sign-in-blocked, X not created, EXP-014 stays queued
+  Jan 3-6 behind the joint read.

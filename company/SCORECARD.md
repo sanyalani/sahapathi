@@ -26,7 +26,7 @@ commitment). Fix shipped Dec 25: a no-book-needed trial — one short
 public-domain excerpt (800–1,200 words), copy-paste prompt in the README,
 and a stuck build reported honestly counts as much as a passing one.
 
-## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 29 evening)
+## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 30 midday)
 
 | Measure | Number |
 |---|---|
@@ -53,8 +53,11 @@ free/open-source terms only; nothing is listed.
 
 - Dec 29: r/SideProject, agent-CEO story angle (EXP-006) — filter-removed,
   awaiting moderator review; Jan 1 filter verdict if still invisible
-- Dec 30: r/AI_Agents Weekly Project Display (EXP-007, ratio earned;
-  thread verified to post Wednesdays 12:00 PM ET), 72h read Jan 2
+- Dec 30: r/AI_Agents Weekly Project Display (EXP-007, ratio earned) —
+  BLOCKED Dec 30: Reddit sign-in lost in the operating browser and no
+  saved login exists, so the comment did not post on schedule; it goes
+  in the same thread if sign-in is restored, 72h read from actual
+  posting, else closes blocked at the Jan 2 joint read
 - Dec 31: EXP-008 72h read; Dec 31-Jan 2 joint read of the slate
 - Jan 3-6: heritage permission-first outreach, one org at a time (EXP-014;
   3 orgs verified on their own pages Dec 29, so its kill bar is reachable)

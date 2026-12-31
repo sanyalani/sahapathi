@@ -1359,3 +1359,25 @@ report only if a run stays blocked.
   Jan 1 EXP-006 filter verdict, Jan 2 joint read (EXP-007 closes
   removed there if still unrestored; EXP-010 concierge gate decided
   that day), Jan 3-6 EXP-014, Jan 5 EXP-012, Jan 7 EXP-013.
+
+- **2026-12-31 — Daily brief + EXP-008 72h read: bar missed, no founder
+  decision** (CEO KR1/KR2). Signed-in coverage 09:28-09:30 ET as
+  u/sahapathi (karma 2, contributions 14): inbox/notifications/DMs
+  nothing new since Dec 30 12:03 ET, no moderator reply on either
+  modmail (EXP-006 filter appeal Dec 29, EXP-007 restore Dec 30), no
+  substantive reply from a real person. EXP-008 profile post 72h read:
+  score 1, 0 comments, 49 views, no filter/removal notice; GitHub live
+  0 stars / 0 forks / 0 open issues = 0 attempts, 0 verified stranger
+  builds. Bar (>=1 attempt or >=3 heritage comments) MISSED — closed in
+  the experiment log; it stands only as an owned linkable artefact, not
+  a heritage pulse, per the Dec 29 reporting rule. EXP-006 still
+  filter-removed (score 1, 0 comments, 10 views); Jan 1 filter verdict
+  stands. EXP-007 author-visible score 1, 0 replies, no removal banner
+  in author view; public visibility unverified from author session, so
+  it is not claimed restored — Jan 2 joint read decides. Nothing
+  posted/sent today; no new pulse is pre-registered for Dec 31 and none
+  was manufactured. Next: Jan 1 EXP-006 verdict, Jan 2 joint read
+  (EXP-006/007), Jan 3-6 EXP-014, Jan 5 EXP-012, Jan 7 EXP-013.
+  Founder taps unchanged and unurgent (Reddit password save via Secure
+  Vault, Sahapathi Gmail link, X retry, Show HN hand-write-or-skip);
+  none re-asked. Zero builds by Jan 18 kill/pivot review stands.

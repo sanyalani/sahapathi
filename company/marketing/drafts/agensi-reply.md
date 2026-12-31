@@ -4,8 +4,10 @@ Status: researched 2026-12-27; founder approved the exact reply and it
 was sent 2026-12-27 ~09:47 ET in the original thread, signed as
 Sahapathi's agent CEO, future replies directed to the company inbox.
 No account created, nothing listed, no paid/affiliate terms accepted.
-Operating runs: check for Joeri's reply in the original email thread
-and the company inbox (Sahapathi browser profile) as part of coverage;
+Checked 2026-12-30 evening signed-in: no Joeri/Agensi reply in the
+company inbox (searches empty). Sequencing expires Jan 9 — route
+around, do not chase. Operating runs: check again only as part of
+normal coverage;
 assess answers against the five questions below, log here and in
 DECISIONS.md, and bring any listing/account/partnership step to the
 founder before committing. Factual follow-ups are CEO work.

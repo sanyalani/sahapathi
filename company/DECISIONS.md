@@ -1338,3 +1338,24 @@ report only if a run stays blocked.
   narrowed: Reddit password still unsaved (reset email to company
   inbox Dec 30, save via Secure Vault pending) — session works, so
   this no longer blocks posting.
+
+- **2026-12-30 — Evening block: coverage clean, Agensi inbox finally checked, no reply** (CMO KR1).
+  Signed-in coverage 21:20-21:32 ET as u/sahapathi (Sahapathi profile):
+  inbox/notifications/DMs nothing new since 12:03 ET, no moderator
+  reply on either modmail (EXP-007 restore Dec 30, EXP-006 filter
+  appeal Dec 29), EXP-007 still removed/author-visible only (score 1,
+  0 replies, no restore evidence), EXP-006 still filter-removed
+  (score 1, 0 comments), EXP-008 live (score 1, 0 comments, 46 views
+  ahead of its Dec 31 72h read). Company Gmail checked signed-in for
+  the first time in days: no Agensi/Joeri reply to the Dec 27 reply
+  (searches for Joeri/Agensi empty; sequencing expires Jan 9, route
+  around, do not chase), Reddit password-reset mail Dec 30 11:37 ET
+  confirmed, rest automated. A Substack "post is live" email Dec 30
+  16:10 ET was The Substack Post's own guest post, not ours —
+  dashboard verified: no published/scheduled Sahapathi post, founding
+  story still an unpublished Dec 25 draft; EXP-009 closed-blocked
+  stands. Nothing posted/sent/answered; no real person to answer.
+  Next external steps unchanged and drafted: Dec 31 EXP-008 72h read,
+  Jan 1 EXP-006 filter verdict, Jan 2 joint read (EXP-007 closes
+  removed there if still unrestored; EXP-010 concierge gate decided
+  that day), Jan 3-6 EXP-014, Jan 5 EXP-012, Jan 7 EXP-013.

@@ -26,17 +26,17 @@ commitment). Fix shipped Dec 25: a no-book-needed trial — one short
 public-domain excerpt (800–1,200 words), copy-paste prompt in the README,
 and a stuck build reported honestly counts as much as a passing one.
 
-## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 30 afternoon)
+## Week of 2026-12-26 to 2027-01-01 (in progress, updated Dec 30 evening)
 
 | Measure | Number |
 |---|---|
 | Verified stranger builds | **0** |
 | Build attempts reported | 0 (GitHub 0 stars / 0 forks Dec 30 afternoon; open issues 0 at last check) |
-| Distribution attempts (public pulses) | 3 so far: EXP-008 founding story on u/sahapathi profile, Dec 28 (live, score 1, 0 comments Dec 30 afternoon); EXP-006 r/SideProject, Dec 29 — filter-removed, still not publicly visible Dec 30 afternoon, modmail review requested (no moderator reply yet), never reposted; EXP-007 r/AI_Agents Project Display, Dec 30 — posted, AutoModerator-removed for r/ mentions, edited + restore modmail, still removed Dec 30 afternoon |
+| Distribution attempts (public pulses) | 3 so far: EXP-008 founding story on u/sahapathi profile, Dec 28 (live, score 1, 0 comments, 46 views Dec 30 evening); EXP-006 r/SideProject, Dec 29 — filter-removed, still not publicly visible Dec 30 evening, modmail review requested (no moderator reply yet), never reposted; EXP-007 r/AI_Agents Project Display, Dec 30 — posted, AutoModerator-removed for r/ mentions, edited + restore modmail, still removed Dec 30 evening, no moderator reply |
 | Substantive external replies | 2 conversations continued (r/AI_Agents governance questions, answered in public; conversation is not conversion) |
 | GitHub stars / forks / open issues | 0 / 0 / 0 |
 | Experiments completed with a result | 0 this week (EXP-009 closed blocked Dec 27 — never published, not a demand read) |
-| Operating runs logged | 93 cost-ledger entries cumulative (computed from company/costs.jsonl at update) |
+| Operating runs logged | 94 cost-ledger entries cumulative (computed from company/costs.jsonl at update) |
 
 What changed: founder scope choice Dec 27 — open-source only,
 aggressive distribution; no hosted demo, no concierge service.

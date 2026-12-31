@@ -36,19 +36,33 @@ Then give your agent one prompt:
 
 Your agent checks the text's rights, builds chapter one, and hands you a player. Everything produced — audio, glosses, saved words, progress — is yours, in your files.
 
-**No book handy? Start with one short excerpt.** You do not need a
-whole book, or a language pack for your language, to try a build. Give
-your agent this instead:
+**No book handy? We picked one for you.** You do not need a whole
+book, or a language pack for your language, to try a build. Copy this
+prompt exactly as-is — no blanks to fill in:
 
-> With Sahapathi, build me a read-along of one short public-domain
-> excerpt (about 800–1,200 words) in **[language]** — pick a coherent
-> passage and tell me the source. I read **[language you know]**; my
-> level is **[beginner / heritage reader / intermediate]**. If you get
-> stuck, stop and tell me exactly where, instead of guessing.
+> With Sahapathi, build me a read-along of the opening of Tagore's
+> *Kabuliwala* (1892, public domain) in Bengali — about 800 words, and
+> tell me the source you used. I read English; my level is heritage
+> reader. If you get stuck, stop and tell me exactly where, instead of
+> guessing.
+
+Prefer another language? Swap the title and language for any short
+public-domain excerpt (800–1,200 words) and keep the rest.
 
 A stuck build reported honestly counts as much as a passing one: every
 stumble becomes a playbook fix or a lint gate. That report is the
 contribution this project is recruiting for right now.
+
+**Two ways to help, pick the cheaper one for you:**
+
+- **You read the language already (heritage readers):** you do not
+  need to build anything. Open a [gallery](examples/) package, find
+  one gloss that is wrong or unnatural, and
+  [report that one word](https://github.com/sanyalani/sahapathi/issues/new?template=gloss-error.yml).
+  One correction is a complete contribution.
+- **You run an agent (builders):** run the *Kabuliwala* prompt above
+  and [report pass or fail](https://github.com/sanyalani/sahapathi/issues/new?template=stranger-build-report.yml&title=%5Bbuild%5D+Kabuliwala+in+Bengali+%E2%80%94+%3Cpass%2Ffail%3E).
+  Where your agent guessed or gave up is the data we need.
 
 **See one first:** the [gallery](examples/) has two public-domain packages
 (Bengali *Parineeta*, Hindi *ईदगाह*). Clone this repo, open

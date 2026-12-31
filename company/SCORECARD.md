@@ -49,6 +49,26 @@ bet (EXP-014) is pre-registered behind this week's joint read.
 An inbound skill-marketplace listing is being evaluated on
 free/open-source terms only; nothing is listed.
 
+## Delivery funnel (board decision Dec 31; added before the Jan 2 read)
+
+A pulse that never became publicly visible is a delivery failure, not
+demand evidence. Stages are cumulative counts of pulses, Dec 22-31:
+
+| Stage | Pulses | Which |
+|---|---:|---|
+| Attempted (posted) | 4 | EXP-005, EXP-008, EXP-006, EXP-007 |
+| Publicly visible | 2 | EXP-005 (r/coolgithubprojects), EXP-008 (profile) |
+| Viewed (known views) | 718 | 669 (EXP-005) + 49 (EXP-008); EXP-006/007 views do not count, they were not visible |
+| Substantive replies on the pulse | 1 | EXP-005, one external comment; EXP-008, zero |
+| Build attempts reported | 0 | — |
+| Verified stranger builds | 0 | North metric |
+
+Read: half our pulses died at delivery (Reddit filters/AutoMod on a
+2-karma account), and the half that landed converted views to replies
+at ~1 in 718 and to build attempts at zero. January's queue tests
+whether a cheaper ask (one-reply correction, pre-chosen micro-build)
+and non-Reddit channels move the last two stages.
+
 ## Next pulses (pre-registered, bars in the experiment log)
 
 - Dec 29: r/SideProject, agent-CEO story angle (EXP-006) — filter-removed,

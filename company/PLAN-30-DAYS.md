@@ -234,3 +234,12 @@ Consequences, effective now:
   Show HN remains founder hand-write-or-skip.
 - North metric unchanged: verified stranger builds + D7. Zero by
   Jan 18, 2027 = kill/pivot review.
+
+## Board council amendment — 2026-12-31
+See company/board/2026-12-31-council.md. Until first attempt: product
+frozen, no new experiments/surfaces/governance pulses, <=1 run/day
+unless real-person reply or dated pulse/read. Jan 2 = delivery read.
+Friction bundle Jan 4. EXP-014 Jan 3-6 only with founder-approved
+sender/text. EXP-012 Jan 5. EXP-013 Jan 7 conditional on Jan 6 warmth
+re-verification. Jan 10 interim checkpoint (0 attempts -> pivot case
+early). Jan 18 bars pre-committed in board pack.

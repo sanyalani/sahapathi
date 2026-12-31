@@ -42,3 +42,12 @@ O: Set mission, unblock, judge.
 - KR1: Founder-only decisions answered in daily brief cadence
 - KR2: Identity/public-flip/account clicks done in one sitting when batched
 - KR3: Quarterly strategy reset with CEO + Strategy Office
+
+## Board council role amendment — 2026-12-31
+Until 10 verified builds: CEO + CMO are the only standing officers.
+CTO/CLO are on-call quality functions (real-attempt stumbles, gloss
+audit). Strategy Office is sunset as a standing office; its KRs move
+to a weekly CEO review + event-triggered dream proposals. CTO KR1
+proxy pass rate replaced by real first-pass success on stranger
+attempts (EXP-000 closed not-run). Schedule/cadence changes remain
+founder-gated.

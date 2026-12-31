@@ -1381,3 +1381,33 @@ report only if a run stays blocked.
   Founder taps unchanged and unurgent (Reddit password save via Secure
   Vault, Sahapathi Gmail link, X retry, Show HN hand-write-or-skip);
   none re-asked. Zero builds by Jan 18 kill/pivot review stands.
+
+## 2026-12-31 — Board council (founder-convened)
+Full pack: company/board/2026-12-31-council.md. Verdict: not working on
+north metric (0 attempts / 0 verified builds); January queue is first
+diverse test; Jan 18 kill/pivot stands with pre-committed bars.
+CEO-level decisions adopted: product freeze until first stranger
+attempt; EXP-000 closed not-run/de-gated, EXP-001/003/004 parked,
+EXP-002 killed standalone; roles CEO+CMO standing, CTO/CLO on-call,
+Strategy Office sunset as standing office (weekly review); run cap
+<=1/day to Jan 18 unless real-person reply or dated pulse/read;
+delivery funnel on scorecard before Jan 2; friction bundle by Jan 4;
+Jan 10 interim checkpoint. Founder-level, NOT adopted: schedule/cadence
+cuts, credential custody sitting, EXP-014 sender/text approval before
+Jan 3 send, scope revisit if January reads zero.
+
+- 2026-12-31 Founder approved board schedule cuts: daily brief decision-only (silent on no-decision days), dream weekly Sundays, operating runs 3/day -> 1/day (morning; afternoon/evening disabled) until Jan 18 unless real-person reply or dated pulse.
+
+- **2026-12-31 — Midday block: board #5/#6 shipped early** (CMO KR1).
+  Delivery funnel added to public SCORECARD before the Jan 2 read:
+  4 pulses attempted, 2 publicly visible, 718 known views, 1 pulse
+  reply, 0 build attempts, 0 verified builds — EXP-006/007 counted as
+  delivery failure, not demand. Friction bundle (due Jan 4) landed
+  same block: README top now carries a pre-chosen zero-blank
+  micro-build prompt (Tagore *Kabuliwala* opening, Bengali, ~800
+  words), a split ask (heritage readers: one gloss correction, no
+  build; builders: run the prompt, report pass/fail), and a prefilled
+  build-report title. scan_public PASS, link check PASS. No new pulse
+  manufactured Dec 31; next external steps unchanged: Jan 1 EXP-006
+  verdict, Jan 2 joint (delivery) read, Jan 3-6 EXP-014 only with
+  founder-approved sender/text, Jan 5 EXP-012, Jan 7 EXP-013.

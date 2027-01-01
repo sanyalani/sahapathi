@@ -1431,3 +1431,15 @@ Jan 3 send, scope revisit if January reads zero.
   Jan 18 kill/pivot bars unchanged. Founder decision due before
   Jan 3: EXP-014 heritage outreach sender/text approval (board #11);
   credential sitting still batched/unurgent, not re-asked beyond that.
+
+- **2027-01-01 — Weekly CEO report emailed (Week 2, Dec 26-Jan 1)**
+  (CEO KR2). Subagent-refined against git/HQ evidence, then emailed to
+  founder (subject "Sahapathi CEO weekly report — 2027-01-01"). Verdict:
+  0 attempts / 0 verified builds / D7 n/a; funnel 4 attempted, 2 visible,
+  718 views, 1 pulse reply; EXP-008 bar missed, EXP-006 closed filtered,
+  EXP-007 removed pending Jan 2 joint read. One founder decision asked:
+  EXP-014 sender/text approve-or-kill before Jan 3 (board #11), no reply =
+  no send. HQ metric + Week 2 report updated. Board summary EXP-014
+  cadence reconciled to pre-registered one-at-a-time. Next: Jan 2 joint
+  read, Jan 5 EXP-012, Jan 7 EXP-013 conditional, Jan 10 checkpoint,
+  Jan 18 kill/pivot bars unchanged.

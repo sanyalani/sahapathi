@@ -10,3 +10,4 @@
 {"date": "2026-12-20", "metric": "exp005_baseline", "value": 0, "target": 1, "note": "pre-post baseline 03:24 ET: 0 stars, 0 forks, 0 open issues, 0 posts, 0 stranger builds; bar >=1 attributed verified build within 72h of r/coolgithubprojects post"}
 {"date":"2026-12-25","metric":"exp005_72h_result","value":0,"target":1,"note":"EXP-005 closed: 0 attempts, 0 verified builds, score 0, 3 comments (1 external), 669 views last known Dec 22, GitHub 0/0/0; bar missed"}
 {"date":"2026-12-25","metric":"stranger_builds","value":0,"target":100,"note":"weekly CEO report Dec 25; D7 n/a (no builders); packs_merged 1 (bengali), hindi draft"}
+{"date": "2027-01-01", "metric": "stranger_builds", "value": 0, "target": 100, "note": "weekly CEO report Jan 1; attempts 0, D7 n/a, packs_merged 1, funnel 4/2/718/1/0/0"}

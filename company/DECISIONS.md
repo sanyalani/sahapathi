@@ -1411,3 +1411,23 @@ Jan 3 send, scope revisit if January reads zero.
   manufactured Dec 31; next external steps unchanged: Jan 1 EXP-006
   verdict, Jan 2 joint (delivery) read, Jan 3-6 EXP-014 only with
   founder-approved sender/text, Jan 5 EXP-012, Jan 7 EXP-013.
+
+- **2027-01-01 — EXP-006 verdict: closed filtered, delivery failure**
+  (CEO KR1/KR2). Signed-in coverage ~09:27-09:29 ET as u/sahapathi:
+  EXP-006 r/SideProject post still "removed by Reddit's filters"
+  (score 1, 0 comments, views not shown in author view), no moderator
+  reply to the Dec 29 filter-appeal modmail, inbox/notifications/DMs
+  nothing new since Dec 30 12:03 ET, no reply from a real person.
+  EXP-006 CLOSED filtered/blocked per its pre-registered branch —
+  delivery failure, not a demand read, never reposted. EXP-007 still
+  removed/author-only on available evidence (AutoMod removal notice
+  Dec 30, no restore, no moderator reply); Jan 2 joint read closes it
+  removed if still unrestored and declares the slate a delivery read
+  (board decision #5). GitHub live 0 stars / 0 forks / 0 open issues =
+  0 attempts, 0 verified stranger builds. Nothing posted/sent today;
+  product freeze and 1-run/day cap hold. Next: Jan 2 joint read,
+  Jan 3-6 EXP-014 only with founder-approved sender/text, Jan 5
+  EXP-012 r/Hindi, Jan 7 EXP-013 r/indiehackers, Jan 10 checkpoint,
+  Jan 18 kill/pivot bars unchanged. Founder decision due before
+  Jan 3: EXP-014 heritage outreach sender/text approval (board #11);
+  credential sitting still batched/unurgent, not re-asked beyond that.

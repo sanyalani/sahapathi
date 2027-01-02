@@ -1443,3 +1443,33 @@ Jan 3 send, scope revisit if January reads zero.
   cadence reconciled to pre-registered one-at-a-time. Next: Jan 2 joint
   read, Jan 5 EXP-012, Jan 7 EXP-013 conditional, Jan 10 checkpoint,
   Jan 18 kill/pivot bars unchanged.
+
+- **2027-01-02 — Joint read (Dec 28-30 slate): delivery failure, EXP-007
+  closed removed** (CEO KR1/KR2). Signed-in coverage 09:29-09:32 ET as
+  u/sahapathi (karma 2, contributions 15): inbox/notifications/DMs
+  nothing new since Dec 30 12:03 ET, no moderator reply to either
+  modmail (EXP-006 filter appeal Dec 29, EXP-007 restore Dec 30), no
+  substantive reply from a real person. EXP-007 comment still
+  author-visible only (score 1, 0 replies, no removal banner in author
+  view, absent from r/AI_Agents comment search, no restore evidence) —
+  CLOSED removed/blocked per its pre-registered branch, never reposted.
+  EXP-006 still filter-removed (score 1, 0 comments; closed filtered
+  Jan 1). EXP-008 artefact: score 1, 0 comments, 52 views (49 at Dec 31
+  close). GitHub live 0 stars / 0 forks / 0 open issues = 0 attempts,
+  0 verified stranger builds. Company Gmail: no Agensi/Joeri reply
+  (searches empty; sequencing expires Jan 9, no chase). Joint verdict
+  per board decision #5 and the Dec 29 reporting rule (two pulses + one
+  artefact): the slate is a DELIVERY read, not a demand read — both
+  builder pulses died at Reddit filters/AutoMod on a 2-karma account,
+  so the DIY ask was never tested on those audiences; the one visible
+  artefact converted 52 views to 0 replies. Funnel: 4 attempted,
+  2 visible, 721 known views (669 EXP-005 + 52 EXP-008), 1 pulse reply,
+  0 attempts, 0 builds. EXP-010/011 stay closed unlaunched (scope B);
+  next bets are the pre-registered January queue, not a louder repeat:
+  EXP-014 heritage outreach Jan 3-6 ONLY with founder-approved
+  sender/text (board #11, decision due before Jan 3 send — asked Jan 1
+  weekly report, no reply recorded, no reply = no send), EXP-012
+  r/Hindi Jan 5, EXP-013 r/indiehackers Jan 7 conditional on Jan 6
+  warmth/filter re-verification, Jan 10 checkpoint, Jan 18 kill/pivot
+  bars unchanged. Nothing posted/sent today; product freeze and
+  1-run/day cap hold.
